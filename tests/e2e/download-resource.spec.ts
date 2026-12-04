@@ -1296,7 +1296,7 @@ const EXISTING_SOURCE_PDFS = [
 
 /*
  * TOPIK Korean Words Level 1–6 (TOPIK Vocabulary Mastery) — 영어판.
- * 영상은 Level 1·2·3에 연결되어 있고, Level 4–6은 아직 "곧 공개" 안내 모달을 엽니다.
+ * 영상은 Level 1–4에 연결되어 있고, Level 5–6은 아직 "곧 공개" 안내 모달을 엽니다.
  * 단어·유닛·페이지 수는 실제 PDF(목차·본문 단어 번호·물리 페이지 수)에서 확인한 값입니다.
  */
 const TOPIK_LEVELS = [
@@ -1311,10 +1311,12 @@ const TOPIK_LEVELS = [
 const TOPIK_L01_YOUTUBE_URL = "https://www.youtube.com/watch?v=7e-6CLxoe64";
 const TOPIK_L02_YOUTUBE_URL = "https://www.youtube.com/watch?v=gZLwv97CbBk";
 const TOPIK_L03_YOUTUBE_URL = "https://www.youtube.com/watch?v=uyf7LzwVXfs";
+const TOPIK_L04_YOUTUBE_URL = "https://www.youtube.com/watch?v=fia4I10K5J8";
 const TOPIK_YOUTUBE_URLS: Record<number, string> = {
   1: TOPIK_L01_YOUTUBE_URL,
   2: TOPIK_L02_YOUTUBE_URL,
   3: TOPIK_L03_YOUTUBE_URL,
+  4: TOPIK_L04_YOUTUBE_URL,
 };
 
 const TOPIK_GUIDES = TOPIK_LEVELS.map(({ level, levelName, words, units, pages }) => ({
@@ -1541,7 +1543,7 @@ for (const guide of NEW_GUIDES) {
         await expect(youtube).not.toHaveAttribute("aria-haspopup", /.*/);
         await expect(youtube).not.toHaveAttribute("data-youtube-status", /.*/);
         // 다른 자료의 영상이 아닙니다.
-        const others = [YOUTUBE_URL, EP02_YOUTUBE_URL, WORDS_YOUTUBE_URL, EP03_YOUTUBE_URL, WORDS_1000_YOUTUBE_URL, TOPIK_L01_YOUTUBE_URL, TOPIK_L02_YOUTUBE_URL, TOPIK_L03_YOUTUBE_URL];
+        const others = [YOUTUBE_URL, EP02_YOUTUBE_URL, WORDS_YOUTUBE_URL, EP03_YOUTUBE_URL, WORDS_1000_YOUTUBE_URL, TOPIK_L01_YOUTUBE_URL, TOPIK_L02_YOUTUBE_URL, TOPIK_L03_YOUTUBE_URL, TOPIK_L04_YOUTUBE_URL];
         for (const other of others.filter((u) => u !== youtubeUrl)) {
           await expect(youtube).not.toHaveAttribute("href", other);
         }
@@ -1884,8 +1886,8 @@ test.describe("TOPIK Korean Words Level 1–6", () => {
   });
 });
 
-test.describe("TOPIK — only Levels 1–3 have a video", () => {
-  test("Levels 1–3 link their own video; Levels 4–6 keep the coming-soon dialog and link no video", async ({ page }) => {
+test.describe("TOPIK — only Levels 1–4 have a video", () => {
+  test("Levels 1–4 link their own video; Levels 5–6 keep the coming-soon dialog and link no video", async ({ page }) => {
     for (const [level, url] of Object.entries(TOPIK_YOUTUBE_URLS)) {
       await page.goto(`/download?resource=topik-l0${level}-study-guide&lang=en`);
       const youtube = page.getByTestId("resource-youtube");
@@ -1896,7 +1898,7 @@ test.describe("TOPIK — only Levels 1–3 have a video", () => {
       }
     }
 
-    for (const level of [4, 5, 6]) {
+    for (const level of [5, 6]) {
       await page.goto(`/download?resource=topik-l0${level}-study-guide&lang=en`);
       const youtube = page.getByTestId("resource-youtube");
       await expect(youtube, `L0${level}`).toHaveAttribute("data-youtube-status", "comingSoon");
@@ -1905,6 +1907,7 @@ test.describe("TOPIK — only Levels 1–3 have a video", () => {
       expect(html, `L0${level}`).not.toContain("7e-6CLxoe64");
       expect(html, `L0${level}`).not.toContain("gZLwv97CbBk");
       expect(html, `L0${level}`).not.toContain("uyf7LzwVXfs");
+      expect(html, `L0${level}`).not.toContain("fia4I10K5J8");
     }
   });
 });
