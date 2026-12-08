@@ -392,8 +392,10 @@ export const DOWNLOAD_RESOURCE_FAMILIES = [
     formatMessagesKey: "topikWords",
     series: "TOPIK Vocabulary Mastery",
     episode: "Level 5",
-    // 아직 연결된 영상이 없습니다. 영상이 공개되면 available + url로 바꿉니다.
-    youtube: { status: "comingSoon" },
+    youtube: {
+      status: "available",
+      url: "https://www.youtube.com/watch?v=jUvmXGwJA78",
+    },
     // 001–400, 16개 유닛 (PDF 목차·본문 단어 번호 기준)
     itemCount: 400,
     chapterCount: 16,
