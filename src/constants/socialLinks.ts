@@ -10,6 +10,8 @@ export const SOCIAL_LINKS = [
   { platform: "TikTok", href: "https://www.tiktok.com/@talkhangyul" },
   { platform: "Reddit", href: "https://www.reddit.com/user/talkhangyul" },
   { platform: "Facebook", href: "https://www.facebook.com/share/1HDHU95quq" },
+  { platform: "X", href: "https://x.com/talkhangyul" },
+  { platform: "Threads", href: "https://www.threads.com/@talkhangyul" },
 ] as const;
 
 export type SocialPlatform = (typeof SOCIAL_LINKS)[number]["platform"];

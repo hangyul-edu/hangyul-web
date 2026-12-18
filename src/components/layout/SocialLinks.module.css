@@ -35,7 +35,7 @@
   border-radius: 10px;
 
   /*
-   * --brand: 단색 글리프(YouTube·Reddit·Facebook)가 currentColor로 물려받는 브랜드 컬러.
+   * --brand: 단색 글리프(YouTube·Reddit·Facebook·X·Threads)가 currentColor로 물려받는 브랜드 컬러.
    * --brand-tint: hover·focus 시 깔리는 아주 옅은 같은 계열 배경.
    * 값이 없을 때는 기존 회색으로 안전하게 떨어진다.
    */
@@ -69,6 +69,13 @@
 .link[data-platform="Facebook"] {
   --brand: #1877f2;
   --brand-tint: rgba(24, 119, 242, 0.09);
+}
+
+/* X·Threads는 공식 로고가 검정 단색이다. */
+.link[data-platform="X"],
+.link[data-platform="Threads"] {
+  --brand: #000000;
+  --brand-tint: rgba(0, 0, 0, 0.06);
 }
 
 .link:hover {
