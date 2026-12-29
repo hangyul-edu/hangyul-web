@@ -271,6 +271,30 @@
             "body": "Jede Einheit endet mit einer fünfteiligen Wiederholung und einem Selbstcheck. Prüfe deine Antworten im Lösungsteil und folge dann dem Wiederholungsplaner für Tag 1, 3, 7, 14 und 30."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Kostenloses Lernheft",
+        "title": "150 koreanische Sätze mitten aus dem Leben",
+        "statItems": "{count, plural, one {Satz mitten aus dem Leben} other {Sätze mitten aus dem Leben}}",
+        "closingTitle": "Nimm alle 150 Sätze überallhin mit",
+        "closingBody": "Lade das Lernheft kostenlos herunter und wiederhole Koreanisch mitten aus dem Leben, wann immer du willst.",
+        "features": {
+          "sentences": {
+            "title": "150 Sätze in 6 Themenkapiteln"
+          },
+          "conversation": {
+            "title": "Ein echter Dialog zu jedem Satz",
+            "body": "Zu jedem Satz gibt es einen kurzen, natürlichen Dialog samt Situation – so siehst du, wann und wie Koreaner ihn wirklich sagen."
+          },
+          "romanization": {
+            "title": "Bedeutung + Umschrift + Hinweise",
+            "body": "Zum Koreanischen gibt es Umschrift, eine natürliche englische Bedeutung und einen kurzen Hinweis zu Nuancen, Höflichkeitsstufe und Verwendung."
+          },
+          "review": {
+            "title": "Kapitelwiederholungen + Schnellwiederholung",
+            "body": "Teste dich nach jedem Kapitel, prüfe die Lösungen und hake in der Schnellwiederholungs-Checkliste am Ende alle 150 Sätze ab."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "TOPIK-Wortschatz Stufe 6: Fortgeschritten – Kostenloses PDF | Hangyul",
         "seoDescription": "Kostenloses Hangyul-Lernheft: 450 TOPIK-Wörter für Fortgeschrittene in 18 Einheiten – mit Beispielsätzen, Umschrift, Wiederholungen, Lernplaner und Häufigkeitsliste."
+      },
+      "krlEp01En": {
+        "title": "150 koreanische Sätze, die du in jedem K-Drama hörst",
+        "description": "Lerne 150 Sätze, die du in jedem K-Drama hörst – von kurzen Reaktionen wie 헐 und 대박 bis zu Liebesgeständnissen, Streit und Abschieden. Zu jedem Satz gibt es Umschrift, eine natürliche englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog.",
+        "youtubeCta": "EP.01 auf YouTube ansehen",
+        "topics": "Sechs Kapitel mit je 25 Sätzen: Alltagsreaktionen, Szenen aus Familie und Zuhause, Romantik, Streit und Entschuldigungen, Szenen aus Büro und Schule sowie Trost, Zuspruch und Abschied.",
+        "coverAlt": "Cover des Hangyul-Lernhefts „150 K-Drama Korean Lines“ (K-드라마 한국어 150문장), Korean Real Life EP01, englische Ausgabe",
+        "previews": {
+          "chapter": "Beispielseite aus Kapitel 1, Reaktionen, die du in jeder Folge hörst: Zu jedem Satz gibt es Koreanisch, Umschrift, die englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog",
+          "review": "Beispielseite vom Ende von Kapitel 1: die letzten beiden Sätze, gefolgt von einer Kapitelwiederholung mit vier Übungen: Bedeutung erkennen, auf Koreanisch ausdrücken, Dialog vervollständigen und passende Antwort finden"
+        },
+        "seoTitle": "150 koreanische K-Drama-Sätze – Kostenloses PDF | Hangyul",
+        "seoDescription": "Kostenloses Hangyul-Lernheft zu Korean Real Life EP01: 150 koreanische Sätze, die du in jedem K-Drama hörst – mit Umschrift, englischer Bedeutung, Dialogen und Übungen."
+      },
+      "krlEp02En": {
+        "title": "Mein Tag auf Koreanisch: 150 Sätze für deinen Tagesablauf",
+        "description": "Erzähle auf Koreanisch von deinem ganzen Tag – mit 150 Sätzen für den Tagesablauf, vom Aufwachen und dem Weg zur Arbeit über Job, Mittagessen und Erledigungen bis zum Schlafengehen. Zu jedem Satz gibt es Umschrift, eine natürliche englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog.",
+        "topics": "Sechs Kapitel mit je 25 Sätzen: Aufwachen und Fertigmachen, der Weg zur Arbeit, Arbeit oder Schule, Mittagessen, Kaffee und Pausen, Erledigungen, Sport und Freunde nach Feierabend sowie der Abend zu Hause.",
+        "coverAlt": "Cover des Hangyul-Lernhefts „My Day in Korean“ (나의 하루 한국어 150문장), Korean Real Life EP02, englische Ausgabe",
+        "previews": {
+          "chapter": "Beispielseite aus Kapitel 1, Aufwachen und Fertigmachen: Zu jedem Satz gibt es Koreanisch, Umschrift, die englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog",
+          "review": "Beispielseite vom Ende von Kapitel 1: die letzten beiden Sätze, gefolgt von einer Kapitelwiederholung mit vier Übungen: Bedeutung erkennen, auf Koreanisch ausdrücken, Dialog vervollständigen und passende Antwort finden"
+        },
+        "seoTitle": "Mein Tag auf Koreanisch: 150 Sätze – Kostenloses PDF | Hangyul",
+        "seoDescription": "Kostenloses Hangyul-Lernheft zu Korean Real Life EP02: 150 koreanische Sätze für deinen Tagesablauf – mit Umschrift, englischer Bedeutung, Dialogen und Übungen."
+      },
+      "krlEp03En": {
+        "title": "Koreanisch für K-Pop-Fans: 150 Ausdrücke, die jeder Fan kennen sollte",
+        "description": "Lerne 150 koreanische Ausdrücke, die jeder K-Pop-Fan kennen sollte – von dem, was Idols zu ihren Fans sagen, über Anfeuern, Konzerte und Fansigns bis zur Reise nach Korea. Zu jedem Ausdruck gibt es Umschrift, eine natürliche englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog.",
+        "topics": "Sechs Kapitel mit je 25 Ausdrücken: was Idols zu ihren Fans sagen, Anfeuern und Komplimente, Konzerte und Tickets, Fansigns und Fanbriefe, Fan-Talk mit Freunden sowie als Fan in Korea unterwegs.",
+        "coverAlt": "Cover des Hangyul-Lernhefts „K-Pop Fan Korean“ (K-팝 팬 한국어 150문장), Korean Real Life EP03, englische Ausgabe",
+        "previews": {
+          "chapter": "Beispielseite aus Kapitel 1, Was Idols zu ihren Fans sagen: Zu jedem Satz gibt es Koreanisch, Umschrift, die englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog",
+          "review": "Beispielseite vom Ende von Kapitel 1: die letzten beiden Sätze, gefolgt von einer Kapitelwiederholung mit vier Übungen: Bedeutung erkennen, auf Koreanisch ausdrücken, Dialog vervollständigen und passende Antwort finden"
+        },
+        "seoTitle": "Koreanisch für K-Pop-Fans: 150 Ausdrücke – Kostenloses PDF | Hangyul",
+        "seoDescription": "Kostenloses Hangyul-Lernheft zu Korean Real Life EP03: 150 koreanische Ausdrücke, die jeder K-Pop-Fan kennen sollte – mit Umschrift, englischer Bedeutung, Dialogen und Übungen."
+      },
+      "krlEp04En": {
+        "title": "150 koreanische Ausdrücke, die Koreaner jeden Tag sagen",
+        "description": "Lerne 150 kurze Ausdrücke, die Koreaner wirklich jeden Tag sagen: schnelle Antworten, Fragen, Bitten, Meinungen, Pläne und Small Talk. Zu jedem Ausdruck gibt es Umschrift, eine natürliche englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog.",
+        "topics": "Sechs Kapitel mit je 25 Ausdrücken: kurze Antworten und Füllwörter, Nachfragen und Rückversichern, Bitten, Gefallen und Angebote, Meinungen und höflicher Widerspruch, Pläne und Verabredungen sowie Small Talk über Wetter, Wochenende, Gesundheit und Essen.",
+        "coverAlt": "Cover des Hangyul-Lernhefts „Everyday Korean Phrases“ (매일 쓰는 한국어 150문장), Korean Real Life EP04, englische Ausgabe",
+        "previews": {
+          "chapter": "Beispielseite aus Kapitel 1, Kurze Antworten und Füllwörter: Zu jedem Satz gibt es Koreanisch, Umschrift, die englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog",
+          "review": "Beispielseite vom Ende von Kapitel 1: die letzten beiden Sätze, gefolgt von einer Kapitelwiederholung mit vier Übungen: Bedeutung erkennen, auf Koreanisch ausdrücken, Dialog vervollständigen und passende Antwort finden"
+        },
+        "seoTitle": "150 koreanische Ausdrücke für jeden Tag – Kostenloses PDF | Hangyul",
+        "seoDescription": "Kostenloses Hangyul-Lernheft zu Korean Real Life EP04: 150 koreanische Ausdrücke, die Koreaner jeden Tag sagen – mit Umschrift, englischer Bedeutung, Dialogen und Übungen."
+      },
+      "krlEp05En": {
+        "title": "Koreanisch für die Korea-Reise: 150 Ausdrücke für deinen ersten Trip",
+        "description": "Mach dich bereit für deine erste Korea-Reise – mit 150 Reiseausdrücken für Flughafen, Verkehrsmittel, Hotel, Shopping, Sightseeing und Notfälle. Zu jedem Ausdruck gibt es Umschrift, eine natürliche englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog.",
+        "topics": "Sechs Kapitel mit je 25 Ausdrücken: Flughafen, Einreise und der Weg in die Stadt, U-Bahn, Bus und Taxi, Hotels und Gästehäuser, Shopping, Bezahlen und Steuerrückerstattung, Sightseeing, Fotos und Wegbeschreibungen sowie Probleme und Notfälle.",
+        "coverAlt": "Cover des Hangyul-Lernhefts „Korea Travel Korean“ (한국 여행 한국어 150문장), Korean Real Life EP05, englische Ausgabe",
+        "previews": {
+          "chapter": "Beispielseite aus Kapitel 1, Flughafen, Einreise und der Weg in die Stadt: Zu jedem Satz gibt es Koreanisch, Umschrift, die englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog",
+          "review": "Beispielseite vom Ende von Kapitel 1: die letzten beiden Sätze, gefolgt von einer Kapitelwiederholung mit vier Übungen: Bedeutung erkennen, auf Koreanisch ausdrücken, Dialog vervollständigen und passende Antwort finden"
+        },
+        "seoTitle": "Koreanisch für die Korea-Reise: 150 Ausdrücke – Kostenloses PDF | Hangyul",
+        "seoDescription": "Kostenloses Hangyul-Lernheft zu Korean Real Life EP05: 150 koreanische Reiseausdrücke für deine erste Korea-Reise – mit Umschrift, englischer Bedeutung, Dialogen und Übungen."
+      },
+      "krlEp06En": {
+        "title": "Langsames Koreanisch zum Einschlafen: 150 ruhige Sätze",
+        "description": "Komm zur Ruhe mit 150 ruhigen koreanischen Sätzen über das Ende des Tages, Regennächte, warmes Essen, liebe Worte, entspannte Wochenenden und das Gute-Nacht-Sagen. Zu jedem Satz gibt es Umschrift, eine natürliche englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog.",
+        "topics": "Sechs Kapitel mit je 25 Sätzen: den Tag ausklingen lassen, Regen, Nacht und Jahreszeiten, Tee, warmes Essen und kleine Freuden, sanfte Gefühle und liebe Worte, ein entspanntes Wochenende sowie gute Nacht und bis morgen.",
+        "coverAlt": "Cover des Hangyul-Lernhefts „Slow Korean for Sleep“ (잠들기 전 한국어 150문장), Korean Real Life EP06, englische Ausgabe",
+        "previews": {
+          "chapter": "Beispielseite aus Kapitel 1, Den Tag ausklingen lassen: Zu jedem Satz gibt es Koreanisch, Umschrift, die englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog",
+          "review": "Beispielseite vom Ende von Kapitel 1: die letzten beiden Sätze, gefolgt von einer Kapitelwiederholung mit vier Übungen: Bedeutung erkennen, auf Koreanisch ausdrücken, Dialog vervollständigen und passende Antwort finden"
+        },
+        "seoTitle": "Langsames Koreanisch zum Einschlafen: 150 Sätze – Kostenloses PDF | Hangyul",
+        "seoDescription": "Kostenloses Hangyul-Lernheft zu Korean Real Life EP06: 150 ruhige, langsame koreanische Sätze zum Einschlafen – mit Umschrift, englischer Bedeutung, Dialogen und Übungen."
+      },
+      "krlEp07En": {
+        "title": "K-Drama-Romantik auf Koreanisch: 150 Liebessätze",
+        "description": "Erlebe eine K-Drama-Liebesgeschichte in 150 koreanischen Sätzen – vom ersten Treffen und dem ersten Herzklopfen über Geständnisse, Dates, Streit und Trennung bis zur Versöhnung. Zu jedem Satz gibt es Umschrift, eine natürliche englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog.",
+        "topics": "Sechs Kapitel mit je 25 Sätzen: erstes Treffen und erstes Herzklopfen, Flirten, Texten und nach einem Date fragen, Liebesgeständnis und erste Dates, das Leben als Paar, Eifersucht, Streit und Missverständnisse sowie Trennung, Sehnsucht und Wieder-Zusammenkommen.",
+        "coverAlt": "Cover des Hangyul-Lernhefts „K-Drama Love Lines“ (K-드라마 로맨스 한국어 150문장), Korean Real Life EP07, englische Ausgabe",
+        "previews": {
+          "chapter": "Beispielseite aus Kapitel 1, Erstes Treffen und erstes Herzklopfen: Zu jedem Satz gibt es Koreanisch, Umschrift, die englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog",
+          "review": "Beispielseite vom Ende von Kapitel 1: die letzten beiden Sätze, gefolgt von einer Kapitelwiederholung mit vier Übungen: Bedeutung erkennen, auf Koreanisch ausdrücken, Dialog vervollständigen und passende Antwort finden"
+        },
+        "seoTitle": "K-Drama-Romantik: 150 koreanische Liebessätze – Kostenloses PDF | Hangyul",
+        "seoDescription": "Kostenloses Hangyul-Lernheft zu Korean Real Life EP07: 150 koreanische Liebessätze aus K-Drama-Romanzen – mit Umschrift, englischer Bedeutung, Dialogen und Übungen."
+      },
+      "krlEp08En": {
+        "title": "Klingen wie ein Muttersprachler: 150 lockere koreanische Reaktionen",
+        "description": "Klinge natürlicher – mit 150 lockeren koreanischen Reaktionen für Überraschung, Begeisterung, Ärger, Necken, Zustimmen und Neinsagen. Zu jeder Reaktion gibt es Umschrift, eine natürliche englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog.",
+        "topics": "Sechs Kapitel mit je 25 Reaktionen: Überraschung und Ungläubigkeit, Begeisterung, Lob und Hype, Ärger, Müdigkeit und Beschwerden, Slang rund ums Essen, Ausgehen und Wochenende, Necken und freundschaftliches Geplänkel sowie lockeres Zustimmen, Ablehnen und Abschließen.",
+        "coverAlt": "Cover des Hangyul-Lernhefts „Sound Like a Native“ (원어민 리액션 한국어 150문장), Korean Real Life EP08, englische Ausgabe",
+        "previews": {
+          "chapter": "Beispielseite aus Kapitel 1, Überraschung und Ungläubigkeit: Zu jedem Satz gibt es Koreanisch, Umschrift, die englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog",
+          "review": "Beispielseite vom Ende von Kapitel 1: die letzten beiden Sätze, gefolgt von einer Kapitelwiederholung mit vier Übungen: Bedeutung erkennen, auf Koreanisch ausdrücken, Dialog vervollständigen und passende Antwort finden"
+        },
+        "seoTitle": "150 lockere koreanische Reaktionen – Kostenloses PDF | Hangyul",
+        "seoDescription": "Kostenloses Hangyul-Lernheft zu Korean Real Life EP08: 150 lockere koreanische Reaktionen, die nach Muttersprachler klingen – mit Umschrift, englischer Bedeutung, Dialogen und Übungen."
+      },
+      "krlEp09En": {
+        "title": "30 koreanische Satzmuster, die du jeden Tag brauchst",
+        "description": "Lerne 30 koreanische Satzmuster für den Alltag anhand von 150 Beispielsätzen: Wünsche, Können, Müssen, Pläne, Gedanken verbinden und Erfahrungen. Zu jedem Satz gibt es Umschrift, eine natürliche englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog.",
+        "topics": "Sechs Kapitel mit je 25 Sätzen: Wünschen und Mögen, Können und Erlaubnis, Müssen und Ratschläge, Pläne und Vermutungen, Gedanken verbinden sowie Erfahrung und Zustand.",
+        "coverAlt": "Cover des Hangyul-Lernhefts „30 Korean Sentence Patterns“ (한국어 문형 30 예문 150), Korean Real Life EP09, englische Ausgabe",
+        "previews": {
+          "chapter": "Beispielseite aus Kapitel 1, Wünschen und Mögen: Zu jedem Satz gibt es Koreanisch, Umschrift, die englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog",
+          "review": "Beispielseite vom Ende von Kapitel 1: die letzten beiden Sätze, gefolgt von einer Kapitelwiederholung mit vier Übungen: Bedeutung erkennen, auf Koreanisch ausdrücken, Dialog vervollständigen und passende Antwort finden"
+        },
+        "seoTitle": "30 koreanische Satzmuster für jeden Tag – Kostenloses PDF | Hangyul",
+        "seoDescription": "Kostenloses Hangyul-Lernheft zu Korean Real Life EP09: 30 koreanische Satzmuster für den Alltag in 150 Beispielsätzen – mit Umschrift, englischer Bedeutung, Dialogen und Übungen."
+      },
+      "krlEp10En": {
+        "title": "Essen gehen in Korea: 150 koreanische Ausdrücke",
+        "description": "Bestelle selbstbewusst – mit 150 koreanischen Ausdrücken für Restaurants, Cafés, Bezahlen, Essen zum Mitnehmen, Lieferdienste, Convenience-Stores und Streetfood. Zu jedem Ausdruck gibt es Umschrift, eine natürliche englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog.",
+        "topics": "Sechs Kapitel mit je 25 Ausdrücken: Ankommen, Tische und Warten, Essen bestellen, während des Essens, Cafés und Desserts, Bezahlen, getrennte Rechnung und Mitnehmen sowie Lieferdienste, Convenience-Stores und Streetfood.",
+        "coverAlt": "Cover des Hangyul-Lernhefts „Eating Out in Korea“ (한국 식당 한국어 150문장), Korean Real Life EP10, englische Ausgabe",
+        "previews": {
+          "chapter": "Beispielseite aus Kapitel 1, Ankommen, Tische und Warten: Zu jedem Satz gibt es Koreanisch, Umschrift, die englische Bedeutung, einen Verwendungshinweis und einen kurzen Dialog",
+          "review": "Beispielseite vom Ende von Kapitel 1: die letzten beiden Sätze, gefolgt von der ersten Hälfte der Kapitelwiederholung: Bedeutung erkennen und auf Koreanisch ausdrücken"
+        },
+        "seoTitle": "Essen gehen in Korea: 150 koreanische Ausdrücke – Kostenloses PDF | Hangyul",
+        "seoDescription": "Kostenloses Hangyul-Lernheft zu Korean Real Life EP10: 150 koreanische Ausdrücke fürs Essengehen in Korea – mit Umschrift, englischer Bedeutung, Dialogen und Übungen."
       }
     },
     "index": {

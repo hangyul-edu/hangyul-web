@@ -271,6 +271,30 @@
             "body": "Ogni unità si chiude con un ripasso in cinque parti e un’autovalutazione. Controlla le risposte nelle soluzioni, poi segui il planner di ripasso per i giorni 1, 3, 7, 14 e 30."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Guida allo studio gratuita",
+        "title": "150 frasi coreane della vita reale",
+        "statItems": "{count, plural, one {frase della vita reale} other {frasi della vita reale}}",
+        "closingTitle": "Porta sempre con te le 150 frasi",
+        "closingBody": "Scarica la guida gratis e ripassa il coreano della vita reale quando vuoi.",
+        "features": {
+          "sentences": {
+            "title": "150 frasi in 6 capitoli tematici"
+          },
+          "conversation": {
+            "title": "Una conversazione reale per ogni frase",
+            "body": "Ogni frase è accompagnata da una breve conversazione naturale e dal suo contesto, così vedi quando e come la dicono davvero i coreani."
+          },
+          "romanization": {
+            "title": "Significato + romanizzazione + note d’uso",
+            "body": "Segui il coreano con la romanizzazione, un significato naturale in inglese e una breve nota che spiega sfumature, livello di cortesia e uso."
+          },
+          "review": {
+            "title": "Ripassi per capitolo + ripasso veloce",
+            "body": "Mettiti alla prova dopo ogni capitolo, controlla le soluzioni e spunta tutte le 150 frasi nella checklist di ripasso veloce in fondo alla guida."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "Vocabolario TOPIK livello 6: Avanzato — PDF gratuito | Hangyul",
         "seoDescription": "Guida gratuita Hangyul: 450 parole TOPIK di livello avanzato in 18 unità, con esempi originali, romanizzazione, ripassi, planner di ripasso e checklist di frequenza."
+      },
+      "krlEp01En": {
+        "title": "150 battute in coreano che senti in ogni K-drama",
+        "description": "Impara 150 battute che senti in ogni K-drama, dalle reazioni al volo come 헐 e 대박 alle dichiarazioni d’amore, ai litigi e agli addii. Ogni battuta ha la romanizzazione, un significato naturale in inglese, una nota d’uso e una breve conversazione.",
+        "youtubeCta": "Guarda l'EP.01 su YouTube",
+        "topics": "Sei capitoli da 25 battute ciascuno: reazioni di tutti i giorni, scene in famiglia e a casa, storie d’amore, litigi e scuse, scene in ufficio e a scuola, e conforto, sostegno e addii.",
+        "coverAlt": "Copertina della guida allo studio Hangyul “150 K-Drama Korean Lines” (K-드라마 한국어 150문장), Korean Real Life EP01, edizione inglese",
+        "previews": {
+          "chapter": "Pagina di esempio del capitolo 1, Le reazioni che senti in ogni episodio: ogni frase riporta il coreano, la romanizzazione, il significato in inglese, una nota d’uso e una breve conversazione",
+          "review": "Pagina di esempio della fine del capitolo 1: le ultime due frasi, seguite da un ripasso del capitolo con quattro esercizi: cosa significa, come si dice in coreano, completa la conversazione e cosa diresti"
+        },
+        "seoTitle": "150 battute in coreano dei K-drama — Guida PDF gratuita | Hangyul",
+        "seoDescription": "Scarica la guida gratuita Hangyul Korean Real Life EP01: 150 battute in coreano che senti in ogni K-drama, con romanizzazione, significati in inglese e ripassi."
+      },
+      "krlEp02En": {
+        "title": "La mia giornata in coreano: 150 frasi della routine quotidiana",
+        "description": "Racconta tutta la tua giornata in coreano con 150 frasi della routine quotidiana, dal risveglio e dal tragitto al lavoro, al pranzo, alle commissioni e all’ora di andare a letto. Ogni frase ha la romanizzazione, un significato naturale in inglese, una nota d’uso e una breve conversazione.",
+        "topics": "Sei capitoli da 25 frasi ciascuno: sveglia e preparativi, il tragitto, lavoro o scuola, pranzo, caffè e pause, commissioni, sport e amici dopo il lavoro, e la sera a casa.",
+        "coverAlt": "Copertina della guida allo studio Hangyul “My Day in Korean” (나의 하루 한국어 150문장), Korean Real Life EP02, edizione inglese",
+        "previews": {
+          "chapter": "Pagina di esempio del capitolo 1, Sveglia e preparativi: ogni frase riporta il coreano, la romanizzazione, il significato in inglese, una nota d’uso e una breve conversazione",
+          "review": "Pagina di esempio della fine del capitolo 1: le ultime due frasi, seguite da un ripasso del capitolo con quattro esercizi: cosa significa, come si dice in coreano, completa la conversazione e cosa diresti"
+        },
+        "seoTitle": "La mia giornata in coreano: 150 frasi quotidiane — PDF gratuito | Hangyul",
+        "seoDescription": "Scarica la guida gratuita Hangyul Korean Real Life EP02: 150 frasi della routine quotidiana in coreano, con romanizzazione, significati in inglese e ripassi."
+      },
+      "krlEp03En": {
+        "title": "Il coreano dei fan del K-pop: 150 espressioni da conoscere",
+        "description": "Impara 150 espressioni in coreano che ogni fan del K-pop dovrebbe conoscere: quello che gli idol dicono ai fan, il tifo, i concerti, i fansign e un viaggio in Corea. Ogni espressione ha la romanizzazione, un significato naturale in inglese, una nota d’uso e una breve conversazione.",
+        "topics": "Sei capitoli da 25 espressioni ciascuno: quello che gli idol dicono ai fan, tifo e complimenti, concerti e biglietti, fansign e lettere, chiacchiere tra fan, e visitare la Corea da fan.",
+        "coverAlt": "Copertina della guida allo studio Hangyul “K-Pop Fan Korean” (K-팝 팬 한국어 150문장), Korean Real Life EP03, edizione inglese",
+        "previews": {
+          "chapter": "Pagina di esempio del capitolo 1, Quello che gli idol dicono ai fan: ogni frase riporta il coreano, la romanizzazione, il significato in inglese, una nota d’uso e una breve conversazione",
+          "review": "Pagina di esempio della fine del capitolo 1: le ultime due frasi, seguite da un ripasso del capitolo con quattro esercizi: cosa significa, come si dice in coreano, completa la conversazione e cosa diresti"
+        },
+        "seoTitle": "Il coreano dei fan del K-pop: 150 espressioni — PDF gratuito | Hangyul",
+        "seoDescription": "Scarica la guida gratuita Hangyul Korean Real Life EP03: 150 espressioni in coreano che ogni fan del K-pop dovrebbe conoscere, con romanizzazione, significati in inglese e ripassi."
+      },
+      "krlEp04En": {
+        "title": "150 espressioni che i coreani usano ogni giorno",
+        "description": "Impara 150 espressioni brevi che i coreani usano ogni giorno: risposte rapide, domande, richieste, opinioni, programmi e chiacchiere. Ogni espressione ha la romanizzazione, un significato naturale in inglese, una nota d’uso e una breve conversazione.",
+        "topics": "Sei capitoli da 25 espressioni ciascuno: risposte brevi e intercalari, chiedere e verificare, richieste, favori e offerte, opinioni e disaccordo garbato, programmi e appuntamenti, e chiacchiere su tempo, weekend, salute e cibo.",
+        "coverAlt": "Copertina della guida allo studio Hangyul “Everyday Korean Phrases” (매일 쓰는 한국어 150문장), Korean Real Life EP04, edizione inglese",
+        "previews": {
+          "chapter": "Pagina di esempio del capitolo 1, Risposte brevi e intercalari: ogni frase riporta il coreano, la romanizzazione, il significato in inglese, una nota d’uso e una breve conversazione",
+          "review": "Pagina di esempio della fine del capitolo 1: le ultime due frasi, seguite da un ripasso del capitolo con quattro esercizi: cosa significa, come si dice in coreano, completa la conversazione e cosa diresti"
+        },
+        "seoTitle": "150 espressioni coreane di ogni giorno — Guida PDF gratuita | Hangyul",
+        "seoDescription": "Scarica la guida gratuita Hangyul Korean Real Life EP04: 150 espressioni che i coreani usano ogni giorno, con romanizzazione, significati in inglese e ripassi."
+      },
+      "krlEp05En": {
+        "title": "Coreano per viaggiare in Corea: 150 espressioni per il primo viaggio",
+        "description": "Preparati al tuo primo viaggio in Corea con 150 espressioni di viaggio per aeroporto, trasporti, hotel, shopping, visite turistiche ed emergenze. Ogni espressione ha la romanizzazione, un significato naturale in inglese, una nota d’uso e una breve conversazione.",
+        "topics": "Sei capitoli da 25 espressioni ciascuno: aeroporto, immigrazione e arrivo in città, metro, autobus e taxi, hotel e guesthouse, shopping, pagamenti e rimborso delle tasse, visite turistiche, foto e indicazioni, e problemi ed emergenze.",
+        "coverAlt": "Copertina della guida allo studio Hangyul “Korea Travel Korean” (한국 여행 한국어 150문장), Korean Real Life EP05, edizione inglese",
+        "previews": {
+          "chapter": "Pagina di esempio del capitolo 1, Aeroporto, immigrazione e arrivo in città: ogni frase riporta il coreano, la romanizzazione, il significato in inglese, una nota d’uso e una breve conversazione",
+          "review": "Pagina di esempio della fine del capitolo 1: le ultime due frasi, seguite da un ripasso del capitolo con quattro esercizi: cosa significa, come si dice in coreano, completa la conversazione e cosa diresti"
+        },
+        "seoTitle": "Coreano per viaggiare: 150 espressioni utili — PDF gratuito | Hangyul",
+        "seoDescription": "Scarica la guida gratuita Hangyul Korean Real Life EP05: 150 espressioni di viaggio in coreano per il tuo primo viaggio in Corea, con romanizzazione, significati in inglese e ripassi."
+      },
+      "krlEp06En": {
+        "title": "Coreano lento per dormire: 150 frasi rilassanti",
+        "description": "Rilassati con 150 frasi tranquille in coreano sulla fine della giornata, le notti di pioggia, il cibo caldo, le parole gentili, i weekend senza fretta e la buonanotte. Ogni frase ha la romanizzazione, un significato naturale in inglese, una nota d’uso e una breve conversazione.",
+        "topics": "Sei capitoli da 25 frasi ciascuno: la fine della giornata, pioggia, notte e stagioni, tè, cibo caldo e piccoli piaceri, sentimenti teneri e parole gentili, un weekend senza fretta, e buonanotte e a domani.",
+        "coverAlt": "Copertina della guida allo studio Hangyul “Slow Korean for Sleep” (잠들기 전 한국어 150문장), Korean Real Life EP06, edizione inglese",
+        "previews": {
+          "chapter": "Pagina di esempio del capitolo 1, La fine della giornata: ogni frase riporta il coreano, la romanizzazione, il significato in inglese, una nota d’uso e una breve conversazione",
+          "review": "Pagina di esempio della fine del capitolo 1: le ultime due frasi, seguite da un ripasso del capitolo con quattro esercizi: cosa significa, come si dice in coreano, completa la conversazione e cosa diresti"
+        },
+        "seoTitle": "Coreano lento per dormire: 150 frasi rilassanti — PDF gratuito | Hangyul",
+        "seoDescription": "Scarica la guida gratuita Hangyul Korean Real Life EP06: 150 frasi rilassanti in coreano lento da ascoltare prima di dormire, con romanizzazione, significati in inglese e ripassi."
+      },
+      "krlEp07En": {
+        "title": "Il coreano romantico dei K-drama: 150 frasi d’amore",
+        "description": "Segui una storia d’amore da K-drama in 150 battute in coreano, dal primo incontro e da una cotta che cresce alle dichiarazioni, agli appuntamenti, ai litigi, alle rotture e al ritorno insieme. Ogni battuta ha la romanizzazione, un significato naturale in inglese, una nota d’uso e una breve conversazione.",
+        "topics": "Sei capitoli da 25 battute ciascuno: il primo incontro e una cotta che cresce, flirt, messaggi e inviti a uscire, dichiarazione e primi appuntamenti, la vita di coppia, gelosia, litigi e malintesi, e rotture, nostalgia e ritorni di fiamma.",
+        "coverAlt": "Copertina della guida allo studio Hangyul “K-Drama Love Lines” (K-드라마 로맨스 한국어 150문장), Korean Real Life EP07, edizione inglese",
+        "previews": {
+          "chapter": "Pagina di esempio del capitolo 1, Il primo incontro e una cotta che cresce: ogni frase riporta il coreano, la romanizzazione, il significato in inglese, una nota d’uso e una breve conversazione",
+          "review": "Pagina di esempio della fine del capitolo 1: le ultime due frasi, seguite da un ripasso del capitolo con quattro esercizi: cosa significa, come si dice in coreano, completa la conversazione e cosa diresti"
+        },
+        "seoTitle": "Il coreano romantico dei K-drama: 150 frasi d’amore — PDF gratuito | Hangyul",
+        "seoDescription": "Scarica la guida gratuita Hangyul Korean Real Life EP07: 150 frasi d’amore in coreano dai K-drama romantici, con romanizzazione, significati in inglese e ripassi."
+      },
+      "krlEp08En": {
+        "title": "Parla come un madrelingua: 150 reazioni informali in coreano",
+        "description": "Parla in modo più naturale con 150 reazioni informali in coreano per esprimere sorpresa, entusiasmo, fastidio, prendere in giro, dire di sì e dire di no. Ogni reazione ha la romanizzazione, un significato naturale in inglese, una nota d’uso e una breve conversazione.",
+        "topics": "Sei capitoli da 25 reazioni ciascuno: sorpresa e incredulità, entusiasmo, complimenti ed euforia, fastidio, stanchezza e lamentele, cibo, uscite e slang del weekend, prese in giro e battute tra amici, e come dire di sì, rifiutare e chiudere il discorso in modo informale.",
+        "coverAlt": "Copertina della guida allo studio Hangyul “Sound Like a Native” (원어민 리액션 한국어 150문장), Korean Real Life EP08, edizione inglese",
+        "previews": {
+          "chapter": "Pagina di esempio del capitolo 1, Sorpresa e incredulità: ogni frase riporta il coreano, la romanizzazione, il significato in inglese, una nota d’uso e una breve conversazione",
+          "review": "Pagina di esempio della fine del capitolo 1: le ultime due frasi, seguite da un ripasso del capitolo con quattro esercizi: cosa significa, come si dice in coreano, completa la conversazione e cosa diresti"
+        },
+        "seoTitle": "Parla come un madrelingua: 150 reazioni in coreano — PDF gratuito | Hangyul",
+        "seoDescription": "Scarica la guida gratuita Hangyul Korean Real Life EP08: 150 reazioni informali in coreano per parlare come un madrelingua, con romanizzazione, significati in inglese e ripassi."
+      },
+      "krlEp09En": {
+        "title": "30 strutture di frase coreane che ti servono ogni giorno",
+        "description": "Impara 30 strutture di frase coreane di uso quotidiano attraverso 150 frasi di esempio: desiderio, capacità, obbligo, programmi, collegamento delle idee ed esperienza. Ogni frase ha la romanizzazione, un significato naturale in inglese, una nota d’uso e una breve conversazione.",
+        "topics": "Sei capitoli da 25 frasi ciascuno: desideri e gusti, capacità e permesso, obbligo e consigli, programmi e supposizioni, collegamento delle idee, ed esperienza e stato.",
+        "coverAlt": "Copertina della guida allo studio Hangyul “30 Korean Sentence Patterns” (한국어 문형 30 예문 150), Korean Real Life EP09, edizione inglese",
+        "previews": {
+          "chapter": "Pagina di esempio del capitolo 1, Desideri e gusti: ogni frase riporta il coreano, la romanizzazione, il significato in inglese, una nota d’uso e una breve conversazione",
+          "review": "Pagina di esempio della fine del capitolo 1: le ultime due frasi, seguite da un ripasso del capitolo con quattro esercizi: cosa significa, come si dice in coreano, completa la conversazione e cosa diresti"
+        },
+        "seoTitle": "30 strutture di frase coreane per ogni giorno — PDF gratuito | Hangyul",
+        "seoDescription": "Scarica la guida gratuita Hangyul Korean Real Life EP09: 30 strutture di frase coreane di uso quotidiano in 150 frasi di esempio, con romanizzazione, significati in inglese e ripassi."
+      },
+      "krlEp10En": {
+        "title": "Mangiare fuori in Corea: 150 espressioni in coreano",
+        "description": "Ordina con sicurezza grazie a 150 espressioni in coreano per ristoranti, caffetterie, pagamento, asporto, consegne a domicilio, minimarket e street food. Ogni espressione ha la romanizzazione, un significato naturale in inglese, una nota d’uso e una breve conversazione.",
+        "topics": "Sei capitoli da 25 espressioni ciascuno: arrivo, tavoli e attesa, ordinare, durante il pasto, caffetterie e dolci, pagare, dividere il conto e asporto, e consegne a domicilio, minimarket e street food.",
+        "coverAlt": "Copertina della guida allo studio Hangyul “Eating Out in Korea” (한국 식당 한국어 150문장), Korean Real Life EP10, edizione inglese",
+        "previews": {
+          "chapter": "Pagina di esempio del capitolo 1, Arrivo, tavoli e attesa: ogni frase riporta il coreano, la romanizzazione, il significato in inglese, una nota d’uso e una breve conversazione",
+          "review": "Pagina di esempio della fine del capitolo 1: le ultime due frasi, seguite dalla prima metà del ripasso del capitolo: cosa significa e come si dice in coreano"
+        },
+        "seoTitle": "Mangiare fuori in Corea: 150 espressioni in coreano — PDF gratuito | Hangyul",
+        "seoDescription": "Scarica la guida gratuita Hangyul Korean Real Life EP10: 150 espressioni in coreano per mangiare fuori in Corea, con romanizzazione, significati in inglese e ripassi."
       }
     },
     "index": {

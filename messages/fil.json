@@ -271,6 +271,30 @@
             "body": "Nagtatapos ang bawat yunit sa limang-bahaging review at self-check. I-check ang mga sagot sa answer key, saka sundin ang review planner sa Araw 1, 3, 7, 14, at 30."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Libreng Study Guide",
+        "title": "150 Pangungusap sa Korean Mula sa Totoong Buhay",
+        "statItems": "{count, plural, one {pangungusap mula sa totoong buhay} other {pangungusap mula sa totoong buhay}}",
+        "closingTitle": "Dalhin ang lahat ng 150 pangungusap saan ka man magpunta",
+        "closingBody": "I-download ang guide nang libre at mag-review ng Korean mula sa totoong buhay kahit kailan mo gusto.",
+        "features": {
+          "sentences": {
+            "title": "150 pangungusap sa 6 na kabanata ayon sa paksa"
+          },
+          "conversation": {
+            "title": "Totoong usapan para sa bawat pangungusap",
+            "body": "May kasamang maikli at natural na usapan at ang sitwasyon nito ang bawat pangungusap, para makita mo kung kailan at paano talaga ito sinasabi ng mga Koreano."
+          },
+          "romanization": {
+            "title": "Kahulugan + romanization + paliwanag sa paggamit",
+            "body": "Sundan ang Korean gamit ang romanization, natural na kahulugan sa Ingles, at maikling paliwanag tungkol sa nuance, antas ng paggalang, at paggamit."
+          },
+          "review": {
+            "title": "Chapter review + mabilisang review",
+            "body": "Subukan ang sarili pagkatapos ng bawat kabanata, i-check ang answer key, at i-tsek ang lahat ng 150 pangungusap sa quick-review checklist sa dulo."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "Mga Salitang Korean para sa TOPIK Antas 6: Advanced — Libreng PDF | Hangyul",
         "seoDescription": "Libreng Hangyul guide: 450 salita sa TOPIK (advanced) sa 18 yunit, may orihinal na halimbawa, romanization, review sa bawat yunit, spaced review planner, at frequency checklist."
+      },
+      "krlEp01En": {
+        "title": "150 Linya sa Korean na Maririnig Mo sa Bawat K-Drama",
+        "description": "Alamin ang 150 linyang maririnig mo sa bawat K-drama, mula sa mabibilis na reaksyon gaya ng 헐 at 대박 hanggang sa pagtatapat ng pag-ibig, pagtatalo, at pamamaalam. Bawat linya ay may romanization, natural na kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan.",
+        "youtubeCta": "Panoorin ang EP.01 sa YouTube",
+        "topics": "Anim na kabanata na may tig-25 linya: pang-araw-araw na reaksyon, mga eksena sa pamilya at bahay, romansa, pagtatalo at paghingi ng tawad, mga eksena sa opisina at paaralan, at pag-aliw, suporta, at pamamaalam.",
+        "coverAlt": "Cover ng Hangyul study guide na “150 K-Drama Korean Lines” (K-드라마 한국어 150문장), Korean Real Life EP01, edisyong Ingles",
+        "previews": {
+          "chapter": "Halimbawang pahina mula sa Kabanata 1, Mga Reaksyong Maririnig Mo sa Bawat Episode: bawat pangungusap ay may Korean, romanization, kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan",
+          "review": "Halimbawang pahina mula sa dulo ng Kabanata 1: ang huling dalawang pangungusap, kasunod ang chapter review na may apat na pagsasanay: ano ang ibig sabihin, paano ito sabihin sa Korean, kumpletuhin ang usapan, at ano ang sasabihin mo"
+        },
+        "seoTitle": "150 Linya sa Korean Mula sa K-Drama — Libreng Study Guide PDF | Hangyul",
+        "seoDescription": "Libreng Hangyul Korean Real Life EP01 study guide: 150 linya sa Korean na maririnig mo sa bawat K-drama, may romanization, kahulugan sa Ingles, at mga usapan."
+      },
+      "krlEp02En": {
+        "title": "Ang Araw Ko sa Korean: 150 Pangungusap Tungkol sa Araw-araw na Gawain",
+        "description": "Ikuwento ang buong araw mo sa Korean gamit ang 150 pangungusap tungkol sa araw-araw na gawain, mula paggising at pagbiyahe hanggang trabaho, tanghalian, mga lakad, at pagtulog. Bawat pangungusap ay may romanization, natural na kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan.",
+        "topics": "Anim na kabanata na may tig-25 pangungusap: paggising at paghahanda, pagbiyahe papasok, trabaho o paaralan, tanghalian, kape, at pahinga, mga lakad pagkatapos ng trabaho, ehersisyo, at mga kaibigan, at gabi sa bahay.",
+        "coverAlt": "Cover ng Hangyul study guide na “My Day in Korean” (나의 하루 한국어 150문장), Korean Real Life EP02, edisyong Ingles",
+        "previews": {
+          "chapter": "Halimbawang pahina mula sa Kabanata 1, Paggising at Paghahanda: bawat pangungusap ay may Korean, romanization, kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan",
+          "review": "Halimbawang pahina mula sa dulo ng Kabanata 1: ang huling dalawang pangungusap, kasunod ang chapter review na may apat na pagsasanay: ano ang ibig sabihin, paano ito sabihin sa Korean, kumpletuhin ang usapan, at ano ang sasabihin mo"
+        },
+        "seoTitle": "Ang Araw Ko sa Korean: 150 Pangungusap — Libreng PDF | Hangyul",
+        "seoDescription": "Libreng Hangyul Korean Real Life EP02 study guide: 150 pangungusap sa Korean tungkol sa araw-araw na gawain, may romanization, kahulugan sa Ingles, at mga usapan."
+      },
+      "krlEp03En": {
+        "title": "Korean para sa K-Pop Fan: 150 Pariralang Dapat Alam ng Bawat Fan",
+        "description": "Alamin ang 150 parirala sa Korean na dapat alam ng bawat K-pop fan, mula sa sinasabi ng mga idol sa fans hanggang sa pag-cheer, concert, fan sign, at pagbisita sa Korea. Bawat parirala ay may romanization, natural na kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan.",
+        "topics": "Anim na kabanata na may tig-25 parirala: mga sinasabi ng idol sa fans, pag-cheer at papuri, concert at ticket, fan sign at mga sulat, kuwentuhan ng magkakaibigang fan, at pagbisita sa Korea bilang fan.",
+        "coverAlt": "Cover ng Hangyul study guide na “K-Pop Fan Korean” (K-팝 팬 한국어 150문장), Korean Real Life EP03, edisyong Ingles",
+        "previews": {
+          "chapter": "Halimbawang pahina mula sa Kabanata 1, Mga Sinasabi ng Idol sa Fans: bawat pangungusap ay may Korean, romanization, kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan",
+          "review": "Halimbawang pahina mula sa dulo ng Kabanata 1: ang huling dalawang pangungusap, kasunod ang chapter review na may apat na pagsasanay: ano ang ibig sabihin, paano ito sabihin sa Korean, kumpletuhin ang usapan, at ano ang sasabihin mo"
+        },
+        "seoTitle": "Korean para sa K-Pop Fan: 150 Parirala — Libreng PDF | Hangyul",
+        "seoDescription": "Libreng Hangyul Korean Real Life EP03 study guide: 150 parirala sa Korean na dapat alam ng bawat K-pop fan, may romanization, kahulugan sa Ingles, at mga usapan."
+      },
+      "krlEp04En": {
+        "title": "150 Parirala sa Korean na Sinasabi ng mga Koreano Araw-araw",
+        "description": "Alamin ang 150 maiikling pariralang sinasabi ng mga Koreano araw-araw: mabibilis na sagot, tanong, pakiusap, opinyon, plano, at kuwentuhan. Bawat parirala ay may romanization, natural na kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan.",
+        "topics": "Anim na kabanata na may tig-25 parirala: maiikling sagot at filler, pagtatanong at pagtiyak, pakiusap, pabor, at alok, opinyon at magalang na pagtutol, mga plano at appointment, at kuwentuhan tungkol sa panahon, weekend, kalusugan, at pagkain.",
+        "coverAlt": "Cover ng Hangyul study guide na “Everyday Korean Phrases” (매일 쓰는 한국어 150문장), Korean Real Life EP04, edisyong Ingles",
+        "previews": {
+          "chapter": "Halimbawang pahina mula sa Kabanata 1, Maiikling Sagot at Filler: bawat pangungusap ay may Korean, romanization, kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan",
+          "review": "Halimbawang pahina mula sa dulo ng Kabanata 1: ang huling dalawang pangungusap, kasunod ang chapter review na may apat na pagsasanay: ano ang ibig sabihin, paano ito sabihin sa Korean, kumpletuhin ang usapan, at ano ang sasabihin mo"
+        },
+        "seoTitle": "150 Parirala sa Korean na Gamit Araw-araw — Libreng PDF | Hangyul",
+        "seoDescription": "Libreng Hangyul Korean Real Life EP04 study guide: 150 parirala sa Korean na sinasabi ng mga Koreano araw-araw, may romanization, kahulugan sa Ingles, at mga usapan."
+      },
+      "krlEp05En": {
+        "title": "Korean para sa Biyahe sa Korea: 150 Parirala para sa Una Mong Trip",
+        "description": "Maghanda para sa una mong biyahe sa Korea gamit ang 150 pariralang pambiyahe para sa airport, transportasyon, hotel, pamimili, pamamasyal, at emergency. Bawat parirala ay may romanization, natural na kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan.",
+        "topics": "Anim na kabanata na may tig-25 parirala: airport, immigration, at pagpunta sa lungsod, subway, bus, at taxi, hotel at guesthouse, pamimili, pagbabayad, at tax refund, pamamasyal, litrato, at direksyon, at mga problema at emergency.",
+        "coverAlt": "Cover ng Hangyul study guide na “Korea Travel Korean” (한국 여행 한국어 150문장), Korean Real Life EP05, edisyong Ingles",
+        "previews": {
+          "chapter": "Halimbawang pahina mula sa Kabanata 1, Airport, Immigration, at Pagpunta sa Lungsod: bawat pangungusap ay may Korean, romanization, kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan",
+          "review": "Halimbawang pahina mula sa dulo ng Kabanata 1: ang huling dalawang pangungusap, kasunod ang chapter review na may apat na pagsasanay: ano ang ibig sabihin, paano ito sabihin sa Korean, kumpletuhin ang usapan, at ano ang sasabihin mo"
+        },
+        "seoTitle": "Korean para sa Biyahe sa Korea: 150 Parirala — Libreng PDF | Hangyul",
+        "seoDescription": "Libreng Hangyul Korean Real Life EP05 study guide: 150 pariralang pambiyahe sa Korean para sa una mong trip sa Korea, may romanization, kahulugan sa Ingles, at mga usapan."
+      },
+      "krlEp06En": {
+        "title": "Mabagal na Korean Bago Matulog: 150 Payapang Pangungusap",
+        "description": "Mag-relax gamit ang 150 payapang pangungusap sa Korean tungkol sa pagtatapos ng araw, maulang gabi, mainit na pagkain, mababait na salita, mabagal na weekend, at pagsasabi ng good night. Bawat pangungusap ay may romanization, natural na kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan.",
+        "topics": "Anim na kabanata na may tig-25 pangungusap: pagtatapos ng araw, ulan, gabi, at mga panahon, tsaa, mainit na pagkain, at maliliit na ginhawa, banayad na damdamin at mababait na salita, mabagal na weekend, at good night at kita tayo bukas.",
+        "coverAlt": "Cover ng Hangyul study guide na “Slow Korean for Sleep” (잠들기 전 한국어 150문장), Korean Real Life EP06, edisyong Ingles",
+        "previews": {
+          "chapter": "Halimbawang pahina mula sa Kabanata 1, Pagtatapos ng Araw: bawat pangungusap ay may Korean, romanization, kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan",
+          "review": "Halimbawang pahina mula sa dulo ng Kabanata 1: ang huling dalawang pangungusap, kasunod ang chapter review na may apat na pagsasanay: ano ang ibig sabihin, paano ito sabihin sa Korean, kumpletuhin ang usapan, at ano ang sasabihin mo"
+        },
+        "seoTitle": "Mabagal na Korean Bago Matulog: 150 Pangungusap — Libreng PDF | Hangyul",
+        "seoDescription": "Libreng Hangyul Korean Real Life EP06 study guide: 150 payapa at mabagal na pangungusap sa Korean bago matulog, may romanization, kahulugan sa Ingles, at mga usapan."
+      },
+      "krlEp07En": {
+        "title": "Korean sa K-Drama Romance: 150 Linya ng Pag-ibig",
+        "description": "Sundan ang isang love story na pang-K-drama sa 150 linya sa Korean, mula sa unang pagkikita at lumalalim na crush hanggang sa pagtatapat, pagde-date, away, hiwalayan, at pagbabalikan. Bawat linya ay may romanization, natural na kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan.",
+        "topics": "Anim na kabanata na may tig-25 linya: unang pagkikita at lumalalim na crush, flirting, pagte-text, at pagyayang lumabas, pagtatapat at mga unang date, pagiging magkasintahan, selos, away, at hindi pagkakaintindihan, at hiwalayan, pangungulila, at pagbabalikan.",
+        "coverAlt": "Cover ng Hangyul study guide na “K-Drama Love Lines” (K-드라마 로맨스 한국어 150문장), Korean Real Life EP07, edisyong Ingles",
+        "previews": {
+          "chapter": "Halimbawang pahina mula sa Kabanata 1, Unang Pagkikita at Lumalalim na Crush: bawat pangungusap ay may Korean, romanization, kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan",
+          "review": "Halimbawang pahina mula sa dulo ng Kabanata 1: ang huling dalawang pangungusap, kasunod ang chapter review na may apat na pagsasanay: ano ang ibig sabihin, paano ito sabihin sa Korean, kumpletuhin ang usapan, at ano ang sasabihin mo"
+        },
+        "seoTitle": "Korean sa K-Drama Romance: 150 Linya ng Pag-ibig — Libreng PDF | Hangyul",
+        "seoDescription": "Libreng Hangyul Korean Real Life EP07 study guide: 150 linya ng pag-ibig sa Korean mula sa K-drama romance, may romanization, kahulugan sa Ingles, at mga usapan."
+      },
+      "krlEp08En": {
+        "title": "Magsalita na Parang Native: 150 Kaswal na Reaksyon sa Korean",
+        "description": "Maging mas natural gamit ang 150 kaswal na reaksyon sa Korean para sa gulat, tuwa, inis, pang-aasar, pagsang-ayon, at pagtanggi. Bawat reaksyon ay may romanization, natural na kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan.",
+        "topics": "Anim na kabanata na may tig-25 reaksyon: gulat at hindi makapaniwala, tuwa, papuri, at hype, inis, pagod, at reklamo, pagkain, gala, at weekend slang, pang-aasar at biruan ng magkakaibigan, at kaswal na pagsang-ayon, pagtanggi, at pagtatapos ng usapan.",
+        "coverAlt": "Cover ng Hangyul study guide na “Sound Like a Native” (원어민 리액션 한국어 150문장), Korean Real Life EP08, edisyong Ingles",
+        "previews": {
+          "chapter": "Halimbawang pahina mula sa Kabanata 1, Gulat at Hindi Makapaniwala: bawat pangungusap ay may Korean, romanization, kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan",
+          "review": "Halimbawang pahina mula sa dulo ng Kabanata 1: ang huling dalawang pangungusap, kasunod ang chapter review na may apat na pagsasanay: ano ang ibig sabihin, paano ito sabihin sa Korean, kumpletuhin ang usapan, at ano ang sasabihin mo"
+        },
+        "seoTitle": "Parang Native: 150 Kaswal na Reaksyon sa Korean — Libreng PDF | Hangyul",
+        "seoDescription": "Libreng Hangyul Korean Real Life EP08 study guide: 150 kaswal na reaksyon sa Korean para magtunog kang parang native, may romanization, kahulugan sa Ingles, at mga usapan."
+      },
+      "krlEp09En": {
+        "title": "30 Sentence Pattern sa Korean na Kailangan Mo Araw-araw",
+        "description": "Alamin ang 30 pang-araw-araw na sentence pattern sa Korean sa pamamagitan ng 150 halimbawang pangungusap: kagustuhan, kakayahan, obligasyon, plano, pagdudugtong ng ideya, at karanasan. Bawat pangungusap ay may romanization, natural na kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan.",
+        "topics": "Anim na kabanata na may tig-25 pangungusap: gusto at hilig, kakayahan at pahintulot, obligasyon at payo, plano at hula, pagdudugtong ng ideya, at karanasan at kalagayan.",
+        "coverAlt": "Cover ng Hangyul study guide na “30 Korean Sentence Patterns” (한국어 문형 30 예문 150), Korean Real Life EP09, edisyong Ingles",
+        "previews": {
+          "chapter": "Halimbawang pahina mula sa Kabanata 1, Gusto at Hilig: bawat pangungusap ay may Korean, romanization, kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan",
+          "review": "Halimbawang pahina mula sa dulo ng Kabanata 1: ang huling dalawang pangungusap, kasunod ang chapter review na may apat na pagsasanay: ano ang ibig sabihin, paano ito sabihin sa Korean, kumpletuhin ang usapan, at ano ang sasabihin mo"
+        },
+        "seoTitle": "30 Sentence Pattern sa Korean para sa Araw-araw — Libreng PDF | Hangyul",
+        "seoDescription": "Libreng Hangyul Korean Real Life EP09 study guide: 30 sentence pattern sa Korean sa 150 halimbawang pangungusap, may romanization, kahulugan sa Ingles, at mga usapan."
+      },
+      "krlEp10En": {
+        "title": "Pagkain sa Labas sa Korea: 150 Parirala sa Korean",
+        "description": "Mag-order nang may kumpiyansa gamit ang 150 parirala sa Korean para sa restaurant, café, pagbabayad, takeout, delivery, convenience store, at street food. Bawat parirala ay may romanization, natural na kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan.",
+        "topics": "Anim na kabanata na may tig-25 parirala: pagdating, mesa, at paghihintay, pag-order ng pagkain, habang kumakain, café at dessert, pagbabayad, hatian sa bill, at takeout, at delivery, convenience store, at street food.",
+        "coverAlt": "Cover ng Hangyul study guide na “Eating Out in Korea” (한국 식당 한국어 150문장), Korean Real Life EP10, edisyong Ingles",
+        "previews": {
+          "chapter": "Halimbawang pahina mula sa Kabanata 1, Pagdating, Mesa, at Paghihintay: bawat pangungusap ay may Korean, romanization, kahulugan sa Ingles, paliwanag sa paggamit, at maikling usapan",
+          "review": "Halimbawang pahina mula sa dulo ng Kabanata 1: ang huling dalawang pangungusap, kasunod ang unang kalahati ng chapter review: ano ang ibig sabihin at paano ito sabihin sa Korean"
+        },
+        "seoTitle": "Pagkain sa Labas sa Korea: 150 Parirala sa Korean — Libreng PDF | Hangyul",
+        "seoDescription": "Libreng Hangyul Korean Real Life EP10 study guide: 150 parirala sa Korean para sa pagkain sa labas sa Korea, may romanization, kahulugan sa Ingles, at mga usapan."
       }
     },
     "index": {

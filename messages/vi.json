@@ -271,6 +271,30 @@
             "body": "Cuối mỗi bài có phần ôn tập gồm năm phần và một bảng tự kiểm tra. Đối chiếu đáp án ở phần lời giải, rồi ôn lại theo lịch ôn tập vào Ngày 1, 3, 7, 14 và 30."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Tài liệu học miễn phí",
+        "title": "150 câu tiếng Hàn đời thực",
+        "statItems": "{count, plural, other {câu tiếng Hàn đời thực}}",
+        "closingTitle": "Mang trọn 150 câu này theo bên mình",
+        "closingBody": "Tải tài liệu miễn phí và ôn tiếng Hàn đời thực bất cứ lúc nào bạn muốn.",
+        "features": {
+          "sentences": {
+            "title": "150 câu trong 6 chương theo chủ đề"
+          },
+          "conversation": {
+            "title": "Mỗi câu một đoạn hội thoại thực tế",
+            "body": "Mỗi câu đều đi kèm một đoạn hội thoại ngắn, tự nhiên cùng bối cảnh cụ thể để bạn thấy người Hàn thực sự nói câu đó khi nào và như thế nào."
+          },
+          "romanization": {
+            "title": "Nghĩa + phiên âm + ghi chú cách dùng",
+            "body": "Đọc theo tiếng Hàn với phiên âm La-tinh, nghĩa tiếng Anh tự nhiên và ghi chú ngắn giải thích sắc thái, mức độ lịch sự cũng như cách dùng."
+          },
+          "review": {
+            "title": "Ôn tập theo chương + ôn nhanh",
+            "body": "Tự kiểm tra sau mỗi chương, đối chiếu đáp án và đánh dấu đủ 150 câu trong danh sách ôn nhanh ở cuối tài liệu."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "Từ vựng TOPIK thiết yếu Cấp độ 6: Cao cấp — PDF miễn phí | Hangyul",
         "seoDescription": "Tài liệu miễn phí của Hangyul: 450 từ vựng TOPIK cao cấp trong 18 bài, kèm câu ví dụ riêng, phiên âm, ôn tập từng bài, lịch ôn tập ngắt quãng và bảng kiểm tần suất."
+      },
+      "krlEp01En": {
+        "title": "150 câu thoại tiếng Hàn phim K-drama nào cũng có",
+        "description": "Học 150 câu thoại xuất hiện trong mọi bộ K-drama, từ những phản ứng nhanh như 헐 và 대박 đến lời tỏ tình, cãi vã và chia tay. Mỗi câu thoại đều có phiên âm La-tinh, nghĩa tiếng Anh tự nhiên, ghi chú cách dùng và một đoạn hội thoại ngắn.",
+        "youtubeCta": "Xem EP.01 trên YouTube",
+        "topics": "Sáu chương, mỗi chương 25 câu thoại: phản ứng thường ngày, cảnh gia đình và nhà cửa, chuyện tình cảm, cãi vã và xin lỗi, cảnh công sở và trường học, an ủi, động viên và lời tạm biệt.",
+        "coverAlt": "Bìa tài liệu học của Hangyul “150 K-Drama Korean Lines” (K-드라마 한국어 150문장), Korean Real Life EP01, bản tiếng Anh",
+        "previews": {
+          "chapter": "Trang mẫu từ Chương 1, Những phản ứng tập nào cũng nghe thấy: mỗi câu gồm tiếng Hàn, phiên âm La-tinh, nghĩa tiếng Anh, ghi chú cách dùng và một đoạn hội thoại ngắn",
+          "review": "Trang mẫu cuối Chương 1: hai câu cuối của chương, tiếp theo là phần ôn tập với bốn dạng bài: câu này nghĩa là gì, nói bằng tiếng Hàn thế nào, hoàn thành đoạn hội thoại và bạn sẽ nói gì"
+        },
+        "seoTitle": "150 câu thoại tiếng Hàn trong K-drama — PDF miễn phí | Hangyul",
+        "seoDescription": "Tải miễn phí tài liệu Korean Real Life EP01 của Hangyul: 150 câu thoại tiếng Hàn phim K-drama nào cũng có, kèm phiên âm La-tinh, nghĩa tiếng Anh và hội thoại."
+      },
+      "krlEp02En": {
+        "title": "Một ngày của tôi bằng tiếng Hàn: 150 câu về sinh hoạt hằng ngày",
+        "description": "Kể trọn một ngày của bạn bằng tiếng Hàn với 150 câu về sinh hoạt hằng ngày, từ lúc thức dậy, đi làm đến công việc, bữa trưa, việc vặt và giờ đi ngủ. Mỗi câu đều có phiên âm La-tinh, nghĩa tiếng Anh tự nhiên, ghi chú cách dùng và một đoạn hội thoại ngắn.",
+        "topics": "Sáu chương, mỗi chương 25 câu: thức dậy và chuẩn bị, đường đi làm đi học, công việc hoặc trường lớp, bữa trưa, cà phê và giờ nghỉ, việc vặt sau giờ làm, tập thể dục và bạn bè, buổi tối ở nhà.",
+        "coverAlt": "Bìa tài liệu học của Hangyul “My Day in Korean” (나의 하루 한국어 150문장), Korean Real Life EP02, bản tiếng Anh",
+        "previews": {
+          "chapter": "Trang mẫu từ Chương 1, Thức dậy và chuẩn bị: mỗi câu gồm tiếng Hàn, phiên âm La-tinh, nghĩa tiếng Anh, ghi chú cách dùng và một đoạn hội thoại ngắn",
+          "review": "Trang mẫu cuối Chương 1: hai câu cuối của chương, tiếp theo là phần ôn tập với bốn dạng bài: câu này nghĩa là gì, nói bằng tiếng Hàn thế nào, hoàn thành đoạn hội thoại và bạn sẽ nói gì"
+        },
+        "seoTitle": "Một ngày của tôi bằng tiếng Hàn: 150 câu — PDF miễn phí | Hangyul",
+        "seoDescription": "Tải miễn phí tài liệu Korean Real Life EP02 của Hangyul: 150 câu tiếng Hàn về sinh hoạt hằng ngày, kèm phiên âm La-tinh, nghĩa tiếng Anh và hội thoại."
+      },
+      "krlEp03En": {
+        "title": "Tiếng Hàn cho fan K-pop: 150 câu fan nào cũng nên biết",
+        "description": "Học 150 câu tiếng Hàn mà fan K-pop nào cũng nên biết, từ những lời idol nói với fan đến cổ vũ, concert, fansign và chuyến đi Hàn Quốc. Mỗi câu đều có phiên âm La-tinh, nghĩa tiếng Anh tự nhiên, ghi chú cách dùng và một đoạn hội thoại ngắn.",
+        "topics": "Sáu chương, mỗi chương 25 câu: lời idol nói với fan, cổ vũ và khen ngợi, concert và săn vé, fansign và thư tay, tám chuyện fandom với bạn bè, sang Hàn Quốc với tư cách fan.",
+        "coverAlt": "Bìa tài liệu học của Hangyul “K-Pop Fan Korean” (K-팝 팬 한국어 150문장), Korean Real Life EP03, bản tiếng Anh",
+        "previews": {
+          "chapter": "Trang mẫu từ Chương 1, Lời idol nói với fan: mỗi câu gồm tiếng Hàn, phiên âm La-tinh, nghĩa tiếng Anh, ghi chú cách dùng và một đoạn hội thoại ngắn",
+          "review": "Trang mẫu cuối Chương 1: hai câu cuối của chương, tiếp theo là phần ôn tập với bốn dạng bài: câu này nghĩa là gì, nói bằng tiếng Hàn thế nào, hoàn thành đoạn hội thoại và bạn sẽ nói gì"
+        },
+        "seoTitle": "Tiếng Hàn cho fan K-pop: 150 câu cần biết — PDF miễn phí | Hangyul",
+        "seoDescription": "Tải miễn phí tài liệu Korean Real Life EP03 của Hangyul: 150 câu tiếng Hàn fan K-pop nào cũng nên biết, kèm phiên âm La-tinh, nghĩa tiếng Anh và hội thoại."
+      },
+      "krlEp04En": {
+        "title": "150 câu tiếng Hàn người Hàn nói mỗi ngày",
+        "description": "Học 150 câu ngắn người Hàn ngày nào cũng nói: trả lời nhanh, đặt câu hỏi, nhờ vả, nêu ý kiến, lên kế hoạch và trò chuyện xã giao. Mỗi câu đều có phiên âm La-tinh, nghĩa tiếng Anh tự nhiên, ghi chú cách dùng và một đoạn hội thoại ngắn.",
+        "topics": "Sáu chương, mỗi chương 25 câu: câu trả lời ngắn và từ đệm, hỏi và xác nhận, đề nghị, nhờ vả và ngỏ ý giúp, nêu ý kiến và phản đối lịch sự, kế hoạch và cuộc hẹn, chuyện phiếm về thời tiết, cuối tuần, sức khỏe và đồ ăn.",
+        "coverAlt": "Bìa tài liệu học của Hangyul “Everyday Korean Phrases” (매일 쓰는 한국어 150문장), Korean Real Life EP04, bản tiếng Anh",
+        "previews": {
+          "chapter": "Trang mẫu từ Chương 1, Câu trả lời ngắn và từ đệm: mỗi câu gồm tiếng Hàn, phiên âm La-tinh, nghĩa tiếng Anh, ghi chú cách dùng và một đoạn hội thoại ngắn",
+          "review": "Trang mẫu cuối Chương 1: hai câu cuối của chương, tiếp theo là phần ôn tập với bốn dạng bài: câu này nghĩa là gì, nói bằng tiếng Hàn thế nào, hoàn thành đoạn hội thoại và bạn sẽ nói gì"
+        },
+        "seoTitle": "150 câu người Hàn nói mỗi ngày — Tài liệu PDF miễn phí | Hangyul",
+        "seoDescription": "Tải miễn phí tài liệu Korean Real Life EP04 của Hangyul: 150 câu tiếng Hàn ngắn gọn người Hàn ngày nào cũng nói, kèm phiên âm La-tinh, nghĩa tiếng Anh và hội thoại."
+      },
+      "krlEp05En": {
+        "title": "Tiếng Hàn du lịch Hàn Quốc: 150 câu cho chuyến đi đầu tiên",
+        "description": "Sẵn sàng cho chuyến đi Hàn Quốc đầu tiên với 150 câu du lịch dùng ở sân bay, khi đi lại, tại khách sạn, lúc mua sắm, tham quan và trong tình huống khẩn cấp. Mỗi câu đều có phiên âm La-tinh, nghĩa tiếng Anh tự nhiên, ghi chú cách dùng và một đoạn hội thoại ngắn.",
+        "topics": "Sáu chương, mỗi chương 25 câu: sân bay, nhập cảnh và vào thành phố, tàu điện ngầm, xe buýt và taxi, khách sạn và nhà nghỉ, mua sắm, thanh toán và hoàn thuế, tham quan, chụp ảnh và hỏi đường, sự cố và tình huống khẩn cấp.",
+        "coverAlt": "Bìa tài liệu học của Hangyul “Korea Travel Korean” (한국 여행 한국어 150문장), Korean Real Life EP05, bản tiếng Anh",
+        "previews": {
+          "chapter": "Trang mẫu từ Chương 1, Sân bay, nhập cảnh và vào thành phố: mỗi câu gồm tiếng Hàn, phiên âm La-tinh, nghĩa tiếng Anh, ghi chú cách dùng và một đoạn hội thoại ngắn",
+          "review": "Trang mẫu cuối Chương 1: hai câu cuối của chương, tiếp theo là phần ôn tập với bốn dạng bài: câu này nghĩa là gì, nói bằng tiếng Hàn thế nào, hoàn thành đoạn hội thoại và bạn sẽ nói gì"
+        },
+        "seoTitle": "Tiếng Hàn du lịch: 150 câu cho chuyến đi đầu — PDF miễn phí | Hangyul",
+        "seoDescription": "Tải miễn phí tài liệu Korean Real Life EP05 của Hangyul: 150 câu tiếng Hàn du lịch cho chuyến đi Hàn Quốc đầu tiên, kèm phiên âm La-tinh, nghĩa tiếng Anh và hội thoại."
+      },
+      "krlEp06En": {
+        "title": "Tiếng Hàn chậm rãi trước giờ ngủ: 150 câu êm dịu",
+        "description": "Thư giãn cuối ngày với 150 câu tiếng Hàn êm dịu về lúc kết thúc một ngày, những đêm mưa, món ăn ấm nóng, lời nói dịu dàng, cuối tuần thong thả và lời chúc ngủ ngon. Mỗi câu đều có phiên âm La-tinh, nghĩa tiếng Anh tự nhiên, ghi chú cách dùng và một đoạn hội thoại ngắn.",
+        "topics": "Sáu chương, mỗi chương 25 câu: kết thúc một ngày, mưa, đêm và bốn mùa, trà, món ăn ấm nóng và những niềm vui nhỏ, cảm xúc nhẹ nhàng và lời nói dịu dàng, một cuối tuần thong thả, chúc ngủ ngon và hẹn gặp ngày mai.",
+        "coverAlt": "Bìa tài liệu học của Hangyul “Slow Korean for Sleep” (잠들기 전 한국어 150문장), Korean Real Life EP06, bản tiếng Anh",
+        "previews": {
+          "chapter": "Trang mẫu từ Chương 1, Kết thúc một ngày: mỗi câu gồm tiếng Hàn, phiên âm La-tinh, nghĩa tiếng Anh, ghi chú cách dùng và một đoạn hội thoại ngắn",
+          "review": "Trang mẫu cuối Chương 1: hai câu cuối của chương, tiếp theo là phần ôn tập với bốn dạng bài: câu này nghĩa là gì, nói bằng tiếng Hàn thế nào, hoàn thành đoạn hội thoại và bạn sẽ nói gì"
+        },
+        "seoTitle": "Tiếng Hàn chậm trước giờ ngủ: 150 câu êm dịu — PDF miễn phí | Hangyul",
+        "seoDescription": "Tải miễn phí tài liệu Korean Real Life EP06 của Hangyul: 150 câu tiếng Hàn chậm rãi, êm dịu để nghe trước giờ ngủ, kèm phiên âm La-tinh, nghĩa tiếng Anh và hội thoại."
+      },
+      "krlEp07En": {
+        "title": "Tiếng Hàn lãng mạn trong K-drama: 150 câu thoại tình yêu",
+        "description": "Theo dõi một chuyện tình K-drama qua 150 câu thoại tiếng Hàn, từ lần đầu gặp gỡ và cảm nắng đến tỏ tình, hẹn hò, cãi nhau, chia tay và quay lại. Mỗi câu thoại đều có phiên âm La-tinh, nghĩa tiếng Anh tự nhiên, ghi chú cách dùng và một đoạn hội thoại ngắn.",
+        "topics": "Sáu chương, mỗi chương 25 câu thoại: lần đầu gặp gỡ và cảm nắng, thả thính, nhắn tin và ngỏ lời hẹn, tỏ tình và những buổi hẹn đầu, khi đã là một đôi, ghen tuông, cãi vã và hiểu lầm, chia tay, nhớ nhung và quay lại.",
+        "coverAlt": "Bìa tài liệu học của Hangyul “K-Drama Love Lines” (K-드라마 로맨스 한국어 150문장), Korean Real Life EP07, bản tiếng Anh",
+        "previews": {
+          "chapter": "Trang mẫu từ Chương 1, Lần đầu gặp gỡ và cảm nắng: mỗi câu gồm tiếng Hàn, phiên âm La-tinh, nghĩa tiếng Anh, ghi chú cách dùng và một đoạn hội thoại ngắn",
+          "review": "Trang mẫu cuối Chương 1: hai câu cuối của chương, tiếp theo là phần ôn tập với bốn dạng bài: câu này nghĩa là gì, nói bằng tiếng Hàn thế nào, hoàn thành đoạn hội thoại và bạn sẽ nói gì"
+        },
+        "seoTitle": "Tiếng Hàn lãng mạn K-drama: 150 câu thoại — PDF miễn phí | Hangyul",
+        "seoDescription": "Tải miễn phí tài liệu Korean Real Life EP07 của Hangyul: 150 câu thoại tình yêu tiếng Hàn trong K-drama lãng mạn, kèm phiên âm La-tinh, nghĩa tiếng Anh và hội thoại."
+      },
+      "krlEp08En": {
+        "title": "Nói tự nhiên như người bản xứ: 150 câu phản ứng tiếng Hàn thân mật",
+        "description": "Nói tự nhiên hơn với 150 câu phản ứng tiếng Hàn thân mật để thể hiện ngạc nhiên, phấn khích, bực bội, trêu đùa, đồng ý và từ chối. Mỗi câu phản ứng đều có phiên âm La-tinh, nghĩa tiếng Anh tự nhiên, ghi chú cách dùng và một đoạn hội thoại ngắn.",
+        "topics": "Sáu chương, mỗi chương 25 câu phản ứng: ngạc nhiên và không tin nổi, phấn khích, khen ngợi và cổ vũ, bực bội, mệt mỏi và than thở, đồ ăn, đi chơi và tiếng lóng cuối tuần, trêu chọc và đùa vui thân mật, đồng ý, từ chối và kết thúc câu chuyện kiểu thân mật.",
+        "coverAlt": "Bìa tài liệu học của Hangyul “Sound Like a Native” (원어민 리액션 한국어 150문장), Korean Real Life EP08, bản tiếng Anh",
+        "previews": {
+          "chapter": "Trang mẫu từ Chương 1, Ngạc nhiên và không tin nổi: mỗi câu gồm tiếng Hàn, phiên âm La-tinh, nghĩa tiếng Anh, ghi chú cách dùng và một đoạn hội thoại ngắn",
+          "review": "Trang mẫu cuối Chương 1: hai câu cuối của chương, tiếp theo là phần ôn tập với bốn dạng bài: câu này nghĩa là gì, nói bằng tiếng Hàn thế nào, hoàn thành đoạn hội thoại và bạn sẽ nói gì"
+        },
+        "seoTitle": "Nói như người bản xứ: 150 câu phản ứng tiếng Hàn — PDF | Hangyul",
+        "seoDescription": "Tải miễn phí tài liệu Korean Real Life EP08 của Hangyul: 150 câu phản ứng tiếng Hàn thân mật giúp bạn nói như người bản xứ, kèm phiên âm La-tinh, nghĩa tiếng Anh và hội thoại."
+      },
+      "krlEp09En": {
+        "title": "30 cấu trúc câu tiếng Hàn cần dùng mỗi ngày",
+        "description": "Học 30 cấu trúc câu tiếng Hàn thông dụng qua 150 câu ví dụ: mong muốn, khả năng, nghĩa vụ, dự định, nối ý và kinh nghiệm. Mỗi câu đều có phiên âm La-tinh, nghĩa tiếng Anh tự nhiên, ghi chú cách dùng và một đoạn hội thoại ngắn.",
+        "topics": "Sáu chương, mỗi chương 25 câu: mong muốn và sở thích, khả năng và sự cho phép, nghĩa vụ và lời khuyên, dự định và phỏng đoán, nối ý, kinh nghiệm và trạng thái.",
+        "coverAlt": "Bìa tài liệu học của Hangyul “30 Korean Sentence Patterns” (한국어 문형 30 예문 150), Korean Real Life EP09, bản tiếng Anh",
+        "previews": {
+          "chapter": "Trang mẫu từ Chương 1, Mong muốn và sở thích: mỗi câu gồm tiếng Hàn, phiên âm La-tinh, nghĩa tiếng Anh, ghi chú cách dùng và một đoạn hội thoại ngắn",
+          "review": "Trang mẫu cuối Chương 1: hai câu cuối của chương, tiếp theo là phần ôn tập với bốn dạng bài: câu này nghĩa là gì, nói bằng tiếng Hàn thế nào, hoàn thành đoạn hội thoại và bạn sẽ nói gì"
+        },
+        "seoTitle": "30 cấu trúc câu tiếng Hàn dùng mỗi ngày — PDF miễn phí | Hangyul",
+        "seoDescription": "Tải miễn phí tài liệu Korean Real Life EP09 của Hangyul: 30 cấu trúc câu tiếng Hàn thông dụng qua 150 câu ví dụ, kèm phiên âm La-tinh, nghĩa tiếng Anh và hội thoại."
+      },
+      "krlEp10En": {
+        "title": "Đi ăn ở Hàn Quốc: 150 câu tiếng Hàn",
+        "description": "Tự tin gọi món với 150 câu tiếng Hàn dùng ở nhà hàng, quán cà phê, khi thanh toán, mua mang về, đặt giao hàng, tại cửa hàng tiện lợi và hàng ăn đường phố. Mỗi câu đều có phiên âm La-tinh, nghĩa tiếng Anh tự nhiên, ghi chú cách dùng và một đoạn hội thoại ngắn.",
+        "topics": "Sáu chương, mỗi chương 25 câu: đến quán, chọn bàn và chờ chỗ, gọi món, trong bữa ăn, quán cà phê và món tráng miệng, thanh toán, chia hóa đơn và mua mang về, giao hàng, cửa hàng tiện lợi và ẩm thực đường phố.",
+        "coverAlt": "Bìa tài liệu học của Hangyul “Eating Out in Korea” (한국 식당 한국어 150문장), Korean Real Life EP10, bản tiếng Anh",
+        "previews": {
+          "chapter": "Trang mẫu từ Chương 1, Đến quán, chọn bàn và chờ chỗ: mỗi câu gồm tiếng Hàn, phiên âm La-tinh, nghĩa tiếng Anh, ghi chú cách dùng và một đoạn hội thoại ngắn",
+          "review": "Trang mẫu cuối Chương 1: hai câu cuối của chương, tiếp theo là nửa đầu phần ôn tập: câu này nghĩa là gì và nói bằng tiếng Hàn thế nào"
+        },
+        "seoTitle": "Đi ăn ở Hàn Quốc: 150 câu tiếng Hàn — PDF miễn phí | Hangyul",
+        "seoDescription": "Tải miễn phí tài liệu Korean Real Life EP10 của Hangyul: 150 câu tiếng Hàn để đi ăn ở Hàn Quốc, kèm phiên âm La-tinh, nghĩa tiếng Anh và hội thoại."
       }
     },
     "index": {

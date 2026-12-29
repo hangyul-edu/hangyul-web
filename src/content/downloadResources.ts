@@ -26,11 +26,13 @@
  *       500단어 EP01: 4 65 — 1장 단어 본문 + 빠른 참고표·체크리스트,
  *       EP03: 3 14 — 1장 문장·대화 본문 + 2장 끝 문장과 A–D 챕터 복습,
  *       1,000단어 EP02: 4 12 — 1장 단어 본문 + 2장 끝 단어와 A–C 챕터 복습,
- *       TOPIK Level 1–6: 5 8 — 1유닛 단어 본문 + 1유닛 A–E 복습·셀프 체크)
+ *       TOPIK Level 1–6: 5 8 — 1유닛 단어 본문 + 1유닛 A–E 복습·셀프 체크,
+ *       Korean Real Life EP01–10: 3 9 — 1장 문장·대화 본문 + 1장 끝 문장과 챕터 복습)
  *   3. 아래 가족의 editions에 판을 추가하고, downloadResourceAssets.ts에 이미지를 등록합니다.
  *   4. messages/*.json 의 ResourceDownload.resources.<messagesKey> 에 판 문구를,
  *      (description, topics, coverAlt, previews, seoTitle, seoDescription,
  *       선택: youtubeCta, editionNotice — 판 언어 안내를 이 자료에 맞게 바꿀 때,
+ *             title — 같은 형식 안에서 에피소드마다 제목이 다를 때 (형식 제목 대신 씀),
  *             subtitle — 같은 형식 안에서 판을 구분하는 제목 아래 부제(예: TOPIK 레벨),
  *             closingTitle — 마무리 제목을 판마다 다르게 할 때)
  *      형식 문구의 선택 키: statChapters(챕터 대신 "유닛" 등), whatsInsideIntro, editionNotice, closingBody
@@ -440,6 +442,288 @@ export const DOWNLOAD_RESOURCE_FAMILIES = [
         downloadFileName: "Hangyul_TOPIK_L06_Study_Guide_EN.pdf",
         // 실제 PDF 페이지 수 (표지·마지막 페이지 포함)
         pageCount: 108,
+      },
+    },
+  },
+  {
+    // 150 Korean Lines You Hear in Every K-Drama (PDF 표지·메타데이터 기준)
+    id: "korean-real-life-ep01",
+    pageSlug: "150-k-drama-korean-lines-ep01",
+    defaultEdition: "en",
+    contentUpdatedAt: "2026-12-29",
+    formatMessagesKey: "realLifeSentences",
+    series: "Korean Real Life",
+    episode: "EP01",
+    youtube: {
+      status: "available",
+      url: "https://www.youtube.com/watch?v=cv1wShgSd7Q",
+    },
+    // 001–150, 6개 챕터 × 25문장 (PDF 목차 기준)
+    itemCount: 150,
+    chapterCount: 6,
+    features: ["sentences", "conversation", "romanization", "review"],
+    format: "PDF",
+    editions: {
+      en: {
+        slug: "krl-ep01-en-study-guide",
+        language: "en",
+        messagesKey: "krlEp01En",
+        file: "KRL_EP01_Study_Guide.pdf",
+        downloadFileName: "Hangyul_Korean_Real_Life_EP01_Study_Guide_EN.pdf",
+        // 실제 PDF 페이지 수 (표지·마지막 페이지 포함, pdfinfo 기준)
+        pageCount: 52,
+      },
+    },
+  },
+  {
+    // My Day in Korean: 150 Daily Routine Sentences (PDF 표지·메타데이터 기준)
+    id: "korean-real-life-ep02",
+    pageSlug: "my-day-in-korean-150-daily-routine-sentences-ep02",
+    defaultEdition: "en",
+    contentUpdatedAt: "2026-12-29",
+    formatMessagesKey: "realLifeSentences",
+    series: "Korean Real Life",
+    episode: "EP02",
+    // 아직 연결된 영상이 없습니다. 영상이 공개되면 available + url로 바꿉니다.
+    youtube: { status: "comingSoon" },
+    // 001–150, 6개 챕터 × 25문장 (PDF 목차 기준)
+    itemCount: 150,
+    chapterCount: 6,
+    features: ["sentences", "conversation", "romanization", "review"],
+    format: "PDF",
+    editions: {
+      en: {
+        slug: "krl-ep02-en-study-guide",
+        language: "en",
+        messagesKey: "krlEp02En",
+        file: "KRL_EP02_Study_Guide.pdf",
+        downloadFileName: "Hangyul_Korean_Real_Life_EP02_Study_Guide_EN.pdf",
+        // 실제 PDF 페이지 수 (표지·마지막 페이지 포함, pdfinfo 기준)
+        pageCount: 51,
+      },
+    },
+  },
+  {
+    // K-Pop Fan Korean: 150 Phrases Every Fan Should Know (PDF 표지·메타데이터 기준)
+    id: "korean-real-life-ep03",
+    pageSlug: "k-pop-fan-korean-150-phrases-ep03",
+    defaultEdition: "en",
+    contentUpdatedAt: "2026-12-29",
+    formatMessagesKey: "realLifeSentences",
+    series: "Korean Real Life",
+    episode: "EP03",
+    // 아직 연결된 영상이 없습니다. 영상이 공개되면 available + url로 바꿉니다.
+    youtube: { status: "comingSoon" },
+    // 001–150, 6개 챕터 × 25문장 (PDF 목차 기준)
+    itemCount: 150,
+    chapterCount: 6,
+    features: ["sentences", "conversation", "romanization", "review"],
+    format: "PDF",
+    editions: {
+      en: {
+        slug: "krl-ep03-en-study-guide",
+        language: "en",
+        messagesKey: "krlEp03En",
+        file: "KRL_EP03_Study_Guide.pdf",
+        downloadFileName: "Hangyul_Korean_Real_Life_EP03_Study_Guide_EN.pdf",
+        // 실제 PDF 페이지 수 (표지·마지막 페이지 포함, pdfinfo 기준)
+        pageCount: 51,
+      },
+    },
+  },
+  {
+    // 150 Korean Phrases Koreans Say Every Single Day (PDF 표지·메타데이터 기준)
+    id: "korean-real-life-ep04",
+    pageSlug: "150-everyday-korean-phrases-ep04",
+    defaultEdition: "en",
+    contentUpdatedAt: "2026-12-29",
+    formatMessagesKey: "realLifeSentences",
+    series: "Korean Real Life",
+    episode: "EP04",
+    // 아직 연결된 영상이 없습니다. 영상이 공개되면 available + url로 바꿉니다.
+    youtube: { status: "comingSoon" },
+    // 001–150, 6개 챕터 × 25문장 (PDF 목차 기준)
+    itemCount: 150,
+    chapterCount: 6,
+    features: ["sentences", "conversation", "romanization", "review"],
+    format: "PDF",
+    editions: {
+      en: {
+        slug: "krl-ep04-en-study-guide",
+        language: "en",
+        messagesKey: "krlEp04En",
+        file: "KRL_EP04_Study_Guide.pdf",
+        downloadFileName: "Hangyul_Korean_Real_Life_EP04_Study_Guide_EN.pdf",
+        // 실제 PDF 페이지 수 (표지·마지막 페이지 포함, pdfinfo 기준)
+        pageCount: 51,
+      },
+    },
+  },
+  {
+    // Korea Travel Korean: 150 Phrases for Your First Trip (PDF 표지·메타데이터 기준)
+    id: "korean-real-life-ep05",
+    pageSlug: "korea-travel-korean-150-phrases-ep05",
+    defaultEdition: "en",
+    contentUpdatedAt: "2026-12-29",
+    formatMessagesKey: "realLifeSentences",
+    series: "Korean Real Life",
+    episode: "EP05",
+    // 아직 연결된 영상이 없습니다. 영상이 공개되면 available + url로 바꿉니다.
+    youtube: { status: "comingSoon" },
+    // 001–150, 6개 챕터 × 25문장 (PDF 목차 기준)
+    itemCount: 150,
+    chapterCount: 6,
+    features: ["sentences", "conversation", "romanization", "review"],
+    format: "PDF",
+    editions: {
+      en: {
+        slug: "krl-ep05-en-study-guide",
+        language: "en",
+        messagesKey: "krlEp05En",
+        file: "KRL_EP05_Study_Guide.pdf",
+        downloadFileName: "Hangyul_Korean_Real_Life_EP05_Study_Guide_EN.pdf",
+        // 실제 PDF 페이지 수 (표지·마지막 페이지 포함, pdfinfo 기준)
+        pageCount: 52,
+      },
+    },
+  },
+  {
+    // Slow Korean for Sleep: 150 Calm Sentences (PDF 표지·메타데이터 기준)
+    id: "korean-real-life-ep06",
+    pageSlug: "slow-korean-for-sleep-150-calm-sentences-ep06",
+    defaultEdition: "en",
+    contentUpdatedAt: "2026-12-29",
+    formatMessagesKey: "realLifeSentences",
+    series: "Korean Real Life",
+    episode: "EP06",
+    // 아직 연결된 영상이 없습니다. 영상이 공개되면 available + url로 바꿉니다.
+    youtube: { status: "comingSoon" },
+    // 001–150, 6개 챕터 × 25문장 (PDF 목차 기준)
+    itemCount: 150,
+    chapterCount: 6,
+    features: ["sentences", "conversation", "romanization", "review"],
+    format: "PDF",
+    editions: {
+      en: {
+        slug: "krl-ep06-en-study-guide",
+        language: "en",
+        messagesKey: "krlEp06En",
+        file: "KRL_EP06_Study_Guide.pdf",
+        downloadFileName: "Hangyul_Korean_Real_Life_EP06_Study_Guide_EN.pdf",
+        // 실제 PDF 페이지 수 (표지·마지막 페이지 포함, pdfinfo 기준)
+        pageCount: 51,
+      },
+    },
+  },
+  {
+    // K-Drama Romance Korean: 150 Love Lines (PDF 표지·메타데이터 기준)
+    id: "korean-real-life-ep07",
+    pageSlug: "k-drama-romance-korean-150-love-lines-ep07",
+    defaultEdition: "en",
+    contentUpdatedAt: "2026-12-29",
+    formatMessagesKey: "realLifeSentences",
+    series: "Korean Real Life",
+    episode: "EP07",
+    // 아직 연결된 영상이 없습니다. 영상이 공개되면 available + url로 바꿉니다.
+    youtube: { status: "comingSoon" },
+    // 001–150, 6개 챕터 × 25문장 (PDF 목차 기준)
+    itemCount: 150,
+    chapterCount: 6,
+    features: ["sentences", "conversation", "romanization", "review"],
+    format: "PDF",
+    editions: {
+      en: {
+        slug: "krl-ep07-en-study-guide",
+        language: "en",
+        messagesKey: "krlEp07En",
+        file: "KRL_EP07_Study_Guide.pdf",
+        downloadFileName: "Hangyul_Korean_Real_Life_EP07_Study_Guide_EN.pdf",
+        // 실제 PDF 페이지 수 (표지·마지막 페이지 포함, pdfinfo 기준)
+        pageCount: 52,
+      },
+    },
+  },
+  {
+    // Sound Like a Native: 150 Casual Korean Reactions (PDF 표지·메타데이터 기준)
+    id: "korean-real-life-ep08",
+    pageSlug: "150-casual-korean-reactions-ep08",
+    defaultEdition: "en",
+    contentUpdatedAt: "2026-12-29",
+    formatMessagesKey: "realLifeSentences",
+    series: "Korean Real Life",
+    episode: "EP08",
+    // 아직 연결된 영상이 없습니다. 영상이 공개되면 available + url로 바꿉니다.
+    youtube: { status: "comingSoon" },
+    // 001–150, 6개 챕터 × 25문장 (PDF 목차 기준)
+    itemCount: 150,
+    chapterCount: 6,
+    features: ["sentences", "conversation", "romanization", "review"],
+    format: "PDF",
+    editions: {
+      en: {
+        slug: "krl-ep08-en-study-guide",
+        language: "en",
+        messagesKey: "krlEp08En",
+        file: "KRL_EP08_Study_Guide.pdf",
+        downloadFileName: "Hangyul_Korean_Real_Life_EP08_Study_Guide_EN.pdf",
+        // 실제 PDF 페이지 수 (표지·마지막 페이지 포함, pdfinfo 기준)
+        pageCount: 51,
+      },
+    },
+  },
+  {
+    // 30 Korean Sentence Patterns You Need Every Day (PDF 표지·메타데이터 기준)
+    id: "korean-real-life-ep09",
+    pageSlug: "30-korean-sentence-patterns-ep09",
+    defaultEdition: "en",
+    contentUpdatedAt: "2026-12-29",
+    formatMessagesKey: "realLifeSentences",
+    series: "Korean Real Life",
+    episode: "EP09",
+    // 아직 연결된 영상이 없습니다. 영상이 공개되면 available + url로 바꿉니다.
+    youtube: { status: "comingSoon" },
+    // 001–150, 6개 챕터 × 25문장 (PDF 목차 기준)
+    itemCount: 150,
+    chapterCount: 6,
+    features: ["sentences", "conversation", "romanization", "review"],
+    format: "PDF",
+    editions: {
+      en: {
+        slug: "krl-ep09-en-study-guide",
+        language: "en",
+        messagesKey: "krlEp09En",
+        file: "KRL_EP09_Study_Guide.pdf",
+        downloadFileName: "Hangyul_Korean_Real_Life_EP09_Study_Guide_EN.pdf",
+        // 실제 PDF 페이지 수 (표지·마지막 페이지 포함, pdfinfo 기준)
+        pageCount: 52,
+      },
+    },
+  },
+  {
+    // Eating Out in Korea: 150 Korean Phrases (PDF 표지·메타데이터 기준)
+    id: "korean-real-life-ep10",
+    pageSlug: "eating-out-in-korea-150-korean-phrases-ep10",
+    defaultEdition: "en",
+    contentUpdatedAt: "2026-12-29",
+    formatMessagesKey: "realLifeSentences",
+    series: "Korean Real Life",
+    episode: "EP10",
+    // 아직 연결된 영상이 없습니다. 영상이 공개되면 available + url로 바꿉니다.
+    youtube: { status: "comingSoon" },
+    // 001–150, 6개 챕터 × 25문장 (PDF 목차 기준)
+    itemCount: 150,
+    chapterCount: 6,
+    features: ["sentences", "conversation", "romanization", "review"],
+    format: "PDF",
+    editions: {
+      en: {
+        slug: "krl-ep10-en-study-guide",
+        language: "en",
+        messagesKey: "krlEp10En",
+        file: "KRL_EP10_Study_Guide.pdf",
+        downloadFileName: "Hangyul_Korean_Real_Life_EP10_Study_Guide_EN.pdf",
+        // 실제 PDF 페이지 수 (표지·마지막 페이지 포함, pdfinfo 기준)
+        pageCount: 52,
       },
     },
   },

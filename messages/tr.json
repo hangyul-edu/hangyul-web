@@ -271,6 +271,30 @@
             "body": "Her ünite beş bölümlü bir tekrar ve bir öz değerlendirmeyle biter. Cevaplarını cevap anahtarından kontrol et, ardından 1., 3., 7., 14. ve 30. gün tekrar planlayıcısını takip et."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Ücretsiz çalışma rehberi",
+        "title": "Gerçek Hayattan 150 Korece Cümle",
+        "statItems": "{count, plural, one {gerçek hayattan cümle} other {gerçek hayattan cümle}}",
+        "closingTitle": "150 cümlenin hepsi hep yanında olsun",
+        "closingBody": "Rehberi ücretsiz indir, gerçek hayattaki Koreceyi istediğin zaman tekrar et.",
+        "features": {
+          "sentences": {
+            "title": "6 tematik bölümde 150 cümle"
+          },
+          "conversation": {
+            "title": "Her cümle için gerçek bir diyalog",
+            "body": "Her cümlenin yanında kısa, doğal bir diyalog ve geçtiği ortam var; Korelilerin onu ne zaman ve nasıl söylediğini görürsün."
+          },
+          "romanization": {
+            "title": "Anlam + okunuş + kullanım notları",
+            "body": "Korece cümleleri Latin harfli okunuş, doğal bir İngilizce anlam ve nüansı, nezaket düzeyini ve kullanımı açıklayan kısa bir notla takip et."
+          },
+          "review": {
+            "title": "Bölüm tekrarları + hızlı tekrar",
+            "body": "Her bölümden sonra kendini sına, cevap anahtarına bak ve rehberin sonundaki hızlı tekrar listesinde 150 cümlenin hepsini tek tek işaretle."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "TOPIK Korece Kelimeler 6. Seviye: İleri — Ücretsiz PDF | Hangyul",
         "seoDescription": "Ücretsiz Hangyul rehberi: 18 ünitede 450 ileri düzey TOPIK kelimesi; özgün örnek cümleler, okunuş, ünite tekrarları, tekrar planlayıcısı ve sıklık listesi."
+      },
+      "krlEp01En": {
+        "title": "Her K-Dramada Duyduğun 150 Korece Replik",
+        "description": "Her K-dramada duyduğun 150 repliği öğren: 헐 ve 대박 gibi kısa tepkilerden aşk itiraflarına, tartışmalara ve vedalara kadar. Her replikte Latin harfli okunuş, doğal bir İngilizce anlam, bir kullanım notu ve kısa bir diyalog var.",
+        "youtubeCta": "EP.01'i YouTube'da izle",
+        "topics": "Her biri 25 replikten oluşan altı bölüm: günlük tepkiler, aile ve ev sahneleri, romantizm, tartışmalar ve özürler, ofis ve okul sahneleri, teselli, destek ve vedalar.",
+        "coverAlt": "Hangyul çalışma rehberi “150 K-Drama Korean Lines” (K-드라마 한국어 150문장) kapağı, Korean Real Life EP01, İngilizce sürüm",
+        "previews": {
+          "chapter": "1. bölümden (Her Bölümde Duyduğun Tepkiler) örnek sayfa: her cümlede Korece metin, Latin harfli okunuş, İngilizce anlam, kullanım notu ve kısa bir diyalog yer alır",
+          "review": "1. bölümün sonundan örnek sayfa: son iki cümle ve ardından dört alıştırmalı bölüm tekrarı: “Ne anlama geliyor?”, “Korecede nasıl denir?”, “Diyaloğu tamamla” ve “Sen ne derdin?”"
+        },
+        "seoTitle": "K-Dramalardan 150 Korece Replik — Ücretsiz PDF Rehber | Hangyul",
+        "seoDescription": "Ücretsiz Hangyul Korean Real Life EP01 rehberini indir: okunuş, İngilizce anlam, diyalog ve tekrarlarla her K-dramada duyduğun 150 Korece replik."
+      },
+      "krlEp02En": {
+        "title": "Korece Bir Günüm: Günlük Rutin İçin 150 Cümle",
+        "description": "Günlük rutinle ilgili 150 cümleyle bütün gününü Korece anlat: uyanmaktan ve işe gitmekten işe, öğle yemeğine, günlük işlere ve yatma vaktine kadar. Her cümlede Latin harfli okunuş, doğal bir İngilizce anlam, bir kullanım notu ve kısa bir diyalog var.",
+        "topics": "Her biri 25 cümleden oluşan altı bölüm: uyanma ve hazırlanma, işe ya da okula gidiş, iş ya da okul, öğle yemeği, kahve ve molalar, iş çıkışı işler, spor ve arkadaşlar, evde akşam.",
+        "coverAlt": "Hangyul çalışma rehberi “My Day in Korean” (나의 하루 한국어 150문장) kapağı, Korean Real Life EP02, İngilizce sürüm",
+        "previews": {
+          "chapter": "1. bölümden (Uyanma ve Hazırlanma) örnek sayfa: her cümlede Korece metin, Latin harfli okunuş, İngilizce anlam, kullanım notu ve kısa bir diyalog yer alır",
+          "review": "1. bölümün sonundan örnek sayfa: son iki cümle ve ardından dört alıştırmalı bölüm tekrarı: “Ne anlama geliyor?”, “Korecede nasıl denir?”, “Diyaloğu tamamla” ve “Sen ne derdin?”"
+        },
+        "seoTitle": "Korece Bir Günüm: Günlük Rutin İçin 150 Cümle — Ücretsiz PDF | Hangyul",
+        "seoDescription": "Ücretsiz Hangyul Korean Real Life EP02 rehberini indir: okunuş, İngilizce anlam, diyalog ve tekrarlarla günlük rutin için 150 Korece cümle."
+      },
+      "krlEp03En": {
+        "title": "K-Pop Hayranları İçin Korece: Her Hayranın Bilmesi Gereken 150 İfade",
+        "description": "Her K-pop hayranının bilmesi gereken 150 Korece ifadeyi öğren: idollerin hayranlarına söylediklerinden tezahürata, konserlere, imza günlerine ve Kore ziyaretine kadar. Her ifadede Latin harfli okunuş, doğal bir İngilizce anlam, bir kullanım notu ve kısa bir diyalog var.",
+        "topics": "Her biri 25 ifadeden oluşan altı bölüm: idollerin hayranlarına söyledikleri, tezahürat ve iltifatlar, konserler ve biletler, imza günleri ve mektuplar, arkadaşlarla hayran sohbetleri, bir hayran olarak Kore'yi ziyaret.",
+        "coverAlt": "Hangyul çalışma rehberi “K-Pop Fan Korean” (K-팝 팬 한국어 150문장) kapağı, Korean Real Life EP03, İngilizce sürüm",
+        "previews": {
+          "chapter": "1. bölümden (İdollerin Hayranlarına Söyledikleri) örnek sayfa: her cümlede Korece metin, Latin harfli okunuş, İngilizce anlam, kullanım notu ve kısa bir diyalog yer alır",
+          "review": "1. bölümün sonundan örnek sayfa: son iki cümle ve ardından dört alıştırmalı bölüm tekrarı: “Ne anlama geliyor?”, “Korecede nasıl denir?”, “Diyaloğu tamamla” ve “Sen ne derdin?”"
+        },
+        "seoTitle": "K-Pop Hayranları İçin Korece: 150 İfade — Ücretsiz PDF | Hangyul",
+        "seoDescription": "Ücretsiz Hangyul Korean Real Life EP03 rehberini indir: okunuş, İngilizce anlam, diyalog ve tekrarlarla her K-pop hayranının bilmesi gereken 150 Korece ifade."
+      },
+      "krlEp04En": {
+        "title": "Korelilerin Her Gün Söylediği 150 Korece İfade",
+        "description": "Korelilerin her gün söylediği 150 kısa ifadeyi öğren: hızlı cevaplar, sorular, ricalar, görüşler, planlar ve havadan sudan sohbet. Her ifadede Latin harfli okunuş, doğal bir İngilizce anlam, bir kullanım notu ve kısa bir diyalog var.",
+        "topics": "Her biri 25 ifadeden oluşan altı bölüm: kısa cevaplar ve dolgu sözleri, sorma ve teyit etme, ricalar, iyilik isteme ve teklifler, görüşler ve kibarca karşı çıkma, planlar ve randevular, hava, hafta sonu, sağlık ve yemek üzerine havadan sudan sohbet.",
+        "coverAlt": "Hangyul çalışma rehberi “Everyday Korean Phrases” (매일 쓰는 한국어 150문장) kapağı, Korean Real Life EP04, İngilizce sürüm",
+        "previews": {
+          "chapter": "1. bölümden (Kısa Cevaplar ve Dolgu Sözleri) örnek sayfa: her cümlede Korece metin, Latin harfli okunuş, İngilizce anlam, kullanım notu ve kısa bir diyalog yer alır",
+          "review": "1. bölümün sonundan örnek sayfa: son iki cümle ve ardından dört alıştırmalı bölüm tekrarı: “Ne anlama geliyor?”, “Korecede nasıl denir?”, “Diyaloğu tamamla” ve “Sen ne derdin?”"
+        },
+        "seoTitle": "Korelilerin Her Gün Söylediği 150 İfade — Ücretsiz PDF Rehber | Hangyul",
+        "seoDescription": "Ücretsiz Hangyul Korean Real Life EP04 rehberini indir: okunuş, İngilizce anlam, diyalog ve tekrarlarla Korelilerin her gün söylediği 150 Korece ifade."
+      },
+      "krlEp05En": {
+        "title": "Kore Seyahati İçin Korece: İlk Gezin İçin 150 İfade",
+        "description": "Havalimanı, ulaşım, oteller, alışveriş, gezi ve acil durumlar için 150 seyahat ifadesiyle ilk Kore gezine hazırlan. Her ifadede Latin harfli okunuş, doğal bir İngilizce anlam, bir kullanım notu ve kısa bir diyalog var.",
+        "topics": "Her biri 25 ifadeden oluşan altı bölüm: havalimanı, pasaport kontrolü ve şehre ulaşım, metro, otobüs ve taksi, oteller ve pansiyonlar, alışveriş, ödeme ve vergi iadesi, gezi, fotoğraf ve yol tarifi, sorunlar ve acil durumlar.",
+        "coverAlt": "Hangyul çalışma rehberi “Korea Travel Korean” (한국 여행 한국어 150문장) kapağı, Korean Real Life EP05, İngilizce sürüm",
+        "previews": {
+          "chapter": "1. bölümden (Havalimanı, Pasaport Kontrolü ve Şehre Ulaşım) örnek sayfa: her cümlede Korece metin, Latin harfli okunuş, İngilizce anlam, kullanım notu ve kısa bir diyalog yer alır",
+          "review": "1. bölümün sonundan örnek sayfa: son iki cümle ve ardından dört alıştırmalı bölüm tekrarı: “Ne anlama geliyor?”, “Korecede nasıl denir?”, “Diyaloğu tamamla” ve “Sen ne derdin?”"
+        },
+        "seoTitle": "Kore Seyahati İçin Korece: 150 İfade — Ücretsiz PDF | Hangyul",
+        "seoDescription": "Ücretsiz Hangyul Korean Real Life EP05 rehberini indir: okunuş, İngilizce anlam, diyalog ve tekrarlarla ilk Kore gezin için 150 Korece seyahat ifadesi."
+      },
+      "krlEp06En": {
+        "title": "Uyku Öncesi Yavaş Korece: 150 Sakin Cümle",
+        "description": "Günü bitirmek, yağmurlu geceler, sıcak yemekler, tatlı sözler, sakin hafta sonları ve iyi geceler dilemek üzerine 150 sakin Korece cümleyle gevşe. Her cümlede Latin harfli okunuş, doğal bir İngilizce anlam, bir kullanım notu ve kısa bir diyalog var.",
+        "topics": "Her biri 25 cümleden oluşan altı bölüm: günü bitirmek, yağmur, gece ve mevsimler, çay, sıcak yemek ve küçük keyifler, yumuşak duygular ve tatlı sözler, sakin bir hafta sonu, iyi geceler ve yarın görüşürüz.",
+        "coverAlt": "Hangyul çalışma rehberi “Slow Korean for Sleep” (잠들기 전 한국어 150문장) kapağı, Korean Real Life EP06, İngilizce sürüm",
+        "previews": {
+          "chapter": "1. bölümden (Günü Bitirmek) örnek sayfa: her cümlede Korece metin, Latin harfli okunuş, İngilizce anlam, kullanım notu ve kısa bir diyalog yer alır",
+          "review": "1. bölümün sonundan örnek sayfa: son iki cümle ve ardından dört alıştırmalı bölüm tekrarı: “Ne anlama geliyor?”, “Korecede nasıl denir?”, “Diyaloğu tamamla” ve “Sen ne derdin?”"
+        },
+        "seoTitle": "Uyku Öncesi Yavaş Korece: 150 Sakin Cümle — Ücretsiz PDF | Hangyul",
+        "seoDescription": "Ücretsiz Hangyul Korean Real Life EP06 rehberini indir: okunuş, İngilizce anlam, diyalog ve tekrarlarla uyumadan önce dinlenecek 150 sakin, yavaş Korece cümle."
+      },
+      "krlEp07En": {
+        "title": "K-Drama Aşk Korecesi: 150 Aşk Repliği",
+        "description": "Bir K-drama aşk hikâyesini 150 Korece replikle takip et: ilk karşılaşma ve büyüyen hoşlantıdan itiraflara, flört dönemine, kavgalara, ayrılıklara ve barışmaya kadar. Her replikte Latin harfli okunuş, doğal bir İngilizce anlam, bir kullanım notu ve kısa bir diyalog var.",
+        "topics": "Her biri 25 replikten oluşan altı bölüm: ilk karşılaşma ve büyüyen hoşlantı, flört, mesajlaşma ve çıkma teklifi, itiraf ve ilk buluşmalar, çift olmak, kıskançlık, kavgalar ve yanlış anlaşılmalar, ayrılık, özlem ve barışma.",
+        "coverAlt": "Hangyul çalışma rehberi “K-Drama Love Lines” (K-드라마 로맨스 한국어 150문장) kapağı, Korean Real Life EP07, İngilizce sürüm",
+        "previews": {
+          "chapter": "1. bölümden (İlk Karşılaşma ve Büyüyen Hoşlantı) örnek sayfa: her cümlede Korece metin, Latin harfli okunuş, İngilizce anlam, kullanım notu ve kısa bir diyalog yer alır",
+          "review": "1. bölümün sonundan örnek sayfa: son iki cümle ve ardından dört alıştırmalı bölüm tekrarı: “Ne anlama geliyor?”, “Korecede nasıl denir?”, “Diyaloğu tamamla” ve “Sen ne derdin?”"
+        },
+        "seoTitle": "K-Drama Aşk Korecesi: 150 Aşk Repliği — Ücretsiz PDF Rehber | Hangyul",
+        "seoDescription": "Ücretsiz Hangyul Korean Real Life EP07 rehberini indir: okunuş, İngilizce anlam, diyalog ve tekrarlarla romantik K-dramalardan 150 Korece aşk repliği."
+      },
+      "krlEp08En": {
+        "title": "Ana Dili Gibi Konuş: 150 Gündelik Korece Tepki",
+        "description": "Şaşkınlık, heyecan, sinirlenme, takılma, onaylama ve hayır deme için 150 gündelik Korece tepkiyle daha doğal konuş. Her tepkide Latin harfli okunuş, doğal bir İngilizce anlam, bir kullanım notu ve kısa bir diyalog var.",
+        "topics": "Her biri 25 tepkiden oluşan altı bölüm: şaşkınlık ve inanamama, heyecan, övgü ve gaz verme, sinir, yorgunluk ve şikâyetler, yemek, dışarı çıkma ve hafta sonu argosu, takılma ve arkadaşça atışma, samimi dille onaylama, reddetme ve sohbeti toparlama.",
+        "coverAlt": "Hangyul çalışma rehberi “Sound Like a Native” (원어민 리액션 한국어 150문장) kapağı, Korean Real Life EP08, İngilizce sürüm",
+        "previews": {
+          "chapter": "1. bölümden (Şaşkınlık ve İnanamama) örnek sayfa: her cümlede Korece metin, Latin harfli okunuş, İngilizce anlam, kullanım notu ve kısa bir diyalog yer alır",
+          "review": "1. bölümün sonundan örnek sayfa: son iki cümle ve ardından dört alıştırmalı bölüm tekrarı: “Ne anlama geliyor?”, “Korecede nasıl denir?”, “Diyaloğu tamamla” ve “Sen ne derdin?”"
+        },
+        "seoTitle": "Ana Dili Gibi Konuş: 150 Gündelik Korece Tepki — Ücretsiz PDF | Hangyul",
+        "seoDescription": "Ücretsiz Hangyul Korean Real Life EP08 rehberini indir: okunuş, İngilizce anlam, diyalog ve tekrarlarla ana dili gibi konuşmanı sağlayan 150 gündelik Korece tepki."
+      },
+      "krlEp09En": {
+        "title": "Her Gün İhtiyacın Olan 30 Korece Cümle Kalıbı",
+        "description": "Günlük hayatta kullanılan 30 Korece cümle kalıbını 150 örnek cümleyle öğren: istek, yeterlilik, zorunluluk, planlar, fikirleri bağlama ve deneyim. Her cümlede Latin harfli okunuş, doğal bir İngilizce anlam, bir kullanım notu ve kısa bir diyalog var.",
+        "topics": "Her biri 25 cümleden oluşan altı bölüm: isteme ve sevme, yeterlilik ve izin, zorunluluk ve tavsiye, planlar ve tahminler, fikirleri bağlama, deneyim ve durum.",
+        "coverAlt": "Hangyul çalışma rehberi “30 Korean Sentence Patterns” (한국어 문형 30 예문 150) kapağı, Korean Real Life EP09, İngilizce sürüm",
+        "previews": {
+          "chapter": "1. bölümden (İsteme ve Sevme) örnek sayfa: her cümlede Korece metin, Latin harfli okunuş, İngilizce anlam, kullanım notu ve kısa bir diyalog yer alır",
+          "review": "1. bölümün sonundan örnek sayfa: son iki cümle ve ardından dört alıştırmalı bölüm tekrarı: “Ne anlama geliyor?”, “Korecede nasıl denir?”, “Diyaloğu tamamla” ve “Sen ne derdin?”"
+        },
+        "seoTitle": "Her Gün İhtiyacın Olan 30 Korece Cümle Kalıbı — Ücretsiz PDF | Hangyul",
+        "seoDescription": "Ücretsiz Hangyul Korean Real Life EP09 rehberini indir: okunuş, İngilizce anlam, diyalog ve tekrarlarla 150 örnek cümlede 30 günlük Korece cümle kalıbı."
+      },
+      "krlEp10En": {
+        "title": "Kore'de Dışarıda Yemek: 150 Korece İfade",
+        "description": "Restoranlar, kafeler, ödeme, paket servis, eve sipariş, marketler ve sokak lezzetleri için 150 Korece ifadeyle güvenle sipariş ver. Her ifadede Latin harfli okunuş, doğal bir İngilizce anlam, bir kullanım notu ve kısa bir diyalog var.",
+        "topics": "Her biri 25 ifadeden oluşan altı bölüm: varış, masa ve bekleme, yemek siparişi, yemek sırasında, kafeler ve tatlılar, ödeme, hesabı bölüşme ve paket servis, eve sipariş, marketler ve sokak lezzetleri.",
+        "coverAlt": "Hangyul çalışma rehberi “Eating Out in Korea” (한국 식당 한국어 150문장) kapağı, Korean Real Life EP10, İngilizce sürüm",
+        "previews": {
+          "chapter": "1. bölümden (Varış, Masa ve Bekleme) örnek sayfa: her cümlede Korece metin, Latin harfli okunuş, İngilizce anlam, kullanım notu ve kısa bir diyalog yer alır",
+          "review": "1. bölümün sonundan örnek sayfa: son iki cümle ve ardından bölüm tekrarının ilk yarısı: “Ne anlama geliyor?” ve “Korecede nasıl denir?”"
+        },
+        "seoTitle": "Kore'de Dışarıda Yemek: 150 Korece İfade — Ücretsiz PDF Rehber | Hangyul",
+        "seoDescription": "Ücretsiz Hangyul Korean Real Life EP10 rehberini indir: okunuş, İngilizce anlam, diyalog ve tekrarlarla Kore'de dışarıda yemek için 150 Korece ifade."
       }
     },
     "index": {

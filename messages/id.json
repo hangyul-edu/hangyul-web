@@ -271,6 +271,30 @@
             "body": "Setiap unit diakhiri dengan latihan ulang lima bagian dan cek mandiri. Cocokkan jawabanmu dengan kunci jawaban, lalu ikuti jadwal pengulangan pada Hari 1, 3, 7, 14, dan 30."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Panduan Belajar Gratis",
+        "title": "150 Kalimat Bahasa Korea dari Kehidupan Nyata",
+        "statItems": "{count, plural, other {kalimat dari kehidupan nyata}}",
+        "closingTitle": "Bawa 150 kalimat ini ke mana pun",
+        "closingBody": "Unduh panduannya gratis dan ulangi bahasa Korea dari kehidupan nyata kapan saja.",
+        "features": {
+          "sentences": {
+            "title": "150 kalimat dalam 6 bab bertema"
+          },
+          "conversation": {
+            "title": "Percakapan nyata untuk setiap kalimat",
+            "body": "Setiap kalimat dilengkapi percakapan singkat yang natural beserta latar situasinya, jadi kamu tahu kapan dan bagaimana orang Korea benar-benar mengucapkannya."
+          },
+          "romanization": {
+            "title": "Arti + romanisasi + catatan penggunaan",
+            "body": "Ikuti teks Korea dengan romanisasi, arti bahasa Inggris yang natural, dan catatan singkat yang menjelaskan nuansa, tingkat kesopanan, serta cara pakainya."
+          },
+          "review": {
+            "title": "Latihan akhir bab + ringkasan cepat",
+            "body": "Uji dirimu setelah setiap bab, cocokkan dengan kunci jawaban, lalu centang seluruh 150 kalimat di daftar ringkasan cepat di bagian akhir."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "Kosakata Wajib TOPIK Tingkat 6: Mahir — PDF Gratis | Hangyul",
         "seoDescription": "Panduan gratis Hangyul: 450 kosakata TOPIK mahir dalam 18 unit, dengan contoh orisinal, romanisasi, latihan per unit, jadwal pengulangan berjarak, dan daftar frekuensi."
+      },
+      "krlEp01En": {
+        "title": "150 Dialog Bahasa Korea yang Muncul di Setiap K-Drama",
+        "description": "Pelajari 150 dialog yang muncul di setiap K-drama, mulai dari reaksi singkat seperti 헐 dan 대박 hingga pernyataan cinta, pertengkaran, dan perpisahan. Setiap dialog dilengkapi romanisasi, arti bahasa Inggris yang natural, catatan penggunaan, dan percakapan singkat.",
+        "youtubeCta": "Tonton EP.01 di YouTube",
+        "topics": "Enam bab, masing-masing 25 dialog: reaksi sehari-hari, adegan keluarga dan rumah, kisah cinta, pertengkaran dan permintaan maaf, adegan kantor dan sekolah, serta penghiburan, dukungan, dan perpisahan.",
+        "coverAlt": "Sampul panduan belajar Hangyul “150 K-Drama Korean Lines” (K-드라마 한국어 150문장), Korean Real Life EP01, edisi bahasa Inggris",
+        "previews": {
+          "chapter": "Contoh halaman dari Bab 1, Reaksi yang Muncul di Setiap Episode: setiap kalimat dilengkapi bahasa Korea, romanisasi, arti bahasa Inggris, catatan penggunaan, dan percakapan singkat",
+          "review": "Contoh halaman dari akhir Bab 1: dua kalimat terakhir, lalu latihan akhir bab dengan empat jenis soal: apa artinya, bagaimana mengatakannya dalam bahasa Korea, lengkapi percakapan, dan apa yang akan kamu katakan"
+        },
+        "seoTitle": "150 Dialog Bahasa Korea di K-Drama — PDF Panduan Gratis | Hangyul",
+        "seoDescription": "Unduh gratis panduan Korean Real Life EP01 dari Hangyul: 150 dialog bahasa Korea yang muncul di setiap K-drama, plus romanisasi, arti bahasa Inggris, dan percakapan."
+      },
+      "krlEp02En": {
+        "title": "Hariku dalam Bahasa Korea: 150 Kalimat Rutinitas Harian",
+        "description": "Ceritakan seluruh harimu dalam bahasa Korea dengan 150 kalimat rutinitas harian, mulai dari bangun tidur dan berangkat kerja hingga pekerjaan, makan siang, urusan kecil, dan waktu tidur. Setiap kalimat dilengkapi romanisasi, arti bahasa Inggris yang natural, catatan penggunaan, dan percakapan singkat.",
+        "topics": "Enam bab, masing-masing 25 kalimat: bangun tidur dan bersiap-siap, perjalanan berangkat, kantor atau sekolah, makan siang, kopi, dan istirahat, urusan sepulang kerja, olahraga, dan teman, serta malam hari di rumah.",
+        "coverAlt": "Sampul panduan belajar Hangyul “My Day in Korean” (나의 하루 한국어 150문장), Korean Real Life EP02, edisi bahasa Inggris",
+        "previews": {
+          "chapter": "Contoh halaman dari Bab 1, Bangun Tidur dan Bersiap-siap: setiap kalimat dilengkapi bahasa Korea, romanisasi, arti bahasa Inggris, catatan penggunaan, dan percakapan singkat",
+          "review": "Contoh halaman dari akhir Bab 1: dua kalimat terakhir, lalu latihan akhir bab dengan empat jenis soal: apa artinya, bagaimana mengatakannya dalam bahasa Korea, lengkapi percakapan, dan apa yang akan kamu katakan"
+        },
+        "seoTitle": "Hariku dalam Bahasa Korea: 150 Kalimat Harian — PDF Gratis | Hangyul",
+        "seoDescription": "Unduh gratis panduan Korean Real Life EP02 dari Hangyul: 150 kalimat rutinitas harian dalam bahasa Korea, plus romanisasi, arti bahasa Inggris, dan percakapan."
+      },
+      "krlEp03En": {
+        "title": "Bahasa Korea untuk Fan K-Pop: 150 Ungkapan yang Wajib Diketahui Fan",
+        "description": "Pelajari 150 ungkapan bahasa Korea yang wajib diketahui setiap fan K-pop, mulai dari ucapan idol kepada fan hingga menyemangati, konser, fansign, dan berkunjung ke Korea. Setiap ungkapan dilengkapi romanisasi, arti bahasa Inggris yang natural, catatan penggunaan, dan percakapan singkat.",
+        "topics": "Enam bab, masing-masing 25 ungkapan: ucapan idol kepada fan, sorakan dan pujian, konser dan tiket, fansign dan surat, obrolan fan dengan teman, serta berkunjung ke Korea sebagai fan.",
+        "coverAlt": "Sampul panduan belajar Hangyul “K-Pop Fan Korean” (K-팝 팬 한국어 150문장), Korean Real Life EP03, edisi bahasa Inggris",
+        "previews": {
+          "chapter": "Contoh halaman dari Bab 1, Ucapan Idol kepada Fan: setiap kalimat dilengkapi bahasa Korea, romanisasi, arti bahasa Inggris, catatan penggunaan, dan percakapan singkat",
+          "review": "Contoh halaman dari akhir Bab 1: dua kalimat terakhir, lalu latihan akhir bab dengan empat jenis soal: apa artinya, bagaimana mengatakannya dalam bahasa Korea, lengkapi percakapan, dan apa yang akan kamu katakan"
+        },
+        "seoTitle": "Bahasa Korea Fan K-Pop: 150 Ungkapan Wajib — PDF Gratis | Hangyul",
+        "seoDescription": "Unduh gratis panduan Korean Real Life EP03 dari Hangyul: 150 ungkapan bahasa Korea yang wajib diketahui setiap fan K-pop, plus romanisasi, arti bahasa Inggris, dan percakapan."
+      },
+      "krlEp04En": {
+        "title": "150 Ungkapan Bahasa Korea yang Diucapkan Orang Korea Setiap Hari",
+        "description": "Pelajari 150 ungkapan singkat yang diucapkan orang Korea setiap hari: jawaban cepat, pertanyaan, permintaan, pendapat, rencana, dan obrolan ringan. Setiap ungkapan dilengkapi romanisasi, arti bahasa Inggris yang natural, catatan penggunaan, dan percakapan singkat.",
+        "topics": "Enam bab, masing-masing 25 ungkapan: jawaban singkat dan kata pengisi, bertanya dan memastikan, permintaan, minta tolong, dan tawaran, pendapat dan ketidaksetujuan yang sopan, rencana dan janji temu, serta obrolan ringan tentang cuaca, akhir pekan, kesehatan, dan makanan.",
+        "coverAlt": "Sampul panduan belajar Hangyul “Everyday Korean Phrases” (매일 쓰는 한국어 150문장), Korean Real Life EP04, edisi bahasa Inggris",
+        "previews": {
+          "chapter": "Contoh halaman dari Bab 1, Jawaban Singkat dan Kata Pengisi: setiap kalimat dilengkapi bahasa Korea, romanisasi, arti bahasa Inggris, catatan penggunaan, dan percakapan singkat",
+          "review": "Contoh halaman dari akhir Bab 1: dua kalimat terakhir, lalu latihan akhir bab dengan empat jenis soal: apa artinya, bagaimana mengatakannya dalam bahasa Korea, lengkapi percakapan, dan apa yang akan kamu katakan"
+        },
+        "seoTitle": "150 Ungkapan Korea yang Dipakai Setiap Hari — PDF Gratis | Hangyul",
+        "seoDescription": "Unduh gratis panduan Korean Real Life EP04 dari Hangyul: 150 ungkapan bahasa Korea yang diucapkan orang Korea setiap hari, plus romanisasi, arti bahasa Inggris, dan percakapan."
+      },
+      "krlEp05En": {
+        "title": "Bahasa Korea untuk Liburan ke Korea: 150 Ungkapan untuk Perjalanan Pertamamu",
+        "description": "Bersiaplah untuk perjalanan pertamamu ke Korea dengan 150 ungkapan wisata untuk bandara, transportasi, hotel, belanja, jalan-jalan, dan keadaan darurat. Setiap ungkapan dilengkapi romanisasi, arti bahasa Inggris yang natural, catatan penggunaan, dan percakapan singkat.",
+        "topics": "Enam bab, masing-masing 25 ungkapan: bandara, imigrasi, dan menuju kota, kereta bawah tanah, bus, dan taksi, hotel dan guesthouse, belanja, pembayaran, dan pengembalian pajak, wisata, foto, dan arah jalan, serta masalah dan keadaan darurat.",
+        "coverAlt": "Sampul panduan belajar Hangyul “Korea Travel Korean” (한국 여행 한국어 150문장), Korean Real Life EP05, edisi bahasa Inggris",
+        "previews": {
+          "chapter": "Contoh halaman dari Bab 1, Bandara, Imigrasi, dan Menuju Kota: setiap kalimat dilengkapi bahasa Korea, romanisasi, arti bahasa Inggris, catatan penggunaan, dan percakapan singkat",
+          "review": "Contoh halaman dari akhir Bab 1: dua kalimat terakhir, lalu latihan akhir bab dengan empat jenis soal: apa artinya, bagaimana mengatakannya dalam bahasa Korea, lengkapi percakapan, dan apa yang akan kamu katakan"
+        },
+        "seoTitle": "Bahasa Korea untuk Liburan: 150 Ungkapan — PDF Gratis | Hangyul",
+        "seoDescription": "Unduh gratis panduan Korean Real Life EP05 dari Hangyul: 150 ungkapan wisata bahasa Korea untuk perjalanan pertamamu ke Korea, plus romanisasi, arti bahasa Inggris, dan percakapan."
+      },
+      "krlEp06En": {
+        "title": "Bahasa Korea Pelan Pengantar Tidur: 150 Kalimat yang Menenangkan",
+        "description": "Bersantailah dengan 150 kalimat bahasa Korea yang menenangkan tentang mengakhiri hari, malam berhujan, makanan hangat, kata-kata lembut, akhir pekan yang santai, dan ucapan selamat tidur. Setiap kalimat dilengkapi romanisasi, arti bahasa Inggris yang natural, catatan penggunaan, dan percakapan singkat.",
+        "topics": "Enam bab, masing-masing 25 kalimat: mengakhiri hari, hujan, malam, dan musim, teh, makanan hangat, dan kenyamanan kecil, perasaan lembut dan kata-kata baik, akhir pekan yang santai, serta selamat tidur dan sampai jumpa besok.",
+        "coverAlt": "Sampul panduan belajar Hangyul “Slow Korean for Sleep” (잠들기 전 한국어 150문장), Korean Real Life EP06, edisi bahasa Inggris",
+        "previews": {
+          "chapter": "Contoh halaman dari Bab 1, Mengakhiri Hari: setiap kalimat dilengkapi bahasa Korea, romanisasi, arti bahasa Inggris, catatan penggunaan, dan percakapan singkat",
+          "review": "Contoh halaman dari akhir Bab 1: dua kalimat terakhir, lalu latihan akhir bab dengan empat jenis soal: apa artinya, bagaimana mengatakannya dalam bahasa Korea, lengkapi percakapan, dan apa yang akan kamu katakan"
+        },
+        "seoTitle": "Bahasa Korea Pelan Pengantar Tidur: 150 Kalimat — PDF Gratis | Hangyul",
+        "seoDescription": "Unduh gratis panduan Korean Real Life EP06 dari Hangyul: 150 kalimat bahasa Korea yang pelan dan menenangkan sebelum tidur, plus romanisasi, arti bahasa Inggris, dan percakapan."
+      },
+      "krlEp07En": {
+        "title": "Bahasa Korea Romantis ala K-Drama: 150 Dialog Cinta",
+        "description": "Ikuti kisah cinta ala K-drama dalam 150 dialog bahasa Korea, mulai dari pertemuan pertama dan rasa suka yang tumbuh hingga pernyataan cinta, pacaran, pertengkaran, putus, dan balikan. Setiap dialog dilengkapi romanisasi, arti bahasa Inggris yang natural, catatan penggunaan, dan percakapan singkat.",
+        "topics": "Enam bab, masing-masing 25 dialog: pertemuan pertama dan rasa suka yang tumbuh, menggoda, berkirim pesan, dan mengajak kencan, pernyataan cinta dan kencan pertama, menjadi pasangan, cemburu, pertengkaran, dan salah paham, serta putus, rindu, dan balikan.",
+        "coverAlt": "Sampul panduan belajar Hangyul “K-Drama Love Lines” (K-드라마 로맨스 한국어 150문장), Korean Real Life EP07, edisi bahasa Inggris",
+        "previews": {
+          "chapter": "Contoh halaman dari Bab 1, Pertemuan Pertama dan Rasa Suka yang Tumbuh: setiap kalimat dilengkapi bahasa Korea, romanisasi, arti bahasa Inggris, catatan penggunaan, dan percakapan singkat",
+          "review": "Contoh halaman dari akhir Bab 1: dua kalimat terakhir, lalu latihan akhir bab dengan empat jenis soal: apa artinya, bagaimana mengatakannya dalam bahasa Korea, lengkapi percakapan, dan apa yang akan kamu katakan"
+        },
+        "seoTitle": "Bahasa Korea Romantis K-Drama: 150 Dialog Cinta — PDF Gratis | Hangyul",
+        "seoDescription": "Unduh gratis panduan Korean Real Life EP07 dari Hangyul: 150 dialog cinta bahasa Korea dari K-drama romantis, plus romanisasi, arti bahasa Inggris, dan percakapan."
+      },
+      "krlEp08En": {
+        "title": "Terdengar seperti Penutur Asli: 150 Reaksi Santai Bahasa Korea",
+        "description": "Terdengar lebih natural dengan 150 reaksi santai bahasa Korea untuk kaget, antusias, kesal, bercanda, setuju, dan menolak. Setiap reaksi dilengkapi romanisasi, arti bahasa Inggris yang natural, catatan penggunaan, dan percakapan singkat.",
+        "topics": "Enam bab, masing-masing 25 reaksi: kaget dan tidak percaya, antusias, pujian, dan heboh, kesal, lelah, dan keluhan, makanan, jalan-jalan, dan bahasa gaul akhir pekan, menggoda dan candaan akrab, serta setuju, menolak, dan mengakhiri obrolan dengan santai.",
+        "coverAlt": "Sampul panduan belajar Hangyul “Sound Like a Native” (원어민 리액션 한국어 150문장), Korean Real Life EP08, edisi bahasa Inggris",
+        "previews": {
+          "chapter": "Contoh halaman dari Bab 1, Kaget dan Tidak Percaya: setiap kalimat dilengkapi bahasa Korea, romanisasi, arti bahasa Inggris, catatan penggunaan, dan percakapan singkat",
+          "review": "Contoh halaman dari akhir Bab 1: dua kalimat terakhir, lalu latihan akhir bab dengan empat jenis soal: apa artinya, bagaimana mengatakannya dalam bahasa Korea, lengkapi percakapan, dan apa yang akan kamu katakan"
+        },
+        "seoTitle": "Seperti Penutur Asli: 150 Reaksi Santai Korea — PDF Gratis | Hangyul",
+        "seoDescription": "Unduh gratis panduan Korean Real Life EP08 dari Hangyul: 150 reaksi santai bahasa Korea agar terdengar seperti penutur asli, plus romanisasi, arti bahasa Inggris, dan percakapan."
+      },
+      "krlEp09En": {
+        "title": "30 Pola Kalimat Bahasa Korea yang Kamu Butuhkan Setiap Hari",
+        "description": "Pelajari 30 pola kalimat bahasa Korea sehari-hari lewat 150 contoh kalimat: keinginan, kemampuan, kewajiban, rencana, menghubungkan gagasan, dan pengalaman. Setiap kalimat dilengkapi romanisasi, arti bahasa Inggris yang natural, catatan penggunaan, dan percakapan singkat.",
+        "topics": "Enam bab, masing-masing 25 kalimat: keinginan dan kesukaan, kemampuan dan izin, kewajiban dan saran, rencana dan dugaan, menghubungkan gagasan, serta pengalaman dan keadaan.",
+        "coverAlt": "Sampul panduan belajar Hangyul “30 Korean Sentence Patterns” (한국어 문형 30 예문 150), Korean Real Life EP09, edisi bahasa Inggris",
+        "previews": {
+          "chapter": "Contoh halaman dari Bab 1, Keinginan dan Kesukaan: setiap kalimat dilengkapi bahasa Korea, romanisasi, arti bahasa Inggris, catatan penggunaan, dan percakapan singkat",
+          "review": "Contoh halaman dari akhir Bab 1: dua kalimat terakhir, lalu latihan akhir bab dengan empat jenis soal: apa artinya, bagaimana mengatakannya dalam bahasa Korea, lengkapi percakapan, dan apa yang akan kamu katakan"
+        },
+        "seoTitle": "30 Pola Kalimat Bahasa Korea untuk Setiap Hari — PDF Gratis | Hangyul",
+        "seoDescription": "Unduh gratis panduan Korean Real Life EP09 dari Hangyul: 30 pola kalimat bahasa Korea sehari-hari dalam 150 contoh kalimat, plus romanisasi, arti bahasa Inggris, dan percakapan."
+      },
+      "krlEp10En": {
+        "title": "Makan di Luar di Korea: 150 Ungkapan Bahasa Korea",
+        "description": "Pesan dengan percaya diri memakai 150 ungkapan bahasa Korea untuk restoran, kafe, pembayaran, bawa pulang, pesan antar, minimarket, dan jajanan kaki lima. Setiap ungkapan dilengkapi romanisasi, arti bahasa Inggris yang natural, catatan penggunaan, dan percakapan singkat.",
+        "topics": "Enam bab, masing-masing 25 ungkapan: tiba, meja, dan menunggu, memesan makanan, saat makan, kafe dan hidangan penutup, membayar, patungan, dan bawa pulang, serta pesan antar, minimarket, dan jajanan kaki lima.",
+        "coverAlt": "Sampul panduan belajar Hangyul “Eating Out in Korea” (한국 식당 한국어 150문장), Korean Real Life EP10, edisi bahasa Inggris",
+        "previews": {
+          "chapter": "Contoh halaman dari Bab 1, Tiba, Meja, dan Menunggu: setiap kalimat dilengkapi bahasa Korea, romanisasi, arti bahasa Inggris, catatan penggunaan, dan percakapan singkat",
+          "review": "Contoh halaman dari akhir Bab 1: dua kalimat terakhir, lalu paruh pertama latihan akhir bab: apa artinya dan bagaimana mengatakannya dalam bahasa Korea"
+        },
+        "seoTitle": "Makan di Luar di Korea: 150 Ungkapan Korea — PDF Gratis | Hangyul",
+        "seoDescription": "Unduh gratis panduan Korean Real Life EP10 dari Hangyul: 150 ungkapan bahasa Korea untuk makan di luar di Korea, plus romanisasi, arti bahasa Inggris, dan percakapan."
       }
     },
     "index": {

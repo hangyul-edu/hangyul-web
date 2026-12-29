@@ -271,6 +271,30 @@
             "body": "Minden fejezet egy ötrészes ismétlővel és önellenőrzéssel zárul. Ellenőrizd a válaszaidat a megoldókulcsban, majd ismételj az 1., 3., 7., 14. és 30. napra szóló ismétlési terv szerint."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Ingyenes tananyag",
+        "title": "150 koreai mondat a való életből",
+        "statItems": "{count, plural, one {mondat a való életből} other {mondat a való életből}}",
+        "closingTitle": "Legyen mindig kéznél mind a 150 mondat",
+        "closingBody": "Töltsd le ingyen a tananyagot, és ismételd a való életben használt koreait, amikor csak szeretnéd.",
+        "features": {
+          "sentences": {
+            "title": "150 mondat 6 tematikus fejezetben"
+          },
+          "conversation": {
+            "title": "Valódi párbeszéd minden mondathoz",
+            "body": "Minden mondathoz tartozik egy rövid, természetes párbeszéd a helyzet leírásával, így láthatod, mikor és hogyan mondják a koreaiak a valóságban."
+          },
+          "romanization": {
+            "title": "Jelentés + átírás + használati tippek",
+            "body": "Olvasd a koreai mondatokat latin betűs átírással, természetes angol jelentéssel és rövid megjegyzéssel, amely elmagyarázza az árnyalatokat, az udvariassági szintet és a használatot."
+          },
+          "review": {
+            "title": "Fejezetismétlők + gyors átismétlés",
+            "body": "Minden fejezet után teszteld magad, nézd meg a megoldókulcsot, és pipáld ki mind a 150 mondatot a tananyag végén található gyors ismétlőlistán."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "TOPIK szókincs, 6. szint: haladó – ingyenes PDF | Hangyul",
         "seoDescription": "Ingyenes Hangyul-tananyag: 450 TOPIK-szó a 6. szinthez 18 fejezetben, saját példamondatok, átírás, fejezetismétlők, ismétlési terv és gyakorisági lista."
+      },
+      "krlEp01En": {
+        "title": "150 koreai mondat, amelyet minden K-drámában hallasz",
+        "description": "Tanulj meg 150 mondatot, amelyet minden K-drámában hallasz: a gyors reakcióktól, mint a 헐 és a 대박, a szerelmi vallomásokon és veszekedéseken át a búcsúzásig. Minden mondathoz tartozik latin betűs átírás, természetes angol jelentés, használati megjegyzés és egy rövid párbeszéd.",
+        "youtubeCta": "Nézd meg az EP.01-et a YouTube-on",
+        "topics": "Hat fejezet, egyenként 25 mondattal: hétköznapi reakciók, családi és otthoni jelenetek, romantika, veszekedések és bocsánatkérések, irodai és iskolai jelenetek, valamint vigasztalás, biztatás és búcsúzás.",
+        "coverAlt": "A Hangyul „150 K-Drama Korean Lines” (K-드라마 한국어 150문장) című tananyagának borítója, Korean Real Life EP01, angol nyelvű kiadás",
+        "previews": {
+          "chapter": "Mintaoldal az 1. fejezetből (Reakciók, amelyeket minden részben hallasz): minden mondatnál szerepel a koreai szöveg, a latin betűs átírás, az angol jelentés, egy használati megjegyzés és egy rövid párbeszéd",
+          "review": "Mintaoldal az 1. fejezet végéről: az utolsó két mondat, utána pedig a fejezetismétlő négy feladattal: „Mit jelent?”, „Hogy mondod koreaiul?”, „Egészítsd ki a párbeszédet!” és „Mit mondanál?”"
+        },
+        "seoTitle": "150 koreai K-dráma-mondat – ingyenes tananyag (PDF) | Hangyul",
+        "seoDescription": "Töltsd le ingyen a Hangyul Korean Real Life EP01 tananyagát: 150 mondat a koreai K-drámákból átírással, angol jelentésekkel, párbeszédekkel és ismétléssel."
+      },
+      "krlEp02En": {
+        "title": "A napom koreaiul: 150 mondat a napi rutinról",
+        "description": "Meséld el az egész napodat koreaiul 150 napi rutinról szóló mondattal: az ébredéstől és az ingázástól a munkán, az ebéden és az ügyintézésen át a lefekvésig. Minden mondathoz tartozik latin betűs átírás, természetes angol jelentés, használati megjegyzés és egy rövid párbeszéd.",
+        "topics": "Hat fejezet, egyenként 25 mondattal: ébredés és készülődés, ingázás, munka vagy iskola, ebéd, kávé és szünetek, munka utáni ügyintézés, edzés és barátok, valamint az este otthon.",
+        "coverAlt": "A Hangyul „My Day in Korean” (나의 하루 한국어 150문장) című tananyagának borítója, Korean Real Life EP02, angol nyelvű kiadás",
+        "previews": {
+          "chapter": "Mintaoldal az 1. fejezetből (Ébredés és készülődés): minden mondatnál szerepel a koreai szöveg, a latin betűs átírás, az angol jelentés, egy használati megjegyzés és egy rövid párbeszéd",
+          "review": "Mintaoldal az 1. fejezet végéről: az utolsó két mondat, utána pedig a fejezetismétlő négy feladattal: „Mit jelent?”, „Hogy mondod koreaiul?”, „Egészítsd ki a párbeszédet!” és „Mit mondanál?”"
+        },
+        "seoTitle": "A napom koreaiul: 150 mondat a napi rutinról – ingyenes PDF | Hangyul",
+        "seoDescription": "Töltsd le ingyen a Hangyul Korean Real Life EP02 tananyagát: 150 koreai mondat a napi rutinról átírással, angol jelentésekkel, párbeszédekkel és ismétléssel."
+      },
+      "krlEp03En": {
+        "title": "Koreai K-pop-rajongóknak: 150 kifejezés, amelyet minden rajongónak ismernie kell",
+        "description": "Tanulj meg 150 koreai kifejezést, amelyet minden K-pop-rajongónak ismernie kell: attól, amit az idolok mondanak a rajongóknak, a szurkoláson, a koncerteken és a fansignokon át a koreai utazásig. Minden kifejezéshez tartozik latin betűs átírás, természetes angol jelentés, használati megjegyzés és egy rövid párbeszéd.",
+        "topics": "Hat fejezet, egyenként 25 kifejezéssel: amit az idolok mondanak a rajongóknak, szurkolás és bókok, koncertek és jegyek, fansignok és levelek, rajongói beszélgetések a barátokkal, valamint Korea rajongóként.",
+        "coverAlt": "A Hangyul „K-Pop Fan Korean” (K-팝 팬 한국어 150문장) című tananyagának borítója, Korean Real Life EP03, angol nyelvű kiadás",
+        "previews": {
+          "chapter": "Mintaoldal az 1. fejezetből (Amit az idolok mondanak a rajongóknak): minden mondatnál szerepel a koreai szöveg, a latin betűs átírás, az angol jelentés, egy használati megjegyzés és egy rövid párbeszéd",
+          "review": "Mintaoldal az 1. fejezet végéről: az utolsó két mondat, utána pedig a fejezetismétlő négy feladattal: „Mit jelent?”, „Hogy mondod koreaiul?”, „Egészítsd ki a párbeszédet!” és „Mit mondanál?”"
+        },
+        "seoTitle": "Koreai K-pop-rajongóknak: 150 kifejezés – ingyenes PDF | Hangyul",
+        "seoDescription": "Töltsd le ingyen a Hangyul Korean Real Life EP03 tananyagát: 150 koreai kifejezés K-pop-rajongóknak átírással, angol jelentésekkel, párbeszédekkel és ismétléssel."
+      },
+      "krlEp04En": {
+        "title": "150 koreai kifejezés, amelyet a koreaiak nap mint nap használnak",
+        "description": "Tanulj meg 150 rövid kifejezést, amelyet a koreaiak nap mint nap használnak: gyors válaszok, kérdések, kérések, vélemények, tervek és csevegés. Minden kifejezéshez tartozik latin betűs átírás, természetes angol jelentés, használati megjegyzés és egy rövid párbeszéd.",
+        "topics": "Hat fejezet, egyenként 25 kifejezéssel: rövid válaszok és töltelékszavak, kérdezés és visszakérdezés, kérések, szívességek és felajánlások, vélemények és udvarias ellentmondás, tervek és találkozók, valamint csevegés az időjárásról, a hétvégéről, az egészségről és az ételekről.",
+        "coverAlt": "A Hangyul „Everyday Korean Phrases” (매일 쓰는 한국어 150문장) című tananyagának borítója, Korean Real Life EP04, angol nyelvű kiadás",
+        "previews": {
+          "chapter": "Mintaoldal az 1. fejezetből (Rövid válaszok és töltelékszavak): minden mondatnál szerepel a koreai szöveg, a latin betűs átírás, az angol jelentés, egy használati megjegyzés és egy rövid párbeszéd",
+          "review": "Mintaoldal az 1. fejezet végéről: az utolsó két mondat, utána pedig a fejezetismétlő négy feladattal: „Mit jelent?”, „Hogy mondod koreaiul?”, „Egészítsd ki a párbeszédet!” és „Mit mondanál?”"
+        },
+        "seoTitle": "150 kifejezés, amelyet a koreaiak naponta használnak – ingyenes PDF | Hangyul",
+        "seoDescription": "Töltsd le ingyen a Hangyul Korean Real Life EP04 tananyagát: 150 mindennapos koreai kifejezés átírással, angol jelentésekkel, párbeszédekkel és ismétléssel."
+      },
+      "krlEp05En": {
+        "title": "Koreai utazáshoz: 150 kifejezés az első koreai utadra",
+        "description": "Készülj fel az első koreai utadra 150 utazós kifejezéssel a repülőtérre, a közlekedéshez, a szállásra, a vásárláshoz, a városnézéshez és vészhelyzetekre. Minden kifejezéshez tartozik latin betűs átírás, természetes angol jelentés, használati megjegyzés és egy rövid párbeszéd.",
+        "topics": "Hat fejezet, egyenként 25 kifejezéssel: repülőtér, útlevél-ellenőrzés és bejutás a városba, metró, busz és taxi, szállodák és vendégházak, vásárlás, fizetés és adó-visszatérítés, városnézés, fotózás és útbaigazítás, valamint problémák és vészhelyzetek.",
+        "coverAlt": "A Hangyul „Korea Travel Korean” (한국 여행 한국어 150문장) című tananyagának borítója, Korean Real Life EP05, angol nyelvű kiadás",
+        "previews": {
+          "chapter": "Mintaoldal az 1. fejezetből (Repülőtér, útlevél-ellenőrzés és bejutás a városba): minden mondatnál szerepel a koreai szöveg, a latin betűs átírás, az angol jelentés, egy használati megjegyzés és egy rövid párbeszéd",
+          "review": "Mintaoldal az 1. fejezet végéről: az utolsó két mondat, utána pedig a fejezetismétlő négy feladattal: „Mit jelent?”, „Hogy mondod koreaiul?”, „Egészítsd ki a párbeszédet!” és „Mit mondanál?”"
+        },
+        "seoTitle": "Koreai utazáshoz: 150 kifejezés az első utadra – ingyenes PDF | Hangyul",
+        "seoDescription": "Töltsd le ingyen a Hangyul Korean Real Life EP05 tananyagát: 150 koreai kifejezés az első koreai utadra átírással, angol jelentésekkel, párbeszédekkel és ismétléssel."
+      },
+      "krlEp06En": {
+        "title": "Lassú koreai elalváshoz: 150 nyugodt mondat",
+        "description": "Csendesedj el 150 nyugodt koreai mondattal a nap végéről, esős éjszakákról, meleg ételekről, kedves szavakról, lassú hétvégékről és a jó éjszakát kívánásról. Minden mondathoz tartozik latin betűs átírás, természetes angol jelentés, használati megjegyzés és egy rövid párbeszéd.",
+        "topics": "Hat fejezet, egyenként 25 mondattal: a nap vége, eső, éjszaka és az évszakok, tea, meleg ételek és apró örömök, gyengéd érzések és kedves szavak, egy lassú hétvége, valamint jó éjszakát és holnap találkozunk.",
+        "coverAlt": "A Hangyul „Slow Korean for Sleep” (잠들기 전 한국어 150문장) című tananyagának borítója, Korean Real Life EP06, angol nyelvű kiadás",
+        "previews": {
+          "chapter": "Mintaoldal az 1. fejezetből (A nap vége): minden mondatnál szerepel a koreai szöveg, a latin betűs átírás, az angol jelentés, egy használati megjegyzés és egy rövid párbeszéd",
+          "review": "Mintaoldal az 1. fejezet végéről: az utolsó két mondat, utána pedig a fejezetismétlő négy feladattal: „Mit jelent?”, „Hogy mondod koreaiul?”, „Egészítsd ki a párbeszédet!” és „Mit mondanál?”"
+        },
+        "seoTitle": "Lassú koreai elalváshoz: 150 nyugodt mondat – ingyenes PDF | Hangyul",
+        "seoDescription": "Töltsd le ingyen a Hangyul Korean Real Life EP06 tananyagát: 150 nyugodt, lassú koreai mondat elalváshoz átírással, angol jelentésekkel, párbeszédekkel és ismétléssel."
+      },
+      "krlEp07En": {
+        "title": "Romantikus K-drámák koreaiul: 150 szerelmes mondat",
+        "description": "Kövess végig egy K-drámába illő szerelmi történetet 150 koreai mondatban: az első találkozástól és a bontakozó vonzalomtól a vallomáson, a randizáson, a veszekedéseken és a szakításon át az újrakezdésig. Minden mondathoz tartozik latin betűs átírás, természetes angol jelentés, használati megjegyzés és egy rövid párbeszéd.",
+        "topics": "Hat fejezet, egyenként 25 mondattal: első találkozás és bontakozó vonzalom, flörtölés, üzenetváltás és randira hívás, vallomás és első randik, párkapcsolat, féltékenység, veszekedések és félreértések, valamint szakítás, hiányérzet és újrakezdés.",
+        "coverAlt": "A Hangyul „K-Drama Love Lines” (K-드라마 로맨스 한국어 150문장) című tananyagának borítója, Korean Real Life EP07, angol nyelvű kiadás",
+        "previews": {
+          "chapter": "Mintaoldal az 1. fejezetből (Első találkozás és bontakozó vonzalom): minden mondatnál szerepel a koreai szöveg, a latin betűs átírás, az angol jelentés, egy használati megjegyzés és egy rövid párbeszéd",
+          "review": "Mintaoldal az 1. fejezet végéről: az utolsó két mondat, utána pedig a fejezetismétlő négy feladattal: „Mit jelent?”, „Hogy mondod koreaiul?”, „Egészítsd ki a párbeszédet!” és „Mit mondanál?”"
+        },
+        "seoTitle": "Romantikus K-drámák koreaiul: 150 szerelmes mondat – ingyenes PDF | Hangyul",
+        "seoDescription": "Töltsd le ingyen a Hangyul Korean Real Life EP07 tananyagát: 150 szerelmes mondat romantikus K-drámákból átírással, angol jelentésekkel, párbeszédekkel és ismétléssel."
+      },
+      "krlEp08En": {
+        "title": "Beszélj úgy, mint egy anyanyelvi: 150 laza koreai reakció",
+        "description": "Beszélj természetesebben 150 laza koreai reakcióval meglepetésre, lelkesedésre, bosszúságra, ugratásra, egyetértésre és nemet mondásra. Minden reakcióhoz tartozik latin betűs átírás, természetes angol jelentés, használati megjegyzés és egy rövid párbeszéd.",
+        "topics": "Hat fejezet, egyenként 25 reakcióval: meglepetés és hitetlenkedés, lelkesedés, dicséret és hype, bosszúság, fáradtság és panaszkodás, szleng evéshez, bulizáshoz és a hétvégéhez, ugratás és baráti élcelődés, valamint laza egyetértés, visszautasítás és a beszélgetés lezárása.",
+        "coverAlt": "A Hangyul „Sound Like a Native” (원어민 리액션 한국어 150문장) című tananyagának borítója, Korean Real Life EP08, angol nyelvű kiadás",
+        "previews": {
+          "chapter": "Mintaoldal az 1. fejezetből (Meglepetés és hitetlenkedés): minden mondatnál szerepel a koreai szöveg, a latin betűs átírás, az angol jelentés, egy használati megjegyzés és egy rövid párbeszéd",
+          "review": "Mintaoldal az 1. fejezet végéről: az utolsó két mondat, utána pedig a fejezetismétlő négy feladattal: „Mit jelent?”, „Hogy mondod koreaiul?”, „Egészítsd ki a párbeszédet!” és „Mit mondanál?”"
+        },
+        "seoTitle": "Beszélj úgy, mint egy anyanyelvi: 150 koreai reakció – ingyenes PDF | Hangyul",
+        "seoDescription": "Töltsd le ingyen a Hangyul Korean Real Life EP08 tananyagát: 150 laza, anyanyelvi koreai reakció átírással, angol jelentésekkel, párbeszédekkel és ismétléssel."
+      },
+      "krlEp09En": {
+        "title": "30 koreai mondatszerkezet, amelyre minden nap szükséged van",
+        "description": "Tanulj meg 30 hétköznapi koreai mondatszerkezetet 150 példamondaton keresztül: kívánság, képesség, kötelesség, tervek, gondolatok összekapcsolása és tapasztalat. Minden mondathoz tartozik latin betűs átírás, természetes angol jelentés, használati megjegyzés és egy rövid párbeszéd.",
+        "topics": "Hat fejezet, egyenként 25 mondattal: kívánság és tetszés, képesség és engedély, kötelesség és tanács, tervek és feltételezések, gondolatok összekapcsolása, valamint tapasztalat és állapot.",
+        "coverAlt": "A Hangyul „30 Korean Sentence Patterns” (한국어 문형 30 예문 150) című tananyagának borítója, Korean Real Life EP09, angol nyelvű kiadás",
+        "previews": {
+          "chapter": "Mintaoldal az 1. fejezetből (Kívánság és tetszés): minden mondatnál szerepel a koreai szöveg, a latin betűs átírás, az angol jelentés, egy használati megjegyzés és egy rövid párbeszéd",
+          "review": "Mintaoldal az 1. fejezet végéről: az utolsó két mondat, utána pedig a fejezetismétlő négy feladattal: „Mit jelent?”, „Hogy mondod koreaiul?”, „Egészítsd ki a párbeszédet!” és „Mit mondanál?”"
+        },
+        "seoTitle": "30 koreai mondatszerkezet a mindennapokra – ingyenes PDF | Hangyul",
+        "seoDescription": "Töltsd le ingyen a Hangyul Korean Real Life EP09 tananyagát: 30 koreai mondatszerkezet 150 példamondatban, átírással, angol jelentésekkel, párbeszédekkel és ismétléssel."
+      },
+      "krlEp10En": {
+        "title": "Étteremben Koreában: 150 koreai kifejezés",
+        "description": "Rendelj magabiztosan 150 koreai kifejezéssel éttermekhez, kávézókhoz, fizetéshez, elvitelhez, házhoz szállításhoz, kisboltokhoz és street foodhoz. Minden kifejezéshez tartozik latin betűs átírás, természetes angol jelentés, használati megjegyzés és egy rövid párbeszéd.",
+        "topics": "Hat fejezet, egyenként 25 kifejezéssel: érkezés, asztalok és várakozás, ételrendelés, étkezés közben, kávézók és desszertek, fizetés, a számla megosztása és elvitel, valamint házhoz szállítás, kisboltok és street food.",
+        "coverAlt": "A Hangyul „Eating Out in Korea” (한국 식당 한국어 150문장) című tananyagának borítója, Korean Real Life EP10, angol nyelvű kiadás",
+        "previews": {
+          "chapter": "Mintaoldal az 1. fejezetből (Érkezés, asztalok és várakozás): minden mondatnál szerepel a koreai szöveg, a latin betűs átírás, az angol jelentés, egy használati megjegyzés és egy rövid párbeszéd",
+          "review": "Mintaoldal az 1. fejezet végéről: az utolsó két mondat, utána pedig a fejezetismétlő első fele: „Mit jelent?” és „Hogy mondod koreaiul?”"
+        },
+        "seoTitle": "Étteremben Koreában: 150 koreai kifejezés – ingyenes PDF | Hangyul",
+        "seoDescription": "Töltsd le ingyen a Hangyul Korean Real Life EP10 tananyagát: 150 koreai kifejezés koreai éttermekhez átírással, angol jelentésekkel, párbeszédekkel és ismétléssel."
       }
     },
     "index": {

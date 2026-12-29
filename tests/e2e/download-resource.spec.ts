@@ -1360,6 +1360,62 @@ const TOPIK_GUIDES = TOPIK_LEVELS.map(({ level, levelName, words, units, pages }
   ],
 }));
 
+/*
+ * Korean Real Life EP01–EP10 — 영어판. 에피소드마다 제목이 달라 판 문구의 title을 H1로 씁니다.
+ * 영상은 EP01만 연결되어 있고, EP02–EP10은 "곧 공개" 안내 모달을 엽니다.
+ * 문장·챕터·페이지 수는 실제 PDF(목차·물리 페이지 수)에서 확인한 값입니다.
+ */
+const KRL_EP01_YOUTUBE_URL = "https://www.youtube.com/watch?v=cv1wShgSd7Q";
+const KRL_YOUTUBE_URLS: Record<string, string> = { "01": KRL_EP01_YOUTUBE_URL };
+const KRL_EPISODES = [
+  { ep: "01", page: "150-k-drama-korean-lines-ep01", title: "150 Korean Lines You Hear in Every K-Drama", pages: 52, seoTitle: "150 K-Drama Korean Lines – Free Study Guide PDF | Hangyul" },
+  { ep: "02", page: "my-day-in-korean-150-daily-routine-sentences-ep02", title: "My Day in Korean: 150 Daily Routine Sentences", pages: 51, seoTitle: "My Day in Korean: 150 Daily Routine Sentences – Free PDF | Hangyul" },
+  { ep: "03", page: "k-pop-fan-korean-150-phrases-ep03", title: "K-Pop Fan Korean: 150 Phrases Every Fan Should Know", pages: 51, seoTitle: "K-Pop Fan Korean: 150 Phrases Every Fan Should Know – Free PDF | Hangyul" },
+  { ep: "04", page: "150-everyday-korean-phrases-ep04", title: "150 Korean Phrases Koreans Say Every Single Day", pages: 51, seoTitle: "150 Korean Phrases Koreans Say Every Day – Free Study Guide PDF | Hangyul" },
+  { ep: "05", page: "korea-travel-korean-150-phrases-ep05", title: "Korea Travel Korean: 150 Phrases for Your First Trip", pages: 52, seoTitle: "Korea Travel Korean: 150 Phrases for Your First Trip – Free PDF | Hangyul" },
+  { ep: "06", page: "slow-korean-for-sleep-150-calm-sentences-ep06", title: "Slow Korean for Sleep: 150 Calm Sentences", pages: 51, seoTitle: "Slow Korean for Sleep: 150 Calm Sentences – Free Study Guide PDF | Hangyul" },
+  { ep: "07", page: "k-drama-romance-korean-150-love-lines-ep07", title: "K-Drama Romance Korean: 150 Love Lines", pages: 52, seoTitle: "K-Drama Romance Korean: 150 Love Lines – Free Study Guide PDF | Hangyul" },
+  { ep: "08", page: "150-casual-korean-reactions-ep08", title: "Sound Like a Native: 150 Casual Korean Reactions", pages: 51, seoTitle: "Sound Like a Native: 150 Casual Korean Reactions – Free PDF | Hangyul" },
+  { ep: "09", page: "30-korean-sentence-patterns-ep09", title: "30 Korean Sentence Patterns You Need Every Day", pages: 52, seoTitle: "30 Korean Sentence Patterns You Need Every Day – Free PDF | Hangyul" },
+  { ep: "10", page: "eating-out-in-korea-150-korean-phrases-ep10", title: "Eating Out in Korea: 150 Korean Phrases", pages: 52, seoTitle: "Eating Out in Korea: 150 Korean Phrases – Free Study Guide PDF | Hangyul" },
+] as const;
+
+const KRL_GUIDES = KRL_EPISODES.map(({ ep, page, title, pages, seoTitle }) => ({
+  name: `Korean Real Life EP${ep}`,
+  slug: `krl-ep${ep}-en-study-guide`,
+  pagePath: (locale: string) => `/${locale}/resources/${page}`,
+  messagesKey: `krlEp${ep}En`,
+  format: "realLifeSentences",
+  sourcePdf: `src/assets/downloads/KRL_EP${ep}_Study_Guide.pdf`,
+  downloadFileName: `Hangyul_Korean_Real_Life_EP${ep}_Study_Guide_EN.pdf`,
+  h1: title as string,
+  series: `Korean Real Life · EP${ep}`,
+  stats: ["150", "6", String(pages)],
+  statLabels: ["real-life sentences", "topic chapters", "pages"],
+  microcopy: `${pages} pages · PDF · No sign-up required`,
+  features: [
+    "150 sentences in 6 topic chapters",
+    "A real conversation for every sentence",
+    "Meaning + romanization + usage notes",
+    "Chapter reviews + quick review",
+  ],
+  closingTitle: "Keep all 150 sentences with you",
+  closingBody: "Download the guide free and review real-life Korean whenever you want.",
+  seoTitle: seoTitle as string,
+  coverName: new RegExp(`Korean Real Life EP${ep}, English edition`, "i"),
+  youtubeUrl: (KRL_YOUTUBE_URLS[ep] ?? null) as string | null,
+  youtubeCta: KRL_YOUTUBE_URLS[ep] ? `Watch EP.${ep} on YouTube` : "Watch on YouTube",
+  episodeLabel: (KRL_YOUTUBE_URLS[ep] ? `EP.${ep}` : null) as string | null,
+  // 다른 에피소드·다른 시리즈의 정체성이 이 페이지 본문에 새지 않습니다.
+  notOwn: [
+    ...KRL_EPISODES.filter((o) => o.ep !== ep).map((o) => o.title as string),
+    "100 Everyday Korean Sentences",
+    "Korean While You Sleep",
+    "Korean Vocabulary Mastery",
+    "TOPIK",
+  ],
+}));
+
 const NEW_GUIDES = [
   {
     name: "EP03 500 Real Korean Sentences",
@@ -1419,6 +1475,7 @@ const NEW_GUIDES = [
     notOwn: ["500 Essential Korean Words", "Keep all 500 essential words with you", "75 pages", "Korean While You Sleep"],
   },
   ...TOPIK_GUIDES,
+  ...KRL_GUIDES,
 ] as const;
 
 for (const guide of NEW_GUIDES) {
@@ -1489,6 +1546,8 @@ for (const guide of NEW_GUIDES) {
     });
 
     test("uses its own cover and previews, not another guide's artwork", async ({ page }) => {
+      // 다른 자료를 모두 열어 비교하므로 자료 수만큼 오래 걸립니다.
+      test.setTimeout(120_000);
       const others: string[] = [];
       for (const url of [
         EN_LINK,
@@ -1519,8 +1578,10 @@ for (const guide of NEW_GUIDES) {
         await expect(page).toHaveURL(new RegExp(`${guide.pagePath(locale)}$`));
         // 같은 형식 안에서 판을 구분하는 부제(TOPIK의 레벨)가 있으면 제목에 함께 들어갑니다.
         const subtitle = (guideCopy(locale) as { subtitle?: string }).subtitle;
+        // 에피소드마다 제목이 다른 형식(Korean Real Life)은 판 문구의 title이 제목입니다.
+        const ownTitle = (guideCopy(locale) as { title?: string }).title;
         await expect(h1(page)).toHaveText(
-          [guideFormat(locale).title, subtitle].filter(Boolean).join(" ")
+          [ownTitle ?? guideFormat(locale).title, subtitle].filter(Boolean).join(" ")
         );
         await expect(page.getByTestId("edition-badge")).toHaveText(m.editionLanguages.en.label);
         await expect(page.getByTestId("edition-notice")).toBeVisible();
@@ -1547,7 +1608,7 @@ for (const guide of NEW_GUIDES) {
         await expect(youtube).not.toHaveAttribute("aria-haspopup", /.*/);
         await expect(youtube).not.toHaveAttribute("data-youtube-status", /.*/);
         // 다른 자료의 영상이 아닙니다.
-        const others = [YOUTUBE_URL, EP02_YOUTUBE_URL, WORDS_YOUTUBE_URL, EP03_YOUTUBE_URL, WORDS_1000_YOUTUBE_URL, TOPIK_L01_YOUTUBE_URL, TOPIK_L02_YOUTUBE_URL, TOPIK_L03_YOUTUBE_URL, TOPIK_L04_YOUTUBE_URL, TOPIK_L05_YOUTUBE_URL, TOPIK_L06_YOUTUBE_URL];
+        const others = [YOUTUBE_URL, EP02_YOUTUBE_URL, WORDS_YOUTUBE_URL, EP03_YOUTUBE_URL, WORDS_1000_YOUTUBE_URL, TOPIK_L01_YOUTUBE_URL, TOPIK_L02_YOUTUBE_URL, TOPIK_L03_YOUTUBE_URL, TOPIK_L04_YOUTUBE_URL, TOPIK_L05_YOUTUBE_URL, TOPIK_L06_YOUTUBE_URL, KRL_EP01_YOUTUBE_URL];
         for (const other of others.filter((u) => u !== youtubeUrl)) {
           await expect(youtube).not.toHaveAttribute("href", other);
         }
@@ -1883,6 +1944,7 @@ test.describe("TOPIK Korean Words Level 1–6", () => {
       "/en/resources/500-essential-korean-words-ep01",
       "/en/resources/1000-korean-words-ep02",
       ...TOPIK_GUIDES.map((g) => g.pagePath("en")),
+      ...KRL_GUIDES.map((g) => g.pagePath("en")),
     ]);
     for (const g of TOPIK_GUIDES) {
       await expect(page.getByRole("heading", { level: 2, name: g.name, exact: true })).toBeVisible();

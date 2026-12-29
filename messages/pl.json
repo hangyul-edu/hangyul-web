@@ -271,6 +271,30 @@
             "body": "Każdy rozdział kończy się pięcioczęściową powtórką i samosprawdzeniem. Sprawdź odpowiedzi w kluczu, a potem powtarzaj materiał według planu: w 1., 3., 7., 14. i 30. dniu."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Darmowe materiały do nauki",
+        "title": "150 koreańskich zdań z życia wziętych",
+        "statItems": "{count, plural, one {zdanie z życia wzięte} few {zdania z życia wzięte} many {zdań z życia wziętych} other {zdania z życia wziętego}}",
+        "closingTitle": "Miej wszystkie 150 zdań zawsze przy sobie",
+        "closingBody": "Pobierz materiały za darmo i powtarzaj koreański z życia wzięty, kiedy tylko chcesz.",
+        "features": {
+          "sentences": {
+            "title": "150 zdań w 6 rozdziałach tematycznych"
+          },
+          "conversation": {
+            "title": "Prawdziwa rozmowa do każdego zdania",
+            "body": "Każdemu zdaniu towarzyszy krótki, naturalny dialog wraz z opisem sytuacji, dzięki czemu zobaczysz, kiedy i jak naprawdę mówią tak Koreańczycy."
+          },
+          "romanization": {
+            "title": "Znaczenie + latynizacja + wskazówki",
+            "body": "Czytaj koreański z latynizacją, naturalnym znaczeniem po angielsku i krótką wskazówką, która wyjaśnia niuanse, poziom grzeczności i użycie."
+          },
+          "review": {
+            "title": "Powtórki rozdziałów + szybka powtórka",
+            "body": "Sprawdź się po każdym rozdziale, porównaj odpowiedzi z kluczem i odhacz wszystkie 150 zdań na liście szybkiej powtórki na końcu."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "Słownictwo TOPIK, poziom 6: zaawansowany – darmowy PDF | Hangyul",
         "seoDescription": "Darmowe materiały Hangyul: 450 słów TOPIK z poziomu 6 w 18 rozdziałach, autorskie przykłady, latynizacja, powtórki rozdziałów, plan powtórek i lista częstości."
+      },
+      "krlEp01En": {
+        "title": "150 koreańskich kwestii, które słychać w każdej K-dramie",
+        "description": "Poznaj 150 kwestii, które słychać w każdej K-dramie: od szybkich reakcji, takich jak 헐 i 대박, po wyznania miłości, kłótnie i pożegnania. Przy każdej kwestii znajdziesz latynizację, naturalne znaczenie po angielsku, wskazówkę dotyczącą użycia i krótki dialog.",
+        "youtubeCta": "Obejrzyj EP.01 na YouTube",
+        "topics": "Sześć rozdziałów po 25 kwestii: codzienne reakcje, sceny rodzinne i domowe, romans, kłótnie i przeprosiny, sceny z biura i szkoły oraz pocieszenie, wsparcie i pożegnania.",
+        "coverAlt": "Okładka materiałów do nauki Hangyul „150 K-Drama Korean Lines” (K-드라마 한국어 150문장), Korean Real Life EP01, wydanie angielskie",
+        "previews": {
+          "chapter": "Przykładowa strona z rozdziału 1, Reakcje, które słychać w każdym odcinku: przy każdym zdaniu jest zapis koreański, latynizacja, znaczenie po angielsku, wskazówka dotycząca użycia i krótki dialog",
+          "review": "Przykładowa strona z końca rozdziału 1: dwa ostatnie zdania, a po nich powtórka rozdziału z czterema ćwiczeniami: co to znaczy, jak to powiedzieć po koreańsku, uzupełnij dialog i co powiedzieć w danej sytuacji"
+        },
+        "seoTitle": "150 koreańskich kwestii z K-dram – Darmowy PDF | Hangyul",
+        "seoDescription": "Darmowe materiały Hangyul do Korean Real Life EP01: 150 koreańskich kwestii, które słychać w każdej K-dramie – z latynizacją, znaczeniem po angielsku, dialogami i powtórkami."
+      },
+      "krlEp02En": {
+        "title": "Mój dzień po koreańsku: 150 zdań o codziennej rutynie",
+        "description": "Opowiedz po koreańsku o całym swoim dniu dzięki 150 zdaniom o codziennej rutynie: od pobudki i dojazdów po pracę, lunch, sprawunki i porę snu. Przy każdym zdaniu znajdziesz latynizację, naturalne znaczenie po angielsku, wskazówkę dotyczącą użycia i krótki dialog.",
+        "topics": "Sześć rozdziałów po 25 zdań: pobudka i szykowanie się, dojazd, praca lub szkoła, lunch, kawa i przerwy, sprawunki, ćwiczenia i spotkania ze znajomymi po pracy oraz wieczór w domu.",
+        "coverAlt": "Okładka materiałów do nauki Hangyul „My Day in Korean” (나의 하루 한국어 150문장), Korean Real Life EP02, wydanie angielskie",
+        "previews": {
+          "chapter": "Przykładowa strona z rozdziału 1, Pobudka i szykowanie się: przy każdym zdaniu jest zapis koreański, latynizacja, znaczenie po angielsku, wskazówka dotycząca użycia i krótki dialog",
+          "review": "Przykładowa strona z końca rozdziału 1: dwa ostatnie zdania, a po nich powtórka rozdziału z czterema ćwiczeniami: co to znaczy, jak to powiedzieć po koreańsku, uzupełnij dialog i co powiedzieć w danej sytuacji"
+        },
+        "seoTitle": "Mój dzień po koreańsku: 150 zdań – Darmowy PDF | Hangyul",
+        "seoDescription": "Darmowe materiały Hangyul do Korean Real Life EP02: 150 koreańskich zdań o codziennej rutynie – z latynizacją, znaczeniem po angielsku, dialogami i powtórkami."
+      },
+      "krlEp03En": {
+        "title": "Koreański dla fanów K-popu: 150 zwrotów, które powinien znać każdy fan",
+        "description": "Poznaj 150 koreańskich zwrotów, które powinien znać każdy fan K-popu: od tego, co idole mówią fanom, po doping, koncerty, fansigny i wyjazd do Korei. Przy każdym zwrocie znajdziesz latynizację, naturalne znaczenie po angielsku, wskazówkę dotyczącą użycia i krótki dialog.",
+        "topics": "Sześć rozdziałów po 25 zwrotów: co idole mówią fanom, doping i komplementy, koncerty i bilety, fansigny i listy od fanów, fanowskie rozmowy ze znajomymi oraz wyjazd do Korei oczami fana.",
+        "coverAlt": "Okładka materiałów do nauki Hangyul „K-Pop Fan Korean” (K-팝 팬 한국어 150문장), Korean Real Life EP03, wydanie angielskie",
+        "previews": {
+          "chapter": "Przykładowa strona z rozdziału 1, Co idole mówią fanom: przy każdym zdaniu jest zapis koreański, latynizacja, znaczenie po angielsku, wskazówka dotycząca użycia i krótki dialog",
+          "review": "Przykładowa strona z końca rozdziału 1: dwa ostatnie zdania, a po nich powtórka rozdziału z czterema ćwiczeniami: co to znaczy, jak to powiedzieć po koreańsku, uzupełnij dialog i co powiedzieć w danej sytuacji"
+        },
+        "seoTitle": "Koreański dla fanów K-popu: 150 zwrotów – Darmowy PDF | Hangyul",
+        "seoDescription": "Darmowe materiały Hangyul do Korean Real Life EP03: 150 koreańskich zwrotów, które powinien znać każdy fan K-popu – z latynizacją, znaczeniem po angielsku, dialogami i powtórkami."
+      },
+      "krlEp04En": {
+        "title": "150 koreańskich zwrotów, których Koreańczycy używają na co dzień",
+        "description": "Poznaj 150 krótkich zwrotów, których Koreańczycy używają dosłownie każdego dnia: szybkie odpowiedzi, pytania, prośby, opinie, plany i luźne pogawędki. Przy każdym zwrocie znajdziesz latynizację, naturalne znaczenie po angielsku, wskazówkę dotyczącą użycia i krótki dialog.",
+        "topics": "Sześć rozdziałów po 25 zwrotów: krótkie odpowiedzi i wtrącenia, pytanie i upewnianie się, prośby, przysługi i propozycje, opinie i grzeczny sprzeciw, plany i umawianie się oraz pogawędki o pogodzie, weekendzie, zdrowiu i jedzeniu.",
+        "coverAlt": "Okładka materiałów do nauki Hangyul „Everyday Korean Phrases” (매일 쓰는 한국어 150문장), Korean Real Life EP04, wydanie angielskie",
+        "previews": {
+          "chapter": "Przykładowa strona z rozdziału 1, Krótkie odpowiedzi i wtrącenia: przy każdym zdaniu jest zapis koreański, latynizacja, znaczenie po angielsku, wskazówka dotycząca użycia i krótki dialog",
+          "review": "Przykładowa strona z końca rozdziału 1: dwa ostatnie zdania, a po nich powtórka rozdziału z czterema ćwiczeniami: co to znaczy, jak to powiedzieć po koreańsku, uzupełnij dialog i co powiedzieć w danej sytuacji"
+        },
+        "seoTitle": "150 koreańskich zwrotów na co dzień – Darmowy PDF | Hangyul",
+        "seoDescription": "Darmowe materiały Hangyul do Korean Real Life EP04: 150 koreańskich zwrotów, których Koreańczycy używają na co dzień – z latynizacją, znaczeniem po angielsku, dialogami i powtórkami."
+      },
+      "krlEp05En": {
+        "title": "Koreański w podróży: 150 zwrotów na pierwszy wyjazd do Korei",
+        "description": "Przygotuj się do pierwszej podróży do Korei dzięki 150 zwrotom na lotnisko, do komunikacji, hotelu, na zakupy, zwiedzanie i sytuacje awaryjne. Przy każdym zwrocie znajdziesz latynizację, naturalne znaczenie po angielsku, wskazówkę dotyczącą użycia i krótki dialog.",
+        "topics": "Sześć rozdziałów po 25 zwrotów: lotnisko, kontrola paszportowa i dojazd do miasta, metro, autobus i taksówka, hotele i pensjonaty, zakupy, płatności i zwrot podatku, zwiedzanie, zdjęcia i pytanie o drogę oraz problemy i sytuacje awaryjne.",
+        "coverAlt": "Okładka materiałów do nauki Hangyul „Korea Travel Korean” (한국 여행 한국어 150문장), Korean Real Life EP05, wydanie angielskie",
+        "previews": {
+          "chapter": "Przykładowa strona z rozdziału 1, Lotnisko, kontrola paszportowa i dojazd do miasta: przy każdym zdaniu jest zapis koreański, latynizacja, znaczenie po angielsku, wskazówka dotycząca użycia i krótki dialog",
+          "review": "Przykładowa strona z końca rozdziału 1: dwa ostatnie zdania, a po nich powtórka rozdziału z czterema ćwiczeniami: co to znaczy, jak to powiedzieć po koreańsku, uzupełnij dialog i co powiedzieć w danej sytuacji"
+        },
+        "seoTitle": "Koreański w podróży: 150 zwrotów – Darmowy PDF | Hangyul",
+        "seoDescription": "Darmowe materiały Hangyul do Korean Real Life EP05: 150 koreańskich zwrotów na pierwszą podróż do Korei – z latynizacją, znaczeniem po angielsku, dialogami i powtórkami."
+      },
+      "krlEp06En": {
+        "title": "Powolny koreański do snu: 150 spokojnych zdań",
+        "description": "Wycisz się przy 150 spokojnych koreańskich zdaniach o końcu dnia, deszczowych nocach, ciepłym jedzeniu, życzliwych słowach, leniwych weekendach i mówieniu dobranoc. Przy każdym zdaniu znajdziesz latynizację, naturalne znaczenie po angielsku, wskazówkę dotyczącą użycia i krótki dialog.",
+        "topics": "Sześć rozdziałów po 25 zdań: koniec dnia, deszcz, noc i pory roku, herbata, ciepłe jedzenie i drobne przyjemności, łagodne uczucia i życzliwe słowa, leniwy weekend oraz dobranoc i do jutra.",
+        "coverAlt": "Okładka materiałów do nauki Hangyul „Slow Korean for Sleep” (잠들기 전 한국어 150문장), Korean Real Life EP06, wydanie angielskie",
+        "previews": {
+          "chapter": "Przykładowa strona z rozdziału 1, Koniec dnia: przy każdym zdaniu jest zapis koreański, latynizacja, znaczenie po angielsku, wskazówka dotycząca użycia i krótki dialog",
+          "review": "Przykładowa strona z końca rozdziału 1: dwa ostatnie zdania, a po nich powtórka rozdziału z czterema ćwiczeniami: co to znaczy, jak to powiedzieć po koreańsku, uzupełnij dialog i co powiedzieć w danej sytuacji"
+        },
+        "seoTitle": "Powolny koreański do snu: 150 spokojnych zdań – Darmowy PDF | Hangyul",
+        "seoDescription": "Darmowe materiały Hangyul do Korean Real Life EP06: 150 spokojnych, powolnych koreańskich zdań do snu – z latynizacją, znaczeniem po angielsku, dialogami i powtórkami."
+      },
+      "krlEp07En": {
+        "title": "Romans z K-dramy po koreańsku: 150 kwestii o miłości",
+        "description": "Prześledź miłosną historię rodem z K-dramy w 150 koreańskich kwestiach: od pierwszego spotkania i rodzącego się zauroczenia po wyznania, randki, kłótnie, rozstania i powroty do siebie. Przy każdej kwestii znajdziesz latynizację, naturalne znaczenie po angielsku, wskazówkę dotyczącą użycia i krótki dialog.",
+        "topics": "Sześć rozdziałów po 25 kwestii: pierwsze spotkanie i rodzące się zauroczenie, flirt, pisanie wiadomości i zapraszanie na randkę, wyznanie i pierwsze randki, bycie parą, zazdrość, kłótnie i nieporozumienia oraz rozstania, tęsknota i powroty do siebie.",
+        "coverAlt": "Okładka materiałów do nauki Hangyul „K-Drama Love Lines” (K-드라마 로맨스 한국어 150문장), Korean Real Life EP07, wydanie angielskie",
+        "previews": {
+          "chapter": "Przykładowa strona z rozdziału 1, Pierwsze spotkanie i rodzące się zauroczenie: przy każdym zdaniu jest zapis koreański, latynizacja, znaczenie po angielsku, wskazówka dotycząca użycia i krótki dialog",
+          "review": "Przykładowa strona z końca rozdziału 1: dwa ostatnie zdania, a po nich powtórka rozdziału z czterema ćwiczeniami: co to znaczy, jak to powiedzieć po koreańsku, uzupełnij dialog i co powiedzieć w danej sytuacji"
+        },
+        "seoTitle": "Romans z K-dramy: 150 kwestii o miłości – Darmowy PDF | Hangyul",
+        "seoDescription": "Darmowe materiały Hangyul do Korean Real Life EP07: 150 koreańskich kwestii o miłości z romantycznych K-dram – z latynizacją, znaczeniem po angielsku, dialogami i powtórkami."
+      },
+      "krlEp08En": {
+        "title": "Mów jak native speaker: 150 swobodnych koreańskich reakcji",
+        "description": "Brzmij naturalniej dzięki 150 swobodnym koreańskim reakcjom na zaskoczenie, ekscytację, irytację, droczenie się, zgodę i odmowę. Przy każdej reakcji znajdziesz latynizację, naturalne znaczenie po angielsku, wskazówkę dotyczącą użycia i krótki dialog.",
+        "topics": "Sześć rozdziałów po 25 reakcji: zaskoczenie i niedowierzanie, ekscytacja, pochwały i zachwyt, irytacja, zmęczenie i narzekanie, slang o jedzeniu, wyjściach i weekendzie, droczenie się i przyjacielskie przekomarzanie oraz swobodna zgoda, odmowa i kończenie rozmowy.",
+        "coverAlt": "Okładka materiałów do nauki Hangyul „Sound Like a Native” (원어민 리액션 한국어 150문장), Korean Real Life EP08, wydanie angielskie",
+        "previews": {
+          "chapter": "Przykładowa strona z rozdziału 1, Zaskoczenie i niedowierzanie: przy każdym zdaniu jest zapis koreański, latynizacja, znaczenie po angielsku, wskazówka dotycząca użycia i krótki dialog",
+          "review": "Przykładowa strona z końca rozdziału 1: dwa ostatnie zdania, a po nich powtórka rozdziału z czterema ćwiczeniami: co to znaczy, jak to powiedzieć po koreańsku, uzupełnij dialog i co powiedzieć w danej sytuacji"
+        },
+        "seoTitle": "150 swobodnych koreańskich reakcji – Darmowy PDF | Hangyul",
+        "seoDescription": "Darmowe materiały Hangyul do Korean Real Life EP08: 150 swobodnych koreańskich reakcji, by brzmieć jak native speaker – z latynizacją, znaczeniem po angielsku, dialogami i powtórkami."
+      },
+      "krlEp09En": {
+        "title": "30 koreańskich wzorów zdań, których potrzebujesz na co dzień",
+        "description": "Poznaj 30 codziennych koreańskich wzorów zdań na 150 przykładach: chęci, umiejętności, obowiązek, plany, łączenie myśli i doświadczenia. Przy każdym zdaniu znajdziesz latynizację, naturalne znaczenie po angielsku, wskazówkę dotyczącą użycia i krótki dialog.",
+        "topics": "Sześć rozdziałów po 25 zdań: chęci i upodobania, umiejętności i pozwolenie, obowiązek i rady, plany i przypuszczenia, łączenie myśli oraz doświadczenie i stan.",
+        "coverAlt": "Okładka materiałów do nauki Hangyul „30 Korean Sentence Patterns” (한국어 문형 30 예문 150), Korean Real Life EP09, wydanie angielskie",
+        "previews": {
+          "chapter": "Przykładowa strona z rozdziału 1, Chęci i upodobania: przy każdym zdaniu jest zapis koreański, latynizacja, znaczenie po angielsku, wskazówka dotycząca użycia i krótki dialog",
+          "review": "Przykładowa strona z końca rozdziału 1: dwa ostatnie zdania, a po nich powtórka rozdziału z czterema ćwiczeniami: co to znaczy, jak to powiedzieć po koreańsku, uzupełnij dialog i co powiedzieć w danej sytuacji"
+        },
+        "seoTitle": "30 koreańskich wzorów zdań na co dzień – Darmowy PDF | Hangyul",
+        "seoDescription": "Darmowe materiały Hangyul do Korean Real Life EP09: 30 codziennych koreańskich wzorów zdań w 150 przykładowych zdaniach – z latynizacją, znaczeniem po angielsku, dialogami i powtórkami."
+      },
+      "krlEp10En": {
+        "title": "Jedzenie na mieście w Korei: 150 koreańskich zwrotów",
+        "description": "Zamawiaj pewnie dzięki 150 koreańskim zwrotom do restauracji, kawiarni, płacenia, zamówień na wynos, dostaw, sklepów convenience i street foodu. Przy każdym zwrocie znajdziesz latynizację, naturalne znaczenie po angielsku, wskazówkę dotyczącą użycia i krótki dialog.",
+        "topics": "Sześć rozdziałów po 25 zwrotów: wejście, stoliki i czekanie, zamawianie jedzenia, w trakcie posiłku, kawiarnie i desery, płacenie, dzielenie rachunku i jedzenie na wynos oraz dostawy, sklepy convenience i street food.",
+        "coverAlt": "Okładka materiałów do nauki Hangyul „Eating Out in Korea” (한국 식당 한국어 150문장), Korean Real Life EP10, wydanie angielskie",
+        "previews": {
+          "chapter": "Przykładowa strona z rozdziału 1, Wejście, stoliki i czekanie: przy każdym zdaniu jest zapis koreański, latynizacja, znaczenie po angielsku, wskazówka dotycząca użycia i krótki dialog",
+          "review": "Przykładowa strona z końca rozdziału 1: dwa ostatnie zdania, a po nich pierwsza połowa powtórki rozdziału: co to znaczy i jak to powiedzieć po koreańsku"
+        },
+        "seoTitle": "Jedzenie na mieście w Korei: 150 koreańskich zwrotów – Darmowy PDF | Hangyul",
+        "seoDescription": "Darmowe materiały Hangyul do Korean Real Life EP10: 150 koreańskich zwrotów na jedzenie na mieście w Korei – z latynizacją, znaczeniem po angielsku, dialogami i powtórkami."
       }
     },
     "index": {

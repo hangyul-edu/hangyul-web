@@ -271,6 +271,30 @@
             "body": "Elke les eindigt met een herhaling in vijf delen en een zelftest. Controleer je antwoorden met de antwoordsleutel en volg daarna de herhalingsplanner voor dag 1, 3, 7, 14 en 30."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Gratis studiegids",
+        "title": "150 Koreaanse zinnen uit het echte leven",
+        "statItems": "{count, plural, one {zin uit het echte leven} other {zinnen uit het echte leven}}",
+        "closingTitle": "Houd alle 150 zinnen altijd bij de hand",
+        "closingBody": "Download de studiegids gratis en herhaal Koreaans uit het echte leven wanneer je maar wilt.",
+        "features": {
+          "sentences": {
+            "title": "150 zinnen in 6 themahoofdstukken"
+          },
+          "conversation": {
+            "title": "Bij elke zin een echt gesprek",
+            "body": "Bij elke zin hoort een kort, natuurlijk gesprek met de situatie erbij, zodat je ziet wanneer en hoe Koreanen hem echt zeggen."
+          },
+          "romanization": {
+            "title": "Betekenis + romanisatie + gebruikstips",
+            "body": "Volg het Koreaans met romanisatie, een natuurlijke Engelse betekenis en een korte tip over nuance, beleefdheid en gebruik."
+          },
+          "review": {
+            "title": "Hoofdstukherhalingen + snelle herhaling",
+            "body": "Test jezelf na elk hoofdstuk, controleer de antwoorden en vink achterin alle 150 zinnen af op de checklist voor snelle herhaling."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "TOPIK-woordenschat niveau 6: Gevorderd — Gratis PDF | Hangyul",
         "seoDescription": "Gratis Hangyul-studiegids: 450 TOPIK-woorden op gevorderd niveau in 18 lessen, met eigen voorbeeldzinnen, romanisatie, herhalingen, herhalingsplanner en frequentielijst."
+      },
+      "krlEp01En": {
+        "title": "150 Koreaanse zinnen die je in elk K-drama hoort",
+        "description": "Leer 150 zinnen die je in elk K-drama hoort, van korte reacties als 헐 en 대박 tot liefdesverklaringen, ruzies en afscheid. Bij elke zin vind je romanisatie, een natuurlijke Engelse betekenis, een gebruikstip en een kort gesprek.",
+        "youtubeCta": "Bekijk EP.01 op YouTube",
+        "topics": "Zes hoofdstukken van elk 25 zinnen: alledaagse reacties, scènes thuis en met familie, romantiek, ruzies en excuses, scènes op kantoor en op school, en troost, steun en afscheid.",
+        "coverAlt": "Omslag van de Hangyul-studiegids “150 K-Drama Korean Lines” (K-드라마 한국어 150문장), Korean Real Life EP01, Engelse editie",
+        "previews": {
+          "chapter": "Voorbeeldpagina uit hoofdstuk 1, Reacties die je in elke aflevering hoort: bij elke zin staan het Koreaans, de romanisatie, de Engelse betekenis, een gebruikstip en een kort gesprek",
+          "review": "Voorbeeldpagina van het einde van hoofdstuk 1: de laatste twee zinnen, gevolgd door een hoofdstukherhaling met vier oefeningen: wat betekent het, hoe zeg je het in het Koreaans, maak het gesprek af en wat zou jij zeggen"
+        },
+        "seoTitle": "150 Koreaanse K-drama-zinnen — Gratis PDF | Hangyul",
+        "seoDescription": "Gratis Hangyul-studiegids bij Korean Real Life EP01: 150 Koreaanse zinnen die je in elk K-drama hoort, met romanisatie, Engelse betekenis, gesprekken en herhaling."
+      },
+      "krlEp02En": {
+        "title": "Mijn dag in het Koreaans: 150 zinnen over je dagelijkse routine",
+        "description": "Vertel in het Koreaans over je hele dag met 150 zinnen over je dagelijkse routine, van opstaan en naar je werk reizen tot werk, lunch, boodschappen en bedtijd. Bij elke zin vind je romanisatie, een natuurlijke Engelse betekenis, een gebruikstip en een kort gesprek.",
+        "topics": "Zes hoofdstukken van elk 25 zinnen: opstaan en je klaarmaken, onderweg naar werk of school, werk of school, lunch, koffie en pauzes, boodschappen, sport en vrienden na het werk, en de avond thuis.",
+        "coverAlt": "Omslag van de Hangyul-studiegids “My Day in Korean” (나의 하루 한국어 150문장), Korean Real Life EP02, Engelse editie",
+        "previews": {
+          "chapter": "Voorbeeldpagina uit hoofdstuk 1, Opstaan en je klaarmaken: bij elke zin staan het Koreaans, de romanisatie, de Engelse betekenis, een gebruikstip en een kort gesprek",
+          "review": "Voorbeeldpagina van het einde van hoofdstuk 1: de laatste twee zinnen, gevolgd door een hoofdstukherhaling met vier oefeningen: wat betekent het, hoe zeg je het in het Koreaans, maak het gesprek af en wat zou jij zeggen"
+        },
+        "seoTitle": "Mijn dag in het Koreaans: 150 zinnen — Gratis PDF | Hangyul",
+        "seoDescription": "Gratis Hangyul-studiegids bij Korean Real Life EP02: 150 Koreaanse zinnen over je dagelijkse routine, met romanisatie, Engelse betekenis, gesprekken en herhaling."
+      },
+      "krlEp03En": {
+        "title": "Koreaans voor K-popfans: 150 uitdrukkingen die elke fan moet kennen",
+        "description": "Leer 150 Koreaanse uitdrukkingen die elke K-popfan moet kennen, van wat idols tegen hun fans zeggen tot aanmoedigen, concerten, fansigns en een bezoek aan Korea. Bij elke uitdrukking vind je romanisatie, een natuurlijke Engelse betekenis, een gebruikstip en een kort gesprek.",
+        "topics": "Zes hoofdstukken van elk 25 uitdrukkingen: wat idols tegen fans zeggen, aanmoedigen en complimenten, concerten en tickets, fansigns en fanbrieven, fanpraat met vrienden, en als fan naar Korea.",
+        "coverAlt": "Omslag van de Hangyul-studiegids “K-Pop Fan Korean” (K-팝 팬 한국어 150문장), Korean Real Life EP03, Engelse editie",
+        "previews": {
+          "chapter": "Voorbeeldpagina uit hoofdstuk 1, Wat idols tegen fans zeggen: bij elke zin staan het Koreaans, de romanisatie, de Engelse betekenis, een gebruikstip en een kort gesprek",
+          "review": "Voorbeeldpagina van het einde van hoofdstuk 1: de laatste twee zinnen, gevolgd door een hoofdstukherhaling met vier oefeningen: wat betekent het, hoe zeg je het in het Koreaans, maak het gesprek af en wat zou jij zeggen"
+        },
+        "seoTitle": "Koreaans voor K-popfans: 150 uitdrukkingen — Gratis PDF | Hangyul",
+        "seoDescription": "Gratis Hangyul-studiegids bij Korean Real Life EP03: 150 Koreaanse uitdrukkingen die elke K-popfan moet kennen, met romanisatie, Engelse betekenis, gesprekken en herhaling."
+      },
+      "krlEp04En": {
+        "title": "150 Koreaanse uitdrukkingen die Koreanen elke dag gebruiken",
+        "description": "Leer 150 korte uitdrukkingen die Koreanen echt elke dag gebruiken: snelle antwoorden, vragen, verzoeken, meningen, plannen en smalltalk. Bij elke uitdrukking vind je romanisatie, een natuurlijke Engelse betekenis, een gebruikstip en een kort gesprek.",
+        "topics": "Zes hoofdstukken van elk 25 uitdrukkingen: korte antwoorden en stopwoorden, vragen en checken, verzoeken, gunsten en aanbiedingen, meningen en beleefd tegenspreken, plannen en afspraken, en smalltalk over het weer, het weekend, gezondheid en eten.",
+        "coverAlt": "Omslag van de Hangyul-studiegids “Everyday Korean Phrases” (매일 쓰는 한국어 150문장), Korean Real Life EP04, Engelse editie",
+        "previews": {
+          "chapter": "Voorbeeldpagina uit hoofdstuk 1, Korte antwoorden en stopwoorden: bij elke zin staan het Koreaans, de romanisatie, de Engelse betekenis, een gebruikstip en een kort gesprek",
+          "review": "Voorbeeldpagina van het einde van hoofdstuk 1: de laatste twee zinnen, gevolgd door een hoofdstukherhaling met vier oefeningen: wat betekent het, hoe zeg je het in het Koreaans, maak het gesprek af en wat zou jij zeggen"
+        },
+        "seoTitle": "150 Koreaanse uitdrukkingen voor elke dag — Gratis PDF | Hangyul",
+        "seoDescription": "Gratis Hangyul-studiegids bij Korean Real Life EP04: 150 Koreaanse uitdrukkingen die Koreanen elke dag gebruiken, met romanisatie, Engelse betekenis, gesprekken en herhaling."
+      },
+      "krlEp05En": {
+        "title": "Koreaans voor je reis naar Korea: 150 uitdrukkingen voor je eerste trip",
+        "description": "Bereid je voor op je eerste reis naar Korea met 150 reisuitdrukkingen voor het vliegveld, vervoer, hotels, winkelen, sightseeing en noodgevallen. Bij elke uitdrukking vind je romanisatie, een natuurlijke Engelse betekenis, een gebruikstip en een kort gesprek.",
+        "topics": "Zes hoofdstukken van elk 25 uitdrukkingen: vliegveld, paspoortcontrole en naar de stad, metro, bus en taxi, hotels en guesthouses, winkelen, betalen en btw-teruggave, sightseeing, foto’s en de weg vragen, en problemen en noodgevallen.",
+        "coverAlt": "Omslag van de Hangyul-studiegids “Korea Travel Korean” (한국 여행 한국어 150문장), Korean Real Life EP05, Engelse editie",
+        "previews": {
+          "chapter": "Voorbeeldpagina uit hoofdstuk 1, Vliegveld, paspoortcontrole en naar de stad: bij elke zin staan het Koreaans, de romanisatie, de Engelse betekenis, een gebruikstip en een kort gesprek",
+          "review": "Voorbeeldpagina van het einde van hoofdstuk 1: de laatste twee zinnen, gevolgd door een hoofdstukherhaling met vier oefeningen: wat betekent het, hoe zeg je het in het Koreaans, maak het gesprek af en wat zou jij zeggen"
+        },
+        "seoTitle": "Koreaans voor je reis naar Korea: 150 uitdrukkingen — Gratis PDF | Hangyul",
+        "seoDescription": "Gratis Hangyul-studiegids bij Korean Real Life EP05: 150 Koreaanse reisuitdrukkingen voor je eerste reis naar Korea, met romanisatie, Engelse betekenis, gesprekken en herhaling."
+      },
+      "krlEp06En": {
+        "title": "Rustig Koreaans om bij in slaap te vallen: 150 kalme zinnen",
+        "description": "Kom tot rust met 150 kalme Koreaanse zinnen over het einde van de dag, regenachtige nachten, warm eten, lieve woorden, trage weekenden en welterusten zeggen. Bij elke zin vind je romanisatie, een natuurlijke Engelse betekenis, een gebruikstip en een kort gesprek.",
+        "topics": "Zes hoofdstukken van elk 25 zinnen: de dag afsluiten, regen, de nacht en de seizoenen, thee, warm eten en kleine genoegens, zachte gevoelens en lieve woorden, een rustig weekend, en welterusten en tot morgen.",
+        "coverAlt": "Omslag van de Hangyul-studiegids “Slow Korean for Sleep” (잠들기 전 한국어 150문장), Korean Real Life EP06, Engelse editie",
+        "previews": {
+          "chapter": "Voorbeeldpagina uit hoofdstuk 1, De dag afsluiten: bij elke zin staan het Koreaans, de romanisatie, de Engelse betekenis, een gebruikstip en een kort gesprek",
+          "review": "Voorbeeldpagina van het einde van hoofdstuk 1: de laatste twee zinnen, gevolgd door een hoofdstukherhaling met vier oefeningen: wat betekent het, hoe zeg je het in het Koreaans, maak het gesprek af en wat zou jij zeggen"
+        },
+        "seoTitle": "Rustig Koreaans voor het slapen: 150 zinnen — Gratis PDF | Hangyul",
+        "seoDescription": "Gratis Hangyul-studiegids bij Korean Real Life EP06: 150 kalme, rustige Koreaanse zinnen voor het slapengaan, met romanisatie, Engelse betekenis, gesprekken en herhaling."
+      },
+      "krlEp07En": {
+        "title": "K-drama-romantiek in het Koreaans: 150 liefdeszinnen",
+        "description": "Volg een K-drama-liefdesverhaal in 150 Koreaanse zinnen, van de eerste ontmoeting en een groeiende verliefdheid tot liefdesverklaringen, daten, ruzies, uit elkaar gaan en weer bij elkaar komen. Bij elke zin vind je romanisatie, een natuurlijke Engelse betekenis, een gebruikstip en een kort gesprek.",
+        "topics": "Zes hoofdstukken van elk 25 zinnen: eerste ontmoeting en groeiende verliefdheid, flirten, appen en iemand mee uit vragen, liefdesverklaring en eerste dates, een stel zijn, jaloezie, ruzies en misverstanden, en uit elkaar gaan, iemand missen en weer bij elkaar komen.",
+        "coverAlt": "Omslag van de Hangyul-studiegids “K-Drama Love Lines” (K-드라마 로맨스 한국어 150문장), Korean Real Life EP07, Engelse editie",
+        "previews": {
+          "chapter": "Voorbeeldpagina uit hoofdstuk 1, Eerste ontmoeting en groeiende verliefdheid: bij elke zin staan het Koreaans, de romanisatie, de Engelse betekenis, een gebruikstip en een kort gesprek",
+          "review": "Voorbeeldpagina van het einde van hoofdstuk 1: de laatste twee zinnen, gevolgd door een hoofdstukherhaling met vier oefeningen: wat betekent het, hoe zeg je het in het Koreaans, maak het gesprek af en wat zou jij zeggen"
+        },
+        "seoTitle": "K-drama-romantiek: 150 Koreaanse liefdeszinnen — Gratis PDF | Hangyul",
+        "seoDescription": "Gratis Hangyul-studiegids bij Korean Real Life EP07: 150 Koreaanse liefdeszinnen uit romantische K-drama’s, met romanisatie, Engelse betekenis, gesprekken en herhaling."
+      },
+      "krlEp08En": {
+        "title": "Klink als een moedertaalspreker: 150 informele Koreaanse reacties",
+        "description": "Klink natuurlijker met 150 informele Koreaanse reacties voor verbazing, enthousiasme, ergernis, plagen, instemmen en nee zeggen. Bij elke reactie vind je romanisatie, een natuurlijke Engelse betekenis, een gebruikstip en een kort gesprek.",
+        "topics": "Zes hoofdstukken van elk 25 reacties: verbazing en ongeloof, enthousiasme, lof en hype, ergernis, vermoeidheid en klagen, straattaal over eten, uitgaan en het weekend, plagen en vriendschappelijk geklets, en informeel instemmen, weigeren en afronden.",
+        "coverAlt": "Omslag van de Hangyul-studiegids “Sound Like a Native” (원어민 리액션 한국어 150문장), Korean Real Life EP08, Engelse editie",
+        "previews": {
+          "chapter": "Voorbeeldpagina uit hoofdstuk 1, Verbazing en ongeloof: bij elke zin staan het Koreaans, de romanisatie, de Engelse betekenis, een gebruikstip en een kort gesprek",
+          "review": "Voorbeeldpagina van het einde van hoofdstuk 1: de laatste twee zinnen, gevolgd door een hoofdstukherhaling met vier oefeningen: wat betekent het, hoe zeg je het in het Koreaans, maak het gesprek af en wat zou jij zeggen"
+        },
+        "seoTitle": "150 informele Koreaanse reacties — Gratis PDF | Hangyul",
+        "seoDescription": "Gratis Hangyul-studiegids bij Korean Real Life EP08: 150 informele Koreaanse reacties om als een moedertaalspreker te klinken, met romanisatie, Engelse betekenis, gesprekken en herhaling."
+      },
+      "krlEp09En": {
+        "title": "30 Koreaanse zinspatronen die je elke dag nodig hebt",
+        "description": "Leer 30 alledaagse Koreaanse zinspatronen aan de hand van 150 voorbeeldzinnen: willen, kunnen, moeten, plannen, ideeën verbinden en ervaring. Bij elke zin vind je romanisatie, een natuurlijke Engelse betekenis, een gebruikstip en een kort gesprek.",
+        "topics": "Zes hoofdstukken van elk 25 zinnen: willen en leuk vinden, kunnen en toestemming, moeten en advies, plannen en vermoedens, ideeën verbinden, en ervaring en toestand.",
+        "coverAlt": "Omslag van de Hangyul-studiegids “30 Korean Sentence Patterns” (한국어 문형 30 예문 150), Korean Real Life EP09, Engelse editie",
+        "previews": {
+          "chapter": "Voorbeeldpagina uit hoofdstuk 1, Willen en leuk vinden: bij elke zin staan het Koreaans, de romanisatie, de Engelse betekenis, een gebruikstip en een kort gesprek",
+          "review": "Voorbeeldpagina van het einde van hoofdstuk 1: de laatste twee zinnen, gevolgd door een hoofdstukherhaling met vier oefeningen: wat betekent het, hoe zeg je het in het Koreaans, maak het gesprek af en wat zou jij zeggen"
+        },
+        "seoTitle": "30 Koreaanse zinspatronen voor elke dag — Gratis PDF | Hangyul",
+        "seoDescription": "Gratis Hangyul-studiegids bij Korean Real Life EP09: 30 alledaagse Koreaanse zinspatronen in 150 voorbeeldzinnen, met romanisatie, Engelse betekenis, gesprekken en herhaling."
+      },
+      "krlEp10En": {
+        "title": "Uit eten in Korea: 150 Koreaanse uitdrukkingen",
+        "description": "Bestel vol zelfvertrouwen met 150 Koreaanse uitdrukkingen voor restaurants, cafés, betalen, afhalen, bezorging, gemakswinkels en streetfood. Bij elke uitdrukking vind je romanisatie, een natuurlijke Engelse betekenis, een gebruikstip en een kort gesprek.",
+        "topics": "Zes hoofdstukken van elk 25 uitdrukkingen: aankomen, tafels en wachten, eten bestellen, tijdens de maaltijd, cafés en desserts, betalen, de rekening splitsen en afhalen, en bezorging, gemakswinkels en streetfood.",
+        "coverAlt": "Omslag van de Hangyul-studiegids “Eating Out in Korea” (한국 식당 한국어 150문장), Korean Real Life EP10, Engelse editie",
+        "previews": {
+          "chapter": "Voorbeeldpagina uit hoofdstuk 1, Aankomen, tafels en wachten: bij elke zin staan het Koreaans, de romanisatie, de Engelse betekenis, een gebruikstip en een kort gesprek",
+          "review": "Voorbeeldpagina van het einde van hoofdstuk 1: de laatste twee zinnen, gevolgd door de eerste helft van de hoofdstukherhaling: wat betekent het en hoe zeg je het in het Koreaans"
+        },
+        "seoTitle": "Uit eten in Korea: 150 Koreaanse uitdrukkingen — Gratis PDF | Hangyul",
+        "seoDescription": "Gratis Hangyul-studiegids bij Korean Real Life EP10: 150 Koreaanse uitdrukkingen om uit eten te gaan in Korea, met romanisatie, Engelse betekenis, gesprekken en herhaling."
       }
     },
     "index": {

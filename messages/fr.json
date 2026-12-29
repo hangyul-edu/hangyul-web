@@ -271,6 +271,30 @@
             "body": "Chaque unité se termine par une révision en cinq parties et une auto-évaluation. Vérifiez vos réponses dans le corrigé, puis suivez le planning de révisions aux jours 1, 3, 7, 14 et 30."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Guide d’étude gratuit",
+        "title": "150 phrases coréennes de la vraie vie",
+        "statItems": "{count, plural, one {phrase de la vraie vie} other {phrases de la vraie vie}}",
+        "closingTitle": "Gardez les 150 phrases toujours avec vous",
+        "closingBody": "Téléchargez le guide gratuitement et révisez le coréen de la vraie vie quand vous le souhaitez.",
+        "features": {
+          "sentences": {
+            "title": "150 phrases en 6 chapitres thématiques"
+          },
+          "conversation": {
+            "title": "Une vraie conversation pour chaque phrase",
+            "body": "Chaque phrase s’accompagne d’une courte conversation naturelle et de son contexte, pour voir quand et comment les Coréens l’emploient vraiment."
+          },
+          "romanization": {
+            "title": "Sens + romanisation + notes d’usage",
+            "body": "Suivez le coréen grâce à la romanisation, un sens naturel en anglais et une courte note sur les nuances, le degré de politesse et l’usage."
+          },
+          "review": {
+            "title": "Révisions par chapitre + récapitulatif",
+            "body": "Testez-vous après chaque chapitre, vérifiez le corrigé et cochez les 150 phrases dans la checklist récapitulative à la fin du guide."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "Vocabulaire du TOPIK niveau 6 (Avancé) — PDF gratuit | Hangyul",
         "seoDescription": "Guide gratuit Hangyul : 450 mots du TOPIK de niveau avancé en 18 unités, avec exemples originaux, romanisation, révisions, planning espacé et liste de fréquence."
+      },
+      "krlEp01En": {
+        "title": "150 répliques coréennes qu’on entend dans tous les K-dramas",
+        "description": "Apprenez 150 répliques qu’on entend dans tous les K-dramas, des réactions éclair comme 헐 et 대박 aux déclarations d’amour, aux disputes et aux adieux. Chaque réplique est accompagnée de sa romanisation, d’un sens naturel en anglais, d’une note d’usage et d’une courte conversation.",
+        "youtubeCta": "Regarder l’EP.01 sur YouTube",
+        "topics": "Six chapitres de 25 répliques chacun : réactions du quotidien, scènes de famille et à la maison, romance, disputes et excuses, scènes au bureau et à l’école, et réconfort, soutien et adieux.",
+        "coverAlt": "Couverture du guide d’étude Hangyul « 150 K-Drama Korean Lines » (K-드라마 한국어 150문장), Korean Real Life EP01, édition anglaise",
+        "previews": {
+          "chapter": "Exemple de page du chapitre 1, Les réactions qu’on entend dans chaque épisode : chaque phrase est présentée en coréen, avec sa romanisation, sa signification en anglais, une note d’usage et une courte conversation",
+          "review": "Exemple de page de la fin du chapitre 1 : les deux dernières phrases, suivies d’une révision de chapitre avec quatre exercices : comprendre le sens, dire la phrase en coréen, compléter la conversation et trouver quoi répondre"
+        },
+        "seoTitle": "150 répliques coréennes de K-drama — Guide PDF gratuit | Hangyul",
+        "seoDescription": "Téléchargez le guide gratuit Hangyul Korean Real Life EP01 : 150 répliques coréennes qu’on entend dans tous les K-dramas, avec romanisation, sens en anglais et révisions."
+      },
+      "krlEp02En": {
+        "title": "Ma journée en coréen : 150 phrases de la routine quotidienne",
+        "description": "Racontez toute votre journée en coréen avec 150 phrases de la routine quotidienne, du réveil et des trajets au travail, au déjeuner, aux courses et au coucher. Chaque phrase est accompagnée de sa romanisation, d’un sens naturel en anglais, d’une note d’usage et d’une courte conversation.",
+        "topics": "Six chapitres de 25 phrases chacun : le réveil et la préparation, les trajets, le travail ou les cours, le déjeuner, le café et les pauses, les courses, le sport et les amis après le travail, et la soirée à la maison.",
+        "coverAlt": "Couverture du guide d’étude Hangyul « My Day in Korean » (나의 하루 한국어 150문장), Korean Real Life EP02, édition anglaise",
+        "previews": {
+          "chapter": "Exemple de page du chapitre 1, Le réveil et la préparation : chaque phrase est présentée en coréen, avec sa romanisation, sa signification en anglais, une note d’usage et une courte conversation",
+          "review": "Exemple de page de la fin du chapitre 1 : les deux dernières phrases, suivies d’une révision de chapitre avec quatre exercices : comprendre le sens, dire la phrase en coréen, compléter la conversation et trouver quoi répondre"
+        },
+        "seoTitle": "Ma journée en coréen : 150 phrases du quotidien — PDF gratuit | Hangyul",
+        "seoDescription": "Téléchargez le guide gratuit Hangyul Korean Real Life EP02 : 150 phrases de la routine quotidienne en coréen, avec romanisation, sens en anglais et révisions."
+      },
+      "krlEp03En": {
+        "title": "Le coréen des fans de K-pop : 150 expressions à connaître",
+        "description": "Apprenez 150 expressions coréennes que tout fan de K-pop devrait connaître : ce que les idols disent aux fans, les encouragements, les concerts, les séances de dédicaces et un séjour en Corée. Chaque expression est accompagnée de sa romanisation, d’un sens naturel en anglais, d’une note d’usage et d’une courte conversation.",
+        "topics": "Six chapitres de 25 expressions chacun : ce que les idols disent aux fans, encouragements et compliments, concerts et billets, séances de dédicaces et lettres, discussions entre fans, et voyager en Corée en tant que fan.",
+        "coverAlt": "Couverture du guide d’étude Hangyul « K-Pop Fan Korean » (K-팝 팬 한국어 150문장), Korean Real Life EP03, édition anglaise",
+        "previews": {
+          "chapter": "Exemple de page du chapitre 1, Ce que les idols disent aux fans : chaque phrase est présentée en coréen, avec sa romanisation, sa signification en anglais, une note d’usage et une courte conversation",
+          "review": "Exemple de page de la fin du chapitre 1 : les deux dernières phrases, suivies d’une révision de chapitre avec quatre exercices : comprendre le sens, dire la phrase en coréen, compléter la conversation et trouver quoi répondre"
+        },
+        "seoTitle": "Le coréen des fans de K-pop : 150 expressions — PDF gratuit | Hangyul",
+        "seoDescription": "Téléchargez le guide gratuit Hangyul Korean Real Life EP03 : 150 expressions coréennes que tout fan de K-pop devrait connaître, avec romanisation, sens en anglais et révisions."
+      },
+      "krlEp04En": {
+        "title": "150 expressions que les Coréens utilisent tous les jours",
+        "description": "Apprenez 150 expressions courtes que les Coréens utilisent tous les jours : réponses rapides, questions, demandes, opinions, projets et petites conversations. Chaque expression est accompagnée de sa romanisation, d’un sens naturel en anglais, d’une note d’usage et d’une courte conversation.",
+        "topics": "Six chapitres de 25 expressions chacun : réponses courtes et mots de remplissage, poser des questions et vérifier, demandes, services et propositions, opinions et désaccord poli, projets et rendez-vous, et petites conversations sur la météo, le week-end, la santé et la nourriture.",
+        "coverAlt": "Couverture du guide d’étude Hangyul « Everyday Korean Phrases » (매일 쓰는 한국어 150문장), Korean Real Life EP04, édition anglaise",
+        "previews": {
+          "chapter": "Exemple de page du chapitre 1, Réponses courtes et mots de remplissage : chaque phrase est présentée en coréen, avec sa romanisation, sa signification en anglais, une note d’usage et une courte conversation",
+          "review": "Exemple de page de la fin du chapitre 1 : les deux dernières phrases, suivies d’une révision de chapitre avec quatre exercices : comprendre le sens, dire la phrase en coréen, compléter la conversation et trouver quoi répondre"
+        },
+        "seoTitle": "150 expressions coréennes de tous les jours — Guide PDF gratuit | Hangyul",
+        "seoDescription": "Téléchargez le guide gratuit Hangyul Korean Real Life EP04 : 150 expressions que les Coréens utilisent tous les jours, avec romanisation, sens en anglais et révisions."
+      },
+      "krlEp05En": {
+        "title": "Le coréen pour voyager en Corée : 150 expressions pour un premier voyage",
+        "description": "Préparez votre premier voyage en Corée avec 150 expressions de voyage pour l’aéroport, les transports, l’hôtel, le shopping, les visites et les urgences. Chaque expression est accompagnée de sa romanisation, d’un sens naturel en anglais, d’une note d’usage et d’une courte conversation.",
+        "topics": "Six chapitres de 25 expressions chacun : aéroport, immigration et arrivée en ville, métro, bus et taxi, hôtels et guesthouses, shopping, paiement et détaxe, visites, photos et itinéraires, et problèmes et urgences.",
+        "coverAlt": "Couverture du guide d’étude Hangyul « Korea Travel Korean » (한국 여행 한국어 150문장), Korean Real Life EP05, édition anglaise",
+        "previews": {
+          "chapter": "Exemple de page du chapitre 1, Aéroport, immigration et arrivée en ville : chaque phrase est présentée en coréen, avec sa romanisation, sa signification en anglais, une note d’usage et une courte conversation",
+          "review": "Exemple de page de la fin du chapitre 1 : les deux dernières phrases, suivies d’une révision de chapitre avec quatre exercices : comprendre le sens, dire la phrase en coréen, compléter la conversation et trouver quoi répondre"
+        },
+        "seoTitle": "Coréen de voyage : 150 expressions utiles — PDF gratuit | Hangyul",
+        "seoDescription": "Téléchargez le guide gratuit Hangyul Korean Real Life EP05 : 150 expressions coréennes de voyage pour votre premier séjour en Corée, avec romanisation, sens en anglais et révisions."
+      },
+      "krlEp06En": {
+        "title": "Coréen lent pour s’endormir : 150 phrases apaisantes",
+        "description": "Détendez-vous avec 150 phrases coréennes apaisantes sur la fin de la journée, les nuits de pluie, les plats réconfortants, les mots doux, les week-ends tranquilles et le moment de se dire bonne nuit. Chaque phrase est accompagnée de sa romanisation, d’un sens naturel en anglais, d’une note d’usage et d’une courte conversation.",
+        "topics": "Six chapitres de 25 phrases chacun : la fin de la journée, la pluie, la nuit et les saisons, le thé, les plats chauds et les petits réconforts, les sentiments tendres et les mots doux, un week-end tranquille, et bonne nuit et à demain.",
+        "coverAlt": "Couverture du guide d’étude Hangyul « Slow Korean for Sleep » (잠들기 전 한국어 150문장), Korean Real Life EP06, édition anglaise",
+        "previews": {
+          "chapter": "Exemple de page du chapitre 1, La fin de la journée : chaque phrase est présentée en coréen, avec sa romanisation, sa signification en anglais, une note d’usage et une courte conversation",
+          "review": "Exemple de page de la fin du chapitre 1 : les deux dernières phrases, suivies d’une révision de chapitre avec quatre exercices : comprendre le sens, dire la phrase en coréen, compléter la conversation et trouver quoi répondre"
+        },
+        "seoTitle": "Coréen lent pour s’endormir : 150 phrases apaisantes — PDF gratuit | Hangyul",
+        "seoDescription": "Téléchargez le guide gratuit Hangyul Korean Real Life EP06 : 150 phrases apaisantes en coréen lent à écouter avant de dormir, avec romanisation, sens en anglais et révisions."
+      },
+      "krlEp07En": {
+        "title": "Le coréen des romances de K-drama : 150 répliques d’amour",
+        "description": "Suivez une histoire d’amour de K-drama en 150 répliques coréennes, de la première rencontre et du coup de cœur naissant aux déclarations, aux rendez-vous, aux disputes, aux ruptures et aux retrouvailles. Chaque réplique est accompagnée de sa romanisation, d’un sens naturel en anglais, d’une note d’usage et d’une courte conversation.",
+        "topics": "Six chapitres de 25 répliques chacun : première rencontre et coup de cœur naissant, flirt, messages et invitations à sortir, déclaration et premiers rendez-vous, la vie de couple, jalousie, disputes et malentendus, et ruptures, manque et retrouvailles.",
+        "coverAlt": "Couverture du guide d’étude Hangyul « K-Drama Love Lines » (K-드라마 로맨스 한국어 150문장), Korean Real Life EP07, édition anglaise",
+        "previews": {
+          "chapter": "Exemple de page du chapitre 1, Première rencontre et coup de cœur naissant : chaque phrase est présentée en coréen, avec sa romanisation, sa signification en anglais, une note d’usage et une courte conversation",
+          "review": "Exemple de page de la fin du chapitre 1 : les deux dernières phrases, suivies d’une révision de chapitre avec quatre exercices : comprendre le sens, dire la phrase en coréen, compléter la conversation et trouver quoi répondre"
+        },
+        "seoTitle": "Romance de K-drama : 150 répliques d’amour en coréen — PDF gratuit | Hangyul",
+        "seoDescription": "Téléchargez le guide gratuit Hangyul Korean Real Life EP07 : 150 répliques d’amour en coréen tirées des romances de K-drama, avec romanisation, sens en anglais et révisions."
+      },
+      "krlEp08En": {
+        "title": "Parlez comme un natif : 150 réactions familières en coréen",
+        "description": "Gagnez en naturel avec 150 réactions familières en coréen pour exprimer la surprise, l’enthousiasme, l’agacement, taquiner, approuver et dire non. Chaque réaction est accompagnée de sa romanisation, d’un sens naturel en anglais, d’une note d’usage et d’une courte conversation.",
+        "topics": "Six chapitres de 25 réactions chacun : surprise et incrédulité, enthousiasme, compliments et emballement, agacement, fatigue et plaintes, nourriture, sorties et argot du week-end, taquineries et vannes entre amis, et approuver, refuser et conclure sur un ton familier.",
+        "coverAlt": "Couverture du guide d’étude Hangyul « Sound Like a Native » (원어민 리액션 한국어 150문장), Korean Real Life EP08, édition anglaise",
+        "previews": {
+          "chapter": "Exemple de page du chapitre 1, Surprise et incrédulité : chaque phrase est présentée en coréen, avec sa romanisation, sa signification en anglais, une note d’usage et une courte conversation",
+          "review": "Exemple de page de la fin du chapitre 1 : les deux dernières phrases, suivies d’une révision de chapitre avec quatre exercices : comprendre le sens, dire la phrase en coréen, compléter la conversation et trouver quoi répondre"
+        },
+        "seoTitle": "Parlez comme un natif : 150 réactions en coréen — PDF gratuit | Hangyul",
+        "seoDescription": "Téléchargez le guide gratuit Hangyul Korean Real Life EP08 : 150 réactions familières en coréen pour parler comme un natif, avec romanisation, sens en anglais et révisions."
+      },
+      "krlEp09En": {
+        "title": "30 structures de phrase coréennes indispensables au quotidien",
+        "description": "Apprenez 30 structures de phrase coréennes du quotidien à travers 150 phrases d’exemple : envie, capacité, obligation, projets, liaison des idées et expérience. Chaque phrase est accompagnée de sa romanisation, d’un sens naturel en anglais, d’une note d’usage et d’une courte conversation.",
+        "topics": "Six chapitres de 25 phrases chacun : envies et goûts, capacité et permission, obligation et conseils, projets et suppositions, liaison des idées, et expérience et état.",
+        "coverAlt": "Couverture du guide d’étude Hangyul « 30 Korean Sentence Patterns » (한국어 문형 30 예문 150), Korean Real Life EP09, édition anglaise",
+        "previews": {
+          "chapter": "Exemple de page du chapitre 1, Envies et goûts : chaque phrase est présentée en coréen, avec sa romanisation, sa signification en anglais, une note d’usage et une courte conversation",
+          "review": "Exemple de page de la fin du chapitre 1 : les deux dernières phrases, suivies d’une révision de chapitre avec quatre exercices : comprendre le sens, dire la phrase en coréen, compléter la conversation et trouver quoi répondre"
+        },
+        "seoTitle": "30 structures de phrase coréennes du quotidien — PDF gratuit | Hangyul",
+        "seoDescription": "Téléchargez le guide gratuit Hangyul Korean Real Life EP09 : 30 structures de phrase coréennes du quotidien en 150 phrases d’exemple, avec romanisation, sens en anglais et révisions."
+      },
+      "krlEp10En": {
+        "title": "Manger au restaurant en Corée : 150 expressions coréennes",
+        "description": "Commandez en toute confiance grâce à 150 expressions coréennes pour le restaurant, le café, l’addition, la vente à emporter, la livraison, les supérettes et la street food. Chaque expression est accompagnée de sa romanisation, d’un sens naturel en anglais, d’une note d’usage et d’une courte conversation.",
+        "topics": "Six chapitres de 25 expressions chacun : l’arrivée, les tables et l’attente, commander, pendant le repas, cafés et desserts, payer, partager l’addition et prendre à emporter, et livraison, supérettes et street food.",
+        "coverAlt": "Couverture du guide d’étude Hangyul « Eating Out in Korea » (한국 식당 한국어 150문장), Korean Real Life EP10, édition anglaise",
+        "previews": {
+          "chapter": "Exemple de page du chapitre 1, L’arrivée, les tables et l’attente : chaque phrase est présentée en coréen, avec sa romanisation, sa signification en anglais, une note d’usage et une courte conversation",
+          "review": "Exemple de page de la fin du chapitre 1 : les deux dernières phrases, suivies de la première moitié de la révision de chapitre : comprendre le sens et dire la phrase en coréen"
+        },
+        "seoTitle": "Manger au restaurant en Corée : 150 expressions — PDF gratuit | Hangyul",
+        "seoDescription": "Téléchargez le guide gratuit Hangyul Korean Real Life EP10 : 150 expressions coréennes pour manger au restaurant en Corée, avec romanisation, sens en anglais et révisions."
       }
     },
     "index": {

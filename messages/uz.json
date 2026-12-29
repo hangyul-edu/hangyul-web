@@ -271,6 +271,30 @@
             "body": "Har bir boʻlim besh qismli takrorlash va oʻzini tekshirish bilan yakunlanadi. Javoblaringizni javoblar kaliti orqali tekshiring, soʻng 1, 3, 7, 14 va 30-kunlik takrorlash rejasiga amal qiling."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Bepul oʻquv qoʻllanma",
+        "title": "Real hayotdan 150 ta koreyscha jumla",
+        "statItems": "{count, plural, one {hayotiy jumla} other {hayotiy jumla}}",
+        "closingTitle": "150 ta jumla doim yoningizda boʻlsin",
+        "closingBody": "Qoʻllanmani bepul yuklab oling va hayotiy koreys tilini xohlagan vaqtda takrorlang.",
+        "features": {
+          "sentences": {
+            "title": "6 ta mavzuli bobda 150 ta jumla"
+          },
+          "conversation": {
+            "title": "Har bir jumla uchun haqiqiy suhbat",
+            "body": "Har bir jumla qisqa, tabiiy suhbat va vaziyat tavsifi bilan berilgan — koreyslar uni qachon va qanday aytishini koʻrasiz."
+          },
+          "romanization": {
+            "title": "Maʼno + transkripsiya + qoʻllanish izohlari",
+            "body": "Koreyscha matnni lotin transkripsiyasi, tabiiy inglizcha maʼno hamda nozik maʼno, hurmat darajasi va qoʻllanishni tushuntiruvchi qisqa izoh bilan birga oʻqing."
+          },
+          "review": {
+            "title": "Boblar boʻyicha takrorlash + tezkor takrorlash",
+            "body": "Har bir bobdan keyin oʻzingizni sinang, javoblar kalitini tekshiring va qoʻllanma oxiridagi tezkor takrorlash roʻyxatida barcha 150 ta jumlani belgilab chiqing."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "TOPIK koreyscha soʻzlari, 6-daraja: Ilgʻor — bepul PDF | Hangyul",
         "seoDescription": "Bepul Hangyul qoʻllanmasi: 18 ta boʻlimda ilgʻor darajadagi 450 ta TOPIK soʻzi, maxsus misol gaplar, transkripsiya, boʻlim mashqlari, oraliqli takrorlash rejasi, chastota roʻyxati."
+      },
+      "krlEp01En": {
+        "title": "Har bir K-dramada eshitiladigan 150 ta koreyscha jumla",
+        "description": "Har bir K-dramada eshitiladigan 150 ta jumlani oʻrganing: 헐 va 대박 kabi qisqa reaksiyalardan tortib sevgi izhori, janjal va xayrlashuvgacha. Har bir jumla lotin transkripsiyasi, tabiiy inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan.",
+        "youtubeCta": "EP.01-ni YouTube-da koʻrish",
+        "topics": "Har birida 25 tadan jumla boʻlgan oltita bob: kundalik reaksiyalar, oila va uy sahnalari, romantika, janjal va kechirim soʻrash, ofis va maktab sahnalari hamda tasalli, qoʻllab-quvvatlash va xayrlashuv.",
+        "coverAlt": "Hangyul oʻquv qoʻllanmasi muqovasi: “150 K-Drama Korean Lines” (K-드라마 한국어 150문장), Korean Real Life EP01, ingliz tilidagi nashr",
+        "previews": {
+          "chapter": "1-bobdan namuna sahifa, “Har bir qismda eshitiladigan reaksiyalar”: har bir jumla koreyscha matn, lotin transkripsiyasi, inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan",
+          "review": "1-bob oxiridan namuna sahifa: oxirgi ikki jumla, soʻngra toʻrtta mashqdan iborat bob boʻyicha takrorlash: bu nimani anglatadi, koreyschada qanday aytiladi, suhbatni toʻldiring va siz nima degan boʻlardingiz"
+        },
+        "seoTitle": "K-dramadan 150 ta koreyscha jumla — bepul PDF qoʻllanma | Hangyul",
+        "seoDescription": "Hangyul Korean Real Life EP01 bepul qoʻllanmasi: har bir K-dramada eshitiladigan 150 ta koreyscha jumla, transkripsiya, inglizcha maʼno, suhbat va takrorlash."
+      },
+      "krlEp02En": {
+        "title": "Mening kunim koreys tilida: 150 ta kundalik jumla",
+        "description": "150 ta kundalik jumla bilan butun kuningiz haqida koreys tilida gapiring: uygʻonish va ishga yoʻl olishdan tortib ish, tushlik, yumushlar va uyquga yotishgacha. Har bir jumla lotin transkripsiyasi, tabiiy inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan.",
+        "topics": "Har birida 25 tadan jumla boʻlgan oltita bob: uygʻonish va tayyorlanish, ishga yoki oʻqishga yoʻl, ish yoki maktab, tushlik, qahva va tanaffuslar, ishdan keyingi yumushlar, sport va doʻstlar hamda uydagi oqshom.",
+        "coverAlt": "Hangyul oʻquv qoʻllanmasi muqovasi: “My Day in Korean” (나의 하루 한국어 150문장), Korean Real Life EP02, ingliz tilidagi nashr",
+        "previews": {
+          "chapter": "1-bobdan namuna sahifa, “Uygʻonish va tayyorlanish”: har bir jumla koreyscha matn, lotin transkripsiyasi, inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan",
+          "review": "1-bob oxiridan namuna sahifa: oxirgi ikki jumla, soʻngra toʻrtta mashqdan iborat bob boʻyicha takrorlash: bu nimani anglatadi, koreyschada qanday aytiladi, suhbatni toʻldiring va siz nima degan boʻlardingiz"
+        },
+        "seoTitle": "Mening kunim koreys tilida: 150 ta kundalik jumla — bepul PDF | Hangyul",
+        "seoDescription": "Hangyul Korean Real Life EP02 bepul qoʻllanmasi: kun tartibi haqida 150 ta koreyscha jumla, transkripsiya, inglizcha maʼno, suhbat va takrorlash."
+      },
+      "krlEp03En": {
+        "title": "K-pop muxlislari uchun koreys tili: har bir muxlis bilishi kerak boʻlgan 150 ta ibora",
+        "description": "Har bir K-pop muxlisi bilishi kerak boʻlgan 150 ta koreyscha iborani oʻrganing: aydollarning muxlislarga aytadigan soʻzlaridan tortib qoʻllab-quvvatlash, konsertlar, fansayn uchrashuvlari va Koreyaga safargacha. Har bir ibora lotin transkripsiyasi, tabiiy inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan.",
+        "topics": "Har birida 25 tadan ibora boʻlgan oltita bob: aydollar muxlislarga nima deydi, qoʻllab-quvvatlash va maqtovlar, konsertlar va chiptalar, fansayn uchrashuvlari va xatlar, doʻstlar bilan muxlislik suhbatlari hamda muxlis sifatida Koreyaga safar.",
+        "coverAlt": "Hangyul oʻquv qoʻllanmasi muqovasi: “K-Pop Fan Korean” (K-팝 팬 한국어 150문장), Korean Real Life EP03, ingliz tilidagi nashr",
+        "previews": {
+          "chapter": "1-bobdan namuna sahifa, “Aydollar muxlislarga nima deydi”: har bir jumla koreyscha matn, lotin transkripsiyasi, inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan",
+          "review": "1-bob oxiridan namuna sahifa: oxirgi ikki jumla, soʻngra toʻrtta mashqdan iborat bob boʻyicha takrorlash: bu nimani anglatadi, koreyschada qanday aytiladi, suhbatni toʻldiring va siz nima degan boʻlardingiz"
+        },
+        "seoTitle": "K-pop muxlislari uchun koreys tili: 150 ta ibora — bepul PDF | Hangyul",
+        "seoDescription": "Hangyul Korean Real Life EP03 bepul qoʻllanmasi: K-pop muxlislari uchun 150 ta koreyscha ibora, transkripsiya, inglizcha maʼno, suhbat va takrorlash."
+      },
+      "krlEp04En": {
+        "title": "Koreyslar har kuni aytadigan 150 ta koreyscha ibora",
+        "description": "Koreyslar har kuni aytadigan 150 ta qisqa iborani oʻrganing: tezkor javoblar, savollar, iltimoslar, fikr bildirish, rejalar va yengil suhbat. Har bir ibora lotin transkripsiyasi, tabiiy inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan.",
+        "topics": "Har birida 25 tadan ibora boʻlgan oltita bob: qisqa javoblar va toʻldiruvchi soʻzlar, soʻrash va aniqlashtirish, iltimos, yordam soʻrash va taklif qilish, fikr bildirish va xushmuomala eʼtiroz, rejalar va uchrashuvlar hamda ob-havo, dam olish kunlari, sogʻliq va ovqat haqida yengil suhbat.",
+        "coverAlt": "Hangyul oʻquv qoʻllanmasi muqovasi: “Everyday Korean Phrases” (매일 쓰는 한국어 150문장), Korean Real Life EP04, ingliz tilidagi nashr",
+        "previews": {
+          "chapter": "1-bobdan namuna sahifa, “Qisqa javoblar va toʻldiruvchi soʻzlar”: har bir jumla koreyscha matn, lotin transkripsiyasi, inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan",
+          "review": "1-bob oxiridan namuna sahifa: oxirgi ikki jumla, soʻngra toʻrtta mashqdan iborat bob boʻyicha takrorlash: bu nimani anglatadi, koreyschada qanday aytiladi, suhbatni toʻldiring va siz nima degan boʻlardingiz"
+        },
+        "seoTitle": "Koreyslar har kuni aytadigan 150 ta ibora — bepul PDF qoʻllanma | Hangyul",
+        "seoDescription": "Hangyul Korean Real Life EP04 bepul qoʻllanmasi: koreyslar har kuni aytadigan 150 ta koreyscha ibora, transkripsiya, inglizcha maʼno, suhbat va takrorlash."
+      },
+      "krlEp05En": {
+        "title": "Koreyaga sayohat uchun koreys tili: ilk safaringiz uchun 150 ta ibora",
+        "description": "Aeroport, transport, mehmonxona, xarid, diqqatga sazovor joylar va favqulodda vaziyatlar uchun 150 ta sayohat iborasi bilan Koreyaga ilk safaringizga tayyorlaning. Har bir ibora lotin transkripsiyasi, tabiiy inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan.",
+        "topics": "Har birida 25 tadan ibora boʻlgan oltita bob: aeroport, pasport nazorati va shaharga yetib olish, metro, avtobus va taksi, mehmonxona va gesthauslar, xarid, toʻlov va soliqni qaytarish, diqqatga sazovor joylar, suratga olish va yoʻl soʻrash hamda muammolar va favqulodda vaziyatlar.",
+        "coverAlt": "Hangyul oʻquv qoʻllanmasi muqovasi: “Korea Travel Korean” (한국 여행 한국어 150문장), Korean Real Life EP05, ingliz tilidagi nashr",
+        "previews": {
+          "chapter": "1-bobdan namuna sahifa, “Aeroport, pasport nazorati va shaharga yetib olish”: har bir jumla koreyscha matn, lotin transkripsiyasi, inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan",
+          "review": "1-bob oxiridan namuna sahifa: oxirgi ikki jumla, soʻngra toʻrtta mashqdan iborat bob boʻyicha takrorlash: bu nimani anglatadi, koreyschada qanday aytiladi, suhbatni toʻldiring va siz nima degan boʻlardingiz"
+        },
+        "seoTitle": "Koreyaga sayohat: ilk safar uchun 150 ta ibora — bepul PDF | Hangyul",
+        "seoDescription": "Hangyul Korean Real Life EP05 bepul qoʻllanmasi: Koreyaga ilk safar uchun 150 ta sayohat iborasi, transkripsiya, inglizcha maʼno, suhbat va takrorlash."
+      },
+      "krlEp06En": {
+        "title": "Uyqu oldidan sokin koreys tili: 150 ta osoyishta jumla",
+        "description": "Kunni yakunlash, yomgʻirli tunlar, issiq taom, iliq soʻzlar, shoshilmas dam olish kunlari va xayrli tun tilash haqidagi 150 ta osoyishta koreyscha jumla bilan orom oling. Har bir jumla lotin transkripsiyasi, tabiiy inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan.",
+        "topics": "Har birida 25 tadan jumla boʻlgan oltita bob: kunni yakunlash, yomgʻir, tun va fasllar, choy, issiq taom va kichik quvonchlar, nozik tuygʻular va iliq soʻzlar, shoshilmas dam olish kuni hamda xayrli tun va ertagacha xayr.",
+        "coverAlt": "Hangyul oʻquv qoʻllanmasi muqovasi: “Slow Korean for Sleep” (잠들기 전 한국어 150문장), Korean Real Life EP06, ingliz tilidagi nashr",
+        "previews": {
+          "chapter": "1-bobdan namuna sahifa, “Kunni yakunlash”: har bir jumla koreyscha matn, lotin transkripsiyasi, inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan",
+          "review": "1-bob oxiridan namuna sahifa: oxirgi ikki jumla, soʻngra toʻrtta mashqdan iborat bob boʻyicha takrorlash: bu nimani anglatadi, koreyschada qanday aytiladi, suhbatni toʻldiring va siz nima degan boʻlardingiz"
+        },
+        "seoTitle": "Uyqu oldidan sokin koreys tili: 150 ta jumla — bepul PDF | Hangyul",
+        "seoDescription": "Hangyul Korean Real Life EP06 bepul qoʻllanmasi: uyqu oldidan tinglash uchun 150 ta sokin koreyscha jumla, transkripsiya, inglizcha maʼno, suhbat va takrorlash."
+      },
+      "krlEp07En": {
+        "title": "K-drama romantikasi: 150 ta koreyscha sevgi jumlasi",
+        "description": "K-dramadagi sevgi hikoyasini 150 ta koreyscha jumlada kuzating: ilk uchrashuv va kuchayib borayotgan mayldan tortib sevgi izhori, uchrashuvlar, janjallar, ajralish va yarashishgacha. Har bir jumla lotin transkripsiyasi, tabiiy inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan.",
+        "topics": "Har birida 25 tadan jumla boʻlgan oltita bob: ilk uchrashuv va kuchayib borayotgan mayl, noz-karashma, yozishmalar va uchrashuvga taklif, sevgi izhori va ilk uchrashuvlar, juftlik hayoti, rashk, janjal va tushunmovchiliklar hamda ajralish, sogʻinch va yarashish.",
+        "coverAlt": "Hangyul oʻquv qoʻllanmasi muqovasi: “K-Drama Love Lines” (K-드라마 로맨스 한국어 150문장), Korean Real Life EP07, ingliz tilidagi nashr",
+        "previews": {
+          "chapter": "1-bobdan namuna sahifa, “Ilk uchrashuv va kuchayib borayotgan mayl”: har bir jumla koreyscha matn, lotin transkripsiyasi, inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan",
+          "review": "1-bob oxiridan namuna sahifa: oxirgi ikki jumla, soʻngra toʻrtta mashqdan iborat bob boʻyicha takrorlash: bu nimani anglatadi, koreyschada qanday aytiladi, suhbatni toʻldiring va siz nima degan boʻlardingiz"
+        },
+        "seoTitle": "K-drama romantikasi: 150 ta sevgi jumlasi — bepul PDF | Hangyul",
+        "seoDescription": "Hangyul Korean Real Life EP07 bepul qoʻllanmasi: romantik K-dramalardan 150 ta koreyscha sevgi jumlasi, transkripsiya, inglizcha maʼno, suhbat va takrorlash."
+      },
+      "krlEp08En": {
+        "title": "Koreyslardek gapiring: 150 ta norasmiy koreyscha reaksiya",
+        "description": "Hayrat, hayajon, jahl, hazil-mutoyiba, rozilik va rad etish uchun 150 ta norasmiy koreyscha reaksiya bilan yanada tabiiy gapiring. Har bir reaksiya lotin transkripsiyasi, tabiiy inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan.",
+        "topics": "Har birida 25 tadan reaksiya boʻlgan oltita bob: hayrat va ishonqiramaslik, hayajon, maqtov va olqish, jahl, charchoq va shikoyatlar, ovqat, sayr va dam olish kunlari slengi, hazil-mutoyiba va doʻstona tegishish hamda norasmiy rozilik, rad etish va suhbatni yakunlash.",
+        "coverAlt": "Hangyul oʻquv qoʻllanmasi muqovasi: “Sound Like a Native” (원어민 리액션 한국어 150문장), Korean Real Life EP08, ingliz tilidagi nashr",
+        "previews": {
+          "chapter": "1-bobdan namuna sahifa, “Hayrat va ishonqiramaslik”: har bir jumla koreyscha matn, lotin transkripsiyasi, inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan",
+          "review": "1-bob oxiridan namuna sahifa: oxirgi ikki jumla, soʻngra toʻrtta mashqdan iborat bob boʻyicha takrorlash: bu nimani anglatadi, koreyschada qanday aytiladi, suhbatni toʻldiring va siz nima degan boʻlardingiz"
+        },
+        "seoTitle": "Koreyslardek gapiring: 150 ta norasmiy reaksiya — bepul PDF | Hangyul",
+        "seoDescription": "Hangyul Korean Real Life EP08 bepul qoʻllanmasi: koreyslardek gapirish uchun 150 ta norasmiy koreyscha reaksiya, transkripsiya, inglizcha maʼno, suhbat va takrorlash."
+      },
+      "krlEp09En": {
+        "title": "Har kuni kerak boʻladigan 30 ta koreyscha gap qolipi",
+        "description": "Kundalik 30 ta koreyscha gap qolipini 150 ta misol jumla orqali oʻrganing: istak, qobiliyat, majburiyat, rejalar, fikrlarni bogʻlash va tajriba. Har bir jumla lotin transkripsiyasi, tabiiy inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan.",
+        "topics": "Har birida 25 tadan jumla boʻlgan oltita bob: istak va yoqtirish, qobiliyat va ruxsat, majburiyat va maslahat, rejalar va taxminlar, fikrlarni bogʻlash hamda tajriba va holat.",
+        "coverAlt": "Hangyul oʻquv qoʻllanmasi muqovasi: “30 Korean Sentence Patterns” (한국어 문형 30 예문 150), Korean Real Life EP09, ingliz tilidagi nashr",
+        "previews": {
+          "chapter": "1-bobdan namuna sahifa, “Istak va yoqtirish”: har bir jumla koreyscha matn, lotin transkripsiyasi, inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan",
+          "review": "1-bob oxiridan namuna sahifa: oxirgi ikki jumla, soʻngra toʻrtta mashqdan iborat bob boʻyicha takrorlash: bu nimani anglatadi, koreyschada qanday aytiladi, suhbatni toʻldiring va siz nima degan boʻlardingiz"
+        },
+        "seoTitle": "Har kuni kerak boʻladigan 30 ta koreyscha gap qolipi — bepul PDF | Hangyul",
+        "seoDescription": "Hangyul Korean Real Life EP09 bepul qoʻllanmasi: 150 ta misol jumlada kundalik 30 ta koreyscha gap qolipi, transkripsiya, inglizcha maʼno, suhbat va takrorlash."
+      },
+      "krlEp10En": {
+        "title": "Koreyada ovqatlanish: 150 ta koreyscha ibora",
+        "description": "Restoran, kafe, toʻlov, olib ketish, yetkazib berish, minimarketlar va koʻcha taomlari uchun 150 ta koreyscha ibora bilan ishonch bilan buyurtma bering. Har bir ibora lotin transkripsiyasi, tabiiy inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan.",
+        "topics": "Har birida 25 tadan ibora boʻlgan oltita bob: kirib kelish, stol va navbat kutish, taom buyurtma qilish, ovqat paytida, kafe va shirinliklar, toʻlov, hisobni boʻlishish va olib ketish hamda yetkazib berish, minimarketlar va koʻcha taomlari.",
+        "coverAlt": "Hangyul oʻquv qoʻllanmasi muqovasi: “Eating Out in Korea” (한국 식당 한국어 150문장), Korean Real Life EP10, ingliz tilidagi nashr",
+        "previews": {
+          "chapter": "1-bobdan namuna sahifa, “Kirib kelish, stol va navbat kutish”: har bir jumla koreyscha matn, lotin transkripsiyasi, inglizcha maʼno, qoʻllanish izohi va qisqa suhbat bilan berilgan",
+          "review": "1-bob oxiridan namuna sahifa: oxirgi ikki jumla, soʻngra bob boʻyicha takrorlashning birinchi yarmi: bu nimani anglatadi va koreyschada qanday aytiladi"
+        },
+        "seoTitle": "Koreyada ovqatlanish: 150 ta koreyscha ibora — bepul PDF qoʻllanma | Hangyul",
+        "seoDescription": "Hangyul Korean Real Life EP10 bepul qoʻllanmasi: Koreyada ovqatlanish uchun 150 ta koreyscha ibora, transkripsiya, inglizcha maʼno, suhbat va takrorlash."
       }
     },
     "index": {

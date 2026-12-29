@@ -30,7 +30,7 @@ export type GuideSummary = {
   edition: ResourceEdition;
   /** 화면 언어의 대표 경로 (/<UI 언어>/resources/<pageSlug>) */
   href: string;
-  /** 형식 제목 (예: "100 Everyday Korean Sentences") — 화면 언어 */
+  /** 자료 제목: 판 문구의 title, 없으면 형식 제목 (예: "100 Everyday Korean Sentences") — 화면 언어 */
   title: string;
   /** 에피소드까지 포함한 자료 이름 (예: "100 Everyday Korean Sentences EP01") */
   name: string;
@@ -72,7 +72,8 @@ export async function getGuideSummary(
   ]);
   // 자료 페이지와 같이 모든 언어에서 아라비아 숫자를 씁니다.
   const numberFormat = new Intl.NumberFormat(uiLanguage, { numberingSystem: "latn" });
-  const title = tFormat("title");
+  // 같은 형식 안에서 에피소드마다 제목이 다르면 판 문구의 title을 씁니다 (예: Korean Real Life).
+  const title = tCopy.has("title") ? tCopy("title") : tFormat("title");
 
   return {
     family,

@@ -118,6 +118,96 @@ const GUIDES = [
     legacy: "/download?resource=topik-l06-study-guide&lang=en",
     enTitle: "TOPIK Korean Words Level 6: Advanced – Free PDF | Hangyul",
   },
+  {
+    page: "150-k-drama-korean-lines-ep01",
+    messagesKey: "krlEp01En",
+    format: "realLifeSentences",
+    episode: "EP01",
+    pdf: "/download/files/krl-ep01-en-study-guide.pdf",
+    legacy: "/download?resource=krl-ep01-en-study-guide&lang=en",
+    enTitle: "150 K-Drama Korean Lines – Free Study Guide PDF | Hangyul",
+  },
+  {
+    page: "my-day-in-korean-150-daily-routine-sentences-ep02",
+    messagesKey: "krlEp02En",
+    format: "realLifeSentences",
+    episode: "EP02",
+    pdf: "/download/files/krl-ep02-en-study-guide.pdf",
+    legacy: "/download?resource=krl-ep02-en-study-guide&lang=en",
+    enTitle: "My Day in Korean: 150 Daily Routine Sentences – Free PDF | Hangyul",
+  },
+  {
+    page: "k-pop-fan-korean-150-phrases-ep03",
+    messagesKey: "krlEp03En",
+    format: "realLifeSentences",
+    episode: "EP03",
+    pdf: "/download/files/krl-ep03-en-study-guide.pdf",
+    legacy: "/download?resource=krl-ep03-en-study-guide&lang=en",
+    enTitle: "K-Pop Fan Korean: 150 Phrases Every Fan Should Know – Free PDF | Hangyul",
+  },
+  {
+    page: "150-everyday-korean-phrases-ep04",
+    messagesKey: "krlEp04En",
+    format: "realLifeSentences",
+    episode: "EP04",
+    pdf: "/download/files/krl-ep04-en-study-guide.pdf",
+    legacy: "/download?resource=krl-ep04-en-study-guide&lang=en",
+    enTitle: "150 Korean Phrases Koreans Say Every Day – Free Study Guide PDF | Hangyul",
+  },
+  {
+    page: "korea-travel-korean-150-phrases-ep05",
+    messagesKey: "krlEp05En",
+    format: "realLifeSentences",
+    episode: "EP05",
+    pdf: "/download/files/krl-ep05-en-study-guide.pdf",
+    legacy: "/download?resource=krl-ep05-en-study-guide&lang=en",
+    enTitle: "Korea Travel Korean: 150 Phrases for Your First Trip – Free PDF | Hangyul",
+  },
+  {
+    page: "slow-korean-for-sleep-150-calm-sentences-ep06",
+    messagesKey: "krlEp06En",
+    format: "realLifeSentences",
+    episode: "EP06",
+    pdf: "/download/files/krl-ep06-en-study-guide.pdf",
+    legacy: "/download?resource=krl-ep06-en-study-guide&lang=en",
+    enTitle: "Slow Korean for Sleep: 150 Calm Sentences – Free Study Guide PDF | Hangyul",
+  },
+  {
+    page: "k-drama-romance-korean-150-love-lines-ep07",
+    messagesKey: "krlEp07En",
+    format: "realLifeSentences",
+    episode: "EP07",
+    pdf: "/download/files/krl-ep07-en-study-guide.pdf",
+    legacy: "/download?resource=krl-ep07-en-study-guide&lang=en",
+    enTitle: "K-Drama Romance Korean: 150 Love Lines – Free Study Guide PDF | Hangyul",
+  },
+  {
+    page: "150-casual-korean-reactions-ep08",
+    messagesKey: "krlEp08En",
+    format: "realLifeSentences",
+    episode: "EP08",
+    pdf: "/download/files/krl-ep08-en-study-guide.pdf",
+    legacy: "/download?resource=krl-ep08-en-study-guide&lang=en",
+    enTitle: "Sound Like a Native: 150 Casual Korean Reactions – Free PDF | Hangyul",
+  },
+  {
+    page: "30-korean-sentence-patterns-ep09",
+    messagesKey: "krlEp09En",
+    format: "realLifeSentences",
+    episode: "EP09",
+    pdf: "/download/files/krl-ep09-en-study-guide.pdf",
+    legacy: "/download?resource=krl-ep09-en-study-guide&lang=en",
+    enTitle: "30 Korean Sentence Patterns You Need Every Day – Free PDF | Hangyul",
+  },
+  {
+    page: "eating-out-in-korea-150-korean-phrases-ep10",
+    messagesKey: "krlEp10En",
+    format: "realLifeSentences",
+    episode: "EP10",
+    pdf: "/download/files/krl-ep10-en-study-guide.pdf",
+    legacy: "/download?resource=krl-ep10-en-study-guide&lang=en",
+    enTitle: "Eating Out in Korea: 150 Korean Phrases – Free Study Guide PDF | Hangyul",
+  },
 ] as const;
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -203,7 +293,10 @@ test.describe("Canonical resource pages — server-rendered SEO", () => {
       // H1은 하나, 자료 이름
       const rd = messages("en").ResourceDownload;
       expect(h1s(html)).toEqual([
-        [rd.formats[guide.format].title, rd.resources[guide.messagesKey].subtitle]
+        [
+          rd.resources[guide.messagesKey].title ?? rd.formats[guide.format].title,
+          rd.resources[guide.messagesKey].subtitle,
+        ]
           .filter(Boolean)
           .join(" "),
       ]);
@@ -334,7 +427,10 @@ test.describe("Localized SEO", () => {
           new RegExp(`<html lang="${locale}" dir="${locale === "ar" ? "rtl" : "ltr"}"`)
         );
         expect(h1s(html), url).toEqual([
-          [m.formats[guide.format].title, m.resources[guide.messagesKey].subtitle]
+          [
+            m.resources[guide.messagesKey].title ?? m.formats[guide.format].title,
+            m.resources[guide.messagesKey].subtitle,
+          ]
             .filter(Boolean)
             .join(" "),
         ]);

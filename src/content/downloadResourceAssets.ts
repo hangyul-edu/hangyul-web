@@ -46,6 +46,46 @@ import topikL06Cover from "@/assets/images/resources/topik-l06-study-guide/cover
 import topikL06Page5 from "@/assets/images/resources/topik-l06-study-guide/page-5.webp";
 import topikL06Page8 from "@/assets/images/resources/topik-l06-study-guide/page-8.webp";
 import topikL06Og from "@/assets/images/resources/topik-l06-study-guide/og.jpg";
+import krlEp01Cover from "@/assets/images/resources/krl-ep01-en-study-guide/cover.webp";
+import krlEp01Page3 from "@/assets/images/resources/krl-ep01-en-study-guide/page-3.webp";
+import krlEp01Page9 from "@/assets/images/resources/krl-ep01-en-study-guide/page-9.webp";
+import krlEp01Og from "@/assets/images/resources/krl-ep01-en-study-guide/og.jpg";
+import krlEp02Cover from "@/assets/images/resources/krl-ep02-en-study-guide/cover.webp";
+import krlEp02Page3 from "@/assets/images/resources/krl-ep02-en-study-guide/page-3.webp";
+import krlEp02Page9 from "@/assets/images/resources/krl-ep02-en-study-guide/page-9.webp";
+import krlEp02Og from "@/assets/images/resources/krl-ep02-en-study-guide/og.jpg";
+import krlEp03Cover from "@/assets/images/resources/krl-ep03-en-study-guide/cover.webp";
+import krlEp03Page3 from "@/assets/images/resources/krl-ep03-en-study-guide/page-3.webp";
+import krlEp03Page9 from "@/assets/images/resources/krl-ep03-en-study-guide/page-9.webp";
+import krlEp03Og from "@/assets/images/resources/krl-ep03-en-study-guide/og.jpg";
+import krlEp04Cover from "@/assets/images/resources/krl-ep04-en-study-guide/cover.webp";
+import krlEp04Page3 from "@/assets/images/resources/krl-ep04-en-study-guide/page-3.webp";
+import krlEp04Page9 from "@/assets/images/resources/krl-ep04-en-study-guide/page-9.webp";
+import krlEp04Og from "@/assets/images/resources/krl-ep04-en-study-guide/og.jpg";
+import krlEp05Cover from "@/assets/images/resources/krl-ep05-en-study-guide/cover.webp";
+import krlEp05Page3 from "@/assets/images/resources/krl-ep05-en-study-guide/page-3.webp";
+import krlEp05Page9 from "@/assets/images/resources/krl-ep05-en-study-guide/page-9.webp";
+import krlEp05Og from "@/assets/images/resources/krl-ep05-en-study-guide/og.jpg";
+import krlEp06Cover from "@/assets/images/resources/krl-ep06-en-study-guide/cover.webp";
+import krlEp06Page3 from "@/assets/images/resources/krl-ep06-en-study-guide/page-3.webp";
+import krlEp06Page9 from "@/assets/images/resources/krl-ep06-en-study-guide/page-9.webp";
+import krlEp06Og from "@/assets/images/resources/krl-ep06-en-study-guide/og.jpg";
+import krlEp07Cover from "@/assets/images/resources/krl-ep07-en-study-guide/cover.webp";
+import krlEp07Page3 from "@/assets/images/resources/krl-ep07-en-study-guide/page-3.webp";
+import krlEp07Page9 from "@/assets/images/resources/krl-ep07-en-study-guide/page-9.webp";
+import krlEp07Og from "@/assets/images/resources/krl-ep07-en-study-guide/og.jpg";
+import krlEp08Cover from "@/assets/images/resources/krl-ep08-en-study-guide/cover.webp";
+import krlEp08Page3 from "@/assets/images/resources/krl-ep08-en-study-guide/page-3.webp";
+import krlEp08Page9 from "@/assets/images/resources/krl-ep08-en-study-guide/page-9.webp";
+import krlEp08Og from "@/assets/images/resources/krl-ep08-en-study-guide/og.jpg";
+import krlEp09Cover from "@/assets/images/resources/krl-ep09-en-study-guide/cover.webp";
+import krlEp09Page3 from "@/assets/images/resources/krl-ep09-en-study-guide/page-3.webp";
+import krlEp09Page9 from "@/assets/images/resources/krl-ep09-en-study-guide/page-9.webp";
+import krlEp09Og from "@/assets/images/resources/krl-ep09-en-study-guide/og.jpg";
+import krlEp10Cover from "@/assets/images/resources/krl-ep10-en-study-guide/cover.webp";
+import krlEp10Page3 from "@/assets/images/resources/krl-ep10-en-study-guide/page-3.webp";
+import krlEp10Page9 from "@/assets/images/resources/krl-ep10-en-study-guide/page-9.webp";
+import krlEp10Og from "@/assets/images/resources/krl-ep10-en-study-guide/og.jpg";
 
 /**
  * 판(edition)별 이미지. scripts/generate-resource-previews.ts 로 실제 PDF에서 만듭니다.
@@ -173,6 +213,106 @@ export const DOWNLOAD_RESOURCE_ASSETS: Record<
       { image: topikL06Page8, altKey: "review" },
     ],
     ogImage: topikL06Og,
+  },
+  "krl-ep01-en-study-guide": {
+    cover: krlEp01Cover,
+    previews: [
+      // p.3: 1장 문장 본문 (문장·뜻·로마자·용법 메모·실제 대화)
+      { image: krlEp01Page3, altKey: "chapter" },
+      // p.9: 1장 마지막 두 문장 + 챕터 복습 (A–D)
+      { image: krlEp01Page9, altKey: "review" },
+    ],
+    ogImage: krlEp01Og,
+  },
+  "krl-ep02-en-study-guide": {
+    cover: krlEp02Cover,
+    previews: [
+      // p.3: 1장 문장 본문 (문장·뜻·로마자·용법 메모·실제 대화)
+      { image: krlEp02Page3, altKey: "chapter" },
+      // p.9: 1장 마지막 두 문장 + 챕터 복습 (A–D)
+      { image: krlEp02Page9, altKey: "review" },
+    ],
+    ogImage: krlEp02Og,
+  },
+  "krl-ep03-en-study-guide": {
+    cover: krlEp03Cover,
+    previews: [
+      // p.3: 1장 문장 본문 (문장·뜻·로마자·용법 메모·실제 대화)
+      { image: krlEp03Page3, altKey: "chapter" },
+      // p.9: 1장 마지막 두 문장 + 챕터 복습 (A–D)
+      { image: krlEp03Page9, altKey: "review" },
+    ],
+    ogImage: krlEp03Og,
+  },
+  "krl-ep04-en-study-guide": {
+    cover: krlEp04Cover,
+    previews: [
+      // p.3: 1장 문장 본문 (문장·뜻·로마자·용법 메모·실제 대화)
+      { image: krlEp04Page3, altKey: "chapter" },
+      // p.9: 1장 마지막 두 문장 + 챕터 복습 (A–D)
+      { image: krlEp04Page9, altKey: "review" },
+    ],
+    ogImage: krlEp04Og,
+  },
+  "krl-ep05-en-study-guide": {
+    cover: krlEp05Cover,
+    previews: [
+      // p.3: 1장 문장 본문 (문장·뜻·로마자·용법 메모·실제 대화)
+      { image: krlEp05Page3, altKey: "chapter" },
+      // p.9: 1장 마지막 두 문장 + 챕터 복습 (A–D)
+      { image: krlEp05Page9, altKey: "review" },
+    ],
+    ogImage: krlEp05Og,
+  },
+  "krl-ep06-en-study-guide": {
+    cover: krlEp06Cover,
+    previews: [
+      // p.3: 1장 문장 본문 (문장·뜻·로마자·용법 메모·실제 대화)
+      { image: krlEp06Page3, altKey: "chapter" },
+      // p.9: 1장 마지막 두 문장 + 챕터 복습 (A–D)
+      { image: krlEp06Page9, altKey: "review" },
+    ],
+    ogImage: krlEp06Og,
+  },
+  "krl-ep07-en-study-guide": {
+    cover: krlEp07Cover,
+    previews: [
+      // p.3: 1장 문장 본문 (문장·뜻·로마자·용법 메모·실제 대화)
+      { image: krlEp07Page3, altKey: "chapter" },
+      // p.9: 1장 마지막 두 문장 + 챕터 복습 (A–D)
+      { image: krlEp07Page9, altKey: "review" },
+    ],
+    ogImage: krlEp07Og,
+  },
+  "krl-ep08-en-study-guide": {
+    cover: krlEp08Cover,
+    previews: [
+      // p.3: 1장 문장 본문 (문장·뜻·로마자·용법 메모·실제 대화)
+      { image: krlEp08Page3, altKey: "chapter" },
+      // p.9: 1장 마지막 두 문장 + 챕터 복습 (A–D)
+      { image: krlEp08Page9, altKey: "review" },
+    ],
+    ogImage: krlEp08Og,
+  },
+  "krl-ep09-en-study-guide": {
+    cover: krlEp09Cover,
+    previews: [
+      // p.3: 1장 문장 본문 (문장·뜻·로마자·용법 메모·실제 대화)
+      { image: krlEp09Page3, altKey: "chapter" },
+      // p.9: 1장 마지막 두 문장 + 챕터 복습 (A–D)
+      { image: krlEp09Page9, altKey: "review" },
+    ],
+    ogImage: krlEp09Og,
+  },
+  "krl-ep10-en-study-guide": {
+    cover: krlEp10Cover,
+    previews: [
+      // p.3: 1장 문장 본문 (문장·뜻·로마자·용법 메모·실제 대화)
+      { image: krlEp10Page3, altKey: "chapter" },
+      // p.9: 1장 마지막 두 문장 + 챕터 복습 (A–B, C–D는 다음 쪽)
+      { image: krlEp10Page9, altKey: "review" },
+    ],
+    ogImage: krlEp10Og,
   },
 };
 

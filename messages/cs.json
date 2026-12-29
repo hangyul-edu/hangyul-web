@@ -271,6 +271,30 @@
             "body": "Každá kapitola končí pětidílným opakováním a sebehodnocením. Odpovědi si zkontrolujte v klíči a pak opakujte podle plánu: 1., 3., 7., 14. a 30. den."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Studijní materiál zdarma",
+        "title": "150 korejských vět z běžného života",
+        "statItems": "{count, plural, one {věta z běžného života} few {věty z běžného života} many {věty z běžného života} other {vět z běžného života}}",
+        "closingTitle": "Mějte všech 150 vět vždy po ruce",
+        "closingBody": "Stáhněte si materiál zdarma a opakujte si korejštinu z běžného života, kdykoli budete chtít.",
+        "features": {
+          "sentences": {
+            "title": "150 vět v 6 tematických kapitolách"
+          },
+          "conversation": {
+            "title": "Skutečná konverzace ke každé větě",
+            "body": "Ke každé větě patří krátká, přirozená konverzace i popis situace, takže uvidíte, kdy a jak ji Korejci opravdu říkají."
+          },
+          "romanization": {
+            "title": "Význam + přepis + poznámky k použití",
+            "body": "Čtěte korejštinu s přepisem do latinky, přirozeným anglickým významem a krátkou poznámkou, která vysvětlí nuance, zdvořilost a použití."
+          },
+          "review": {
+            "title": "Opakování kapitol + rychlé zopakování",
+            "body": "Po každé kapitole se otestujte, zkontrolujte si řešení a v závěrečném kontrolním seznamu si odškrtněte všech 150 vět."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "Slovní zásoba TOPIK, úroveň 6: pokročilí – PDF zdarma | Hangyul",
         "seoDescription": "Studijní materiál Hangyul zdarma: 450 slov TOPIK úrovně 6 v 18 kapitolách, původní příkladové věty, přepis, opakování kapitol, plán opakování a frekvenční seznam."
+      },
+      "krlEp01En": {
+        "title": "150 korejských hlášek, které uslyšíte v každém K-dramatu",
+        "description": "Naučte se 150 hlášek, které zazní v každém K-dramatu – od rychlých reakcí jako 헐 a 대박 po vyznání, hádky a loučení. U každé hlášky najdete přepis do latinky, přirozený anglický význam, poznámku k použití a krátkou konverzaci.",
+        "youtubeCta": "Sledovat EP.01 na YouTube",
+        "topics": "Šest kapitol po 25 hláškách: každodenní reakce, scény z rodiny a domova, romantika, hádky a omluvy, scény z kanceláře a ze školy a útěcha, podpora a loučení.",
+        "coverAlt": "Obálka studijního materiálu Hangyul „150 K-Drama Korean Lines“ (K-드라마 한국어 150문장), Korean Real Life EP01, anglická verze",
+        "previews": {
+          "chapter": "Ukázková strana z kapitoly 1 (Reakce, které uslyšíte v každém díle): u každé věty je korejština, přepis do latinky, anglický význam, poznámka k použití a krátká konverzace",
+          "review": "Ukázková strana z konce kapitoly 1: poslední dvě věty a po nich opakování kapitoly se čtyřmi cvičeními: „Co to znamená?“, „Jak se to řekne korejsky?“, „Doplňte konverzaci“ a „Co byste řekli?“"
+        },
+        "seoTitle": "150 korejských hlášek z K-dramat – materiál zdarma (PDF) | Hangyul",
+        "seoDescription": "Stáhněte si zdarma materiál Hangyul ke Korean Real Life EP01: 150 korejských hlášek z každého K-dramatu s přepisem, anglickými významy, konverzacemi a opakováním."
+      },
+      "krlEp02En": {
+        "title": "Můj den korejsky: 150 vět o každodenní rutině",
+        "description": "Popište korejsky celý svůj den pomocí 150 vět o každodenní rutině – od vstávání a cesty do práce po oběd, pochůzky a večerní uléhání. U každé věty najdete přepis do latinky, přirozený anglický význam, poznámku k použití a krátkou konverzaci.",
+        "topics": "Šest kapitol po 25 větách: vstávání a ranní příprava, cesta do práce, práce nebo škola, oběd, káva a přestávky, pochůzky, cvičení a přátelé po práci a večer doma.",
+        "coverAlt": "Obálka studijního materiálu Hangyul „My Day in Korean“ (나의 하루 한국어 150문장), Korean Real Life EP02, anglická verze",
+        "previews": {
+          "chapter": "Ukázková strana z kapitoly 1 (Vstávání a ranní příprava): u každé věty je korejština, přepis do latinky, anglický význam, poznámka k použití a krátká konverzace",
+          "review": "Ukázková strana z konce kapitoly 1: poslední dvě věty a po nich opakování kapitoly se čtyřmi cvičeními: „Co to znamená?“, „Jak se to řekne korejsky?“, „Doplňte konverzaci“ a „Co byste řekli?“"
+        },
+        "seoTitle": "Můj den korejsky: 150 vět o každodenní rutině – PDF zdarma | Hangyul",
+        "seoDescription": "Stáhněte si zdarma materiál Hangyul ke Korean Real Life EP02: 150 korejských vět o každodenní rutině s přepisem, anglickými významy, konverzacemi a opakováním."
+      },
+      "krlEp03En": {
+        "title": "Korejština pro fanoušky K-popu: 150 frází, které by měl znát každý fanoušek",
+        "description": "Naučte se 150 korejských frází, které by měl znát každý fanoušek K-popu – od toho, co idolové říkají fanouškům, po fandění, koncerty, autogramiády a návštěvu Koreje. U každé fráze najdete přepis do latinky, přirozený anglický význam, poznámku k použití a krátkou konverzaci.",
+        "topics": "Šest kapitol po 25 frázích: co idolové říkají fanouškům, fandění a komplimenty, koncerty a vstupenky, autogramiády a dopisy, fanouškovské povídání s přáteli a návštěva Koreje očima fanouška.",
+        "coverAlt": "Obálka studijního materiálu Hangyul „K-Pop Fan Korean“ (K-팝 팬 한국어 150문장), Korean Real Life EP03, anglická verze",
+        "previews": {
+          "chapter": "Ukázková strana z kapitoly 1 (Co idolové říkají fanouškům): u každé věty je korejština, přepis do latinky, anglický význam, poznámka k použití a krátká konverzace",
+          "review": "Ukázková strana z konce kapitoly 1: poslední dvě věty a po nich opakování kapitoly se čtyřmi cvičeními: „Co to znamená?“, „Jak se to řekne korejsky?“, „Doplňte konverzaci“ a „Co byste řekli?“"
+        },
+        "seoTitle": "Korejština pro fanoušky K-popu: 150 frází – PDF zdarma | Hangyul",
+        "seoDescription": "Stáhněte si zdarma materiál Hangyul ke Korean Real Life EP03: 150 korejských frází pro fanoušky K-popu s přepisem, anglickými významy, konverzacemi a opakováním."
+      },
+      "krlEp04En": {
+        "title": "150 korejských frází, které Korejci říkají každý den",
+        "description": "Naučte se 150 krátkých frází, které Korejci říkají den co den: rychlé odpovědi, otázky, prosby, názory, plány a nezávazná konverzace. U každé fráze najdete přepis do latinky, přirozený anglický význam, poznámku k použití a krátkou konverzaci.",
+        "topics": "Šest kapitol po 25 frázích: krátké odpovědi a výplňková slova, dotazy a ověřování, prosby, laskavosti a nabídky, názory a zdvořilý nesouhlas, plány a schůzky a nezávazná konverzace o počasí, víkendu, zdraví a jídle.",
+        "coverAlt": "Obálka studijního materiálu Hangyul „Everyday Korean Phrases“ (매일 쓰는 한국어 150문장), Korean Real Life EP04, anglická verze",
+        "previews": {
+          "chapter": "Ukázková strana z kapitoly 1 (Krátké odpovědi a výplňková slova): u každé věty je korejština, přepis do latinky, anglický význam, poznámka k použití a krátká konverzace",
+          "review": "Ukázková strana z konce kapitoly 1: poslední dvě věty a po nich opakování kapitoly se čtyřmi cvičeními: „Co to znamená?“, „Jak se to řekne korejsky?“, „Doplňte konverzaci“ a „Co byste řekli?“"
+        },
+        "seoTitle": "150 frází, které Korejci říkají každý den – PDF zdarma | Hangyul",
+        "seoDescription": "Stáhněte si zdarma materiál Hangyul ke Korean Real Life EP04: 150 frází, které Korejci říkají každý den, s přepisem, anglickými významy, konverzacemi a opakováním."
+      },
+      "krlEp05En": {
+        "title": "Korejština na cesty: 150 frází pro vaši první cestu do Koreje",
+        "description": "Připravte se na svou první cestu do Koreje se 150 cestovními frázemi pro letiště, dopravu, hotely, nakupování, poznávání památek i nouzové situace. U každé fráze najdete přepis do latinky, přirozený anglický význam, poznámku k použití a krátkou konverzaci.",
+        "topics": "Šest kapitol po 25 frázích: letiště, pasová kontrola a cesta do města, metro, autobus a taxi, hotely a penziony, nakupování, placení a vrácení daně, památky, focení a ptaní se na cestu a potíže a nouzové situace.",
+        "coverAlt": "Obálka studijního materiálu Hangyul „Korea Travel Korean“ (한국 여행 한국어 150문장), Korean Real Life EP05, anglická verze",
+        "previews": {
+          "chapter": "Ukázková strana z kapitoly 1 (Letiště, pasová kontrola a cesta do města): u každé věty je korejština, přepis do latinky, anglický význam, poznámka k použití a krátká konverzace",
+          "review": "Ukázková strana z konce kapitoly 1: poslední dvě věty a po nich opakování kapitoly se čtyřmi cvičeními: „Co to znamená?“, „Jak se to řekne korejsky?“, „Doplňte konverzaci“ a „Co byste řekli?“"
+        },
+        "seoTitle": "Korejština na cesty: 150 frází pro první cestu – PDF zdarma | Hangyul",
+        "seoDescription": "Stáhněte si zdarma materiál Hangyul ke Korean Real Life EP05: 150 korejských frází na první cestu do Koreje s přepisem, anglickými významy, konverzacemi a opakováním."
+      },
+      "krlEp06En": {
+        "title": "Pomalá korejština na dobrou noc: 150 klidných vět",
+        "description": "Zklidněte se u 150 klidných korejských vět o konci dne, deštivých nocích, teplém jídle, laskavých slovech, pomalých víkendech a přání dobré noci. U každé věty najdete přepis do latinky, přirozený anglický význam, poznámku k použití a krátkou konverzaci.",
+        "topics": "Šest kapitol po 25 větách: konec dne, déšť, noc a roční období, čaj, teplé jídlo a drobné radosti, něžné pocity a laskavá slova, pomalý víkend a dobrou noc a zítra na viděnou.",
+        "coverAlt": "Obálka studijního materiálu Hangyul „Slow Korean for Sleep“ (잠들기 전 한국어 150문장), Korean Real Life EP06, anglická verze",
+        "previews": {
+          "chapter": "Ukázková strana z kapitoly 1 (Konec dne): u každé věty je korejština, přepis do latinky, anglický význam, poznámka k použití a krátká konverzace",
+          "review": "Ukázková strana z konce kapitoly 1: poslední dvě věty a po nich opakování kapitoly se čtyřmi cvičeními: „Co to znamená?“, „Jak se to řekne korejsky?“, „Doplňte konverzaci“ a „Co byste řekli?“"
+        },
+        "seoTitle": "Pomalá korejština na dobrou noc: 150 klidných vět – PDF zdarma | Hangyul",
+        "seoDescription": "Stáhněte si zdarma materiál Hangyul ke Korean Real Life EP06: 150 klidných korejských vět před spaním s přepisem, anglickými významy, konverzacemi a opakováním."
+      },
+      "krlEp07En": {
+        "title": "Korejština z romantických K-dramat: 150 hlášek o lásce",
+        "description": "Prožijte milostný příběh jako z K-dramatu ve 150 korejských hláškách – od prvního setkání a rodící se zamilovanosti po vyznání, randění, hádky, rozchody a návrat k sobě. U každé hlášky najdete přepis do latinky, přirozený anglický význam, poznámku k použití a krátkou konverzaci.",
+        "topics": "Šest kapitol po 25 hláškách: první setkání a rodící se zamilovanost, flirtování, psaní zpráv a pozvání na rande, vyznání a první rande, život v páru, žárlivost, hádky a nedorozumění a rozchody, stesk a návrat k sobě.",
+        "coverAlt": "Obálka studijního materiálu Hangyul „K-Drama Love Lines“ (K-드라마 로맨스 한국어 150문장), Korean Real Life EP07, anglická verze",
+        "previews": {
+          "chapter": "Ukázková strana z kapitoly 1 (První setkání a rodící se zamilovanost): u každé věty je korejština, přepis do latinky, anglický význam, poznámka k použití a krátká konverzace",
+          "review": "Ukázková strana z konce kapitoly 1: poslední dvě věty a po nich opakování kapitoly se čtyřmi cvičeními: „Co to znamená?“, „Jak se to řekne korejsky?“, „Doplňte konverzaci“ a „Co byste řekli?“"
+        },
+        "seoTitle": "Romantická K-dramata korejsky: 150 hlášek o lásce – PDF zdarma | Hangyul",
+        "seoDescription": "Stáhněte si zdarma materiál Hangyul ke Korean Real Life EP07: 150 korejských hlášek o lásce z K-dramat s přepisem, anglickými významy, konverzacemi a opakováním."
+      },
+      "krlEp08En": {
+        "title": "Mluvte jako rodilý mluvčí: 150 hovorových korejských reakcí",
+        "description": "Zněte přirozeněji díky 150 hovorovým korejským reakcím pro překvapení, nadšení, otrávenost, škádlení, souhlas i odmítnutí. U každé reakce najdete přepis do latinky, přirozený anglický význam, poznámku k použití a krátkou konverzaci.",
+        "topics": "Šest kapitol po 25 reakcích: překvapení a nevíra, nadšení, chvála a hype, otrávenost, únava a stížnosti, slang kolem jídla, zábavy a víkendu, škádlení a přátelské špičkování a neformální souhlas, odmítnutí a ukončení rozhovoru.",
+        "coverAlt": "Obálka studijního materiálu Hangyul „Sound Like a Native“ (원어민 리액션 한국어 150문장), Korean Real Life EP08, anglická verze",
+        "previews": {
+          "chapter": "Ukázková strana z kapitoly 1 (Překvapení a nevíra): u každé věty je korejština, přepis do latinky, anglický význam, poznámka k použití a krátká konverzace",
+          "review": "Ukázková strana z konce kapitoly 1: poslední dvě věty a po nich opakování kapitoly se čtyřmi cvičeními: „Co to znamená?“, „Jak se to řekne korejsky?“, „Doplňte konverzaci“ a „Co byste řekli?“"
+        },
+        "seoTitle": "Mluvte jako rodilý mluvčí: 150 korejských reakcí – PDF zdarma | Hangyul",
+        "seoDescription": "Stáhněte si zdarma materiál Hangyul ke Korean Real Life EP08: 150 hovorových reakcí rodilých mluvčích s přepisem, anglickými významy, konverzacemi a opakováním."
+      },
+      "krlEp09En": {
+        "title": "30 korejských větných vzorců, které potřebujete každý den",
+        "description": "Naučte se 30 každodenních korejských větných vzorců na 150 příkladových větách: přání, schopnost, povinnost, plány, spojování myšlenek a zkušenost. U každé věty najdete přepis do latinky, přirozený anglický význam, poznámku k použití a krátkou konverzaci.",
+        "topics": "Šest kapitol po 25 větách: přání a záliby, schopnost a svolení, povinnost a rady, plány a odhady, spojování myšlenek a zkušenost a stav.",
+        "coverAlt": "Obálka studijního materiálu Hangyul „30 Korean Sentence Patterns“ (한국어 문형 30 예문 150), Korean Real Life EP09, anglická verze",
+        "previews": {
+          "chapter": "Ukázková strana z kapitoly 1 (Přání a záliby): u každé věty je korejština, přepis do latinky, anglický význam, poznámka k použití a krátká konverzace",
+          "review": "Ukázková strana z konce kapitoly 1: poslední dvě věty a po nich opakování kapitoly se čtyřmi cvičeními: „Co to znamená?“, „Jak se to řekne korejsky?“, „Doplňte konverzaci“ a „Co byste řekli?“"
+        },
+        "seoTitle": "30 korejských větných vzorců na každý den – PDF zdarma | Hangyul",
+        "seoDescription": "Stáhněte si zdarma materiál Hangyul ke Korean Real Life EP09: 30 korejských větných vzorců ve 150 větách s přepisem, anglickými významy, konverzacemi a opakováním."
+      },
+      "krlEp10En": {
+        "title": "V restauraci v Koreji: 150 korejských frází",
+        "description": "Objednávejte s jistotou díky 150 korejským frázím pro restaurace, kavárny, placení, jídlo s sebou, rozvoz, večerky a pouliční jídlo. U každé fráze najdete přepis do latinky, přirozený anglický význam, poznámku k použití a krátkou konverzaci.",
+        "topics": "Šest kapitol po 25 frázích: příchod, stoly a čekání, objednávání jídla, během jídla, kavárny a dezerty, placení, rozdělení účtu a jídlo s sebou a rozvoz, večerky a pouliční jídlo.",
+        "coverAlt": "Obálka studijního materiálu Hangyul „Eating Out in Korea“ (한국 식당 한국어 150문장), Korean Real Life EP10, anglická verze",
+        "previews": {
+          "chapter": "Ukázková strana z kapitoly 1 (Příchod, stoly a čekání): u každé věty je korejština, přepis do latinky, anglický význam, poznámka k použití a krátká konverzace",
+          "review": "Ukázková strana z konce kapitoly 1: poslední dvě věty a po nich první polovina opakování kapitoly: „Co to znamená?“ a „Jak se to řekne korejsky?“"
+        },
+        "seoTitle": "V restauraci v Koreji: 150 korejských frází – PDF zdarma | Hangyul",
+        "seoDescription": "Stáhněte si zdarma materiál Hangyul ke Korean Real Life EP10: 150 korejských frází do restaurace v Koreji s přepisem, anglickými významy, konverzacemi a opakováním."
       }
     },
     "index": {

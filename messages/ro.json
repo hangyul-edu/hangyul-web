@@ -271,6 +271,30 @@
             "body": "Fiecare capitol se încheie cu o recapitulare în cinci părți și o autoevaluare. Verifică-ți răspunsurile în cheia răspunsurilor, apoi urmează planul de recapitulare din zilele 1, 3, 7, 14 și 30."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Ghid de studiu gratuit",
+        "title": "150 de propoziții coreene din viața reală",
+        "statItems": "{count, plural, one {propoziție din viața reală} few {propoziții din viața reală} other {propoziții din viața reală}}",
+        "closingTitle": "Ia toate cele 150 de propoziții cu tine",
+        "closingBody": "Descarcă ghidul gratuit și recapitulează coreeana din viața reală oricând vrei.",
+        "features": {
+          "sentences": {
+            "title": "150 de propoziții în 6 capitole tematice"
+          },
+          "conversation": {
+            "title": "O conversație reală pentru fiecare propoziție",
+            "body": "Fiecare propoziție vine cu o conversație scurtă și firească și cu contextul ei, ca să vezi când și cum o spun de fapt coreenii."
+          },
+          "romanization": {
+            "title": "Sens + romanizare + note de utilizare",
+            "body": "Urmărește textul coreean cu romanizare, un sens firesc în engleză și o notă scurtă care explică nuanțele, nivelul de politețe și utilizarea."
+          },
+          "review": {
+            "title": "Recapitulări pe capitole + recapitulare rapidă",
+            "body": "Verifică-te după fiecare capitol, compară cu răspunsurile și bifează toate cele 150 de propoziții în lista de recapitulare rapidă de la final."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "Vocabular TOPIK, nivelul 6: avansat — PDF gratuit | Hangyul",
         "seoDescription": "Ghid de studiu Hangyul gratuit: 450 de cuvinte TOPIK de nivelul 6 în 18 capitole, exemple originale, romanizare, recapitulări, plan de recapitulare și listă de frecvență."
+      },
+      "krlEp01En": {
+        "title": "150 de replici coreene pe care le auzi în orice K-drama",
+        "description": "Învață 150 de replici pe care le auzi în orice K-drama, de la reacții rapide precum 헐 și 대박 până la declarații de dragoste, certuri și momente de rămas-bun. Fiecare replică are romanizare, un sens firesc în engleză, o notă de utilizare și o scurtă conversație.",
+        "youtubeCta": "Urmărește EP.01 pe YouTube",
+        "topics": "Șase capitole a câte 25 de replici: reacții de zi cu zi, scene de familie și de acasă, romantism, certuri și scuze, scene de la birou și de la școală și consolare, încurajare și rămas-bun.",
+        "coverAlt": "Coperta ghidului de studiu Hangyul „150 K-Drama Korean Lines” (K-드라마 한국어 150문장), Korean Real Life EP01, ediția în engleză",
+        "previews": {
+          "chapter": "Pagină de exemplu din capitolul 1, Reacții pe care le auzi în fiecare episod: fiecare propoziție are textul coreean, romanizarea, sensul în engleză, o notă de utilizare și o scurtă conversație",
+          "review": "Pagină de exemplu de la sfârșitul capitolului 1: ultimele două propoziții, urmate de o recapitulare a capitolului cu patru exerciții: „Ce înseamnă?”, „Cum se spune în coreeană?”, „Completează conversația” și „Ce ai spune?”"
+        },
+        "seoTitle": "150 de replici coreene din K-drama — ghid gratuit PDF | Hangyul",
+        "seoDescription": "Descarcă gratuit ghidul Hangyul pentru Korean Real Life EP01: 150 de replici coreene din K-drama, cu romanizare, sensuri în engleză, conversații și recapitulări."
+      },
+      "krlEp02En": {
+        "title": "Ziua mea în coreeană: 150 de propoziții despre rutina zilnică",
+        "description": "Povestește-ți toată ziua în coreeană cu 150 de propoziții despre rutina zilnică, de la trezire și naveta spre serviciu până la prânz, treburi și ora de culcare. Fiecare propoziție are romanizare, un sens firesc în engleză, o notă de utilizare și o scurtă conversație.",
+        "topics": "Șase capitole a câte 25 de propoziții: trezirea și pregătirea, naveta, serviciul sau școala, prânzul, cafeaua și pauzele, treburile de după program, sportul și prietenii și seara acasă.",
+        "coverAlt": "Coperta ghidului de studiu Hangyul „My Day in Korean” (나의 하루 한국어 150문장), Korean Real Life EP02, ediția în engleză",
+        "previews": {
+          "chapter": "Pagină de exemplu din capitolul 1, Trezirea și pregătirea: fiecare propoziție are textul coreean, romanizarea, sensul în engleză, o notă de utilizare și o scurtă conversație",
+          "review": "Pagină de exemplu de la sfârșitul capitolului 1: ultimele două propoziții, urmate de o recapitulare a capitolului cu patru exerciții: „Ce înseamnă?”, „Cum se spune în coreeană?”, „Completează conversația” și „Ce ai spune?”"
+        },
+        "seoTitle": "Ziua mea în coreeană: 150 de propoziții — PDF gratuit | Hangyul",
+        "seoDescription": "Descarcă gratuit ghidul Hangyul pentru Korean Real Life EP02: 150 de propoziții despre rutina zilnică, cu romanizare, sensuri în engleză, conversații și recapitulări."
+      },
+      "krlEp03En": {
+        "title": "Coreeană pentru fanii K-pop: 150 de expresii pe care orice fan ar trebui să le știe",
+        "description": "Învață 150 de expresii coreene pe care orice fan K-pop ar trebui să le știe, de la ce le spun idolii fanilor până la încurajări, concerte, fan sign-uri și o vizită în Coreea. Fiecare expresie are romanizare, un sens firesc în engleză, o notă de utilizare și o scurtă conversație.",
+        "topics": "Șase capitole a câte 25 de expresii: ce le spun idolii fanilor, încurajări și complimente, concerte și bilete, fan sign-uri și scrisori, discuții între fani cu prietenii și o vizită în Coreea ca fan.",
+        "coverAlt": "Coperta ghidului de studiu Hangyul „K-Pop Fan Korean” (K-팝 팬 한국어 150문장), Korean Real Life EP03, ediția în engleză",
+        "previews": {
+          "chapter": "Pagină de exemplu din capitolul 1, Ce le spun idolii fanilor: fiecare propoziție are textul coreean, romanizarea, sensul în engleză, o notă de utilizare și o scurtă conversație",
+          "review": "Pagină de exemplu de la sfârșitul capitolului 1: ultimele două propoziții, urmate de o recapitulare a capitolului cu patru exerciții: „Ce înseamnă?”, „Cum se spune în coreeană?”, „Completează conversația” și „Ce ai spune?”"
+        },
+        "seoTitle": "Coreeană pentru fanii K-pop: 150 de expresii — PDF gratuit | Hangyul",
+        "seoDescription": "Descarcă gratuit ghidul Hangyul pentru Korean Real Life EP03: 150 de expresii coreene pentru fanii K-pop, cu romanizare, sensuri în engleză, conversații și recapitulări."
+      },
+      "krlEp04En": {
+        "title": "150 de expresii coreene pe care coreenii le spun în fiecare zi",
+        "description": "Învață 150 de expresii scurte pe care coreenii le spun zi de zi: răspunsuri rapide, întrebări, rugăminți, păreri, planuri și conversații ușoare. Fiecare expresie are romanizare, un sens firesc în engleză, o notă de utilizare și o scurtă conversație.",
+        "topics": "Șase capitole a câte 25 de expresii: răspunsuri scurte și cuvinte de umplutură, întrebări și verificări, rugăminți, favoruri și oferte, păreri și dezacord politicos, planuri și întâlniri și conversații ușoare despre vreme, weekend, sănătate și mâncare.",
+        "coverAlt": "Coperta ghidului de studiu Hangyul „Everyday Korean Phrases” (매일 쓰는 한국어 150문장), Korean Real Life EP04, ediția în engleză",
+        "previews": {
+          "chapter": "Pagină de exemplu din capitolul 1, Răspunsuri scurte și cuvinte de umplutură: fiecare propoziție are textul coreean, romanizarea, sensul în engleză, o notă de utilizare și o scurtă conversație",
+          "review": "Pagină de exemplu de la sfârșitul capitolului 1: ultimele două propoziții, urmate de o recapitulare a capitolului cu patru exerciții: „Ce înseamnă?”, „Cum se spune în coreeană?”, „Completează conversația” și „Ce ai spune?”"
+        },
+        "seoTitle": "150 de expresii pe care coreenii le spun zilnic — PDF gratuit | Hangyul",
+        "seoDescription": "Descarcă gratuit ghidul Hangyul pentru Korean Real Life EP04: 150 de expresii coreene folosite zilnic, cu romanizare, sensuri în engleză, conversații și recapitulări."
+      },
+      "krlEp05En": {
+        "title": "Coreeană pentru călătorii: 150 de expresii pentru prima ta călătorie în Coreea",
+        "description": "Pregătește-te pentru prima ta călătorie în Coreea cu 150 de expresii de călătorie pentru aeroport, transport, hoteluri, cumpărături, vizitat obiective și urgențe. Fiecare expresie are romanizare, un sens firesc în engleză, o notă de utilizare și o scurtă conversație.",
+        "topics": "Șase capitole a câte 25 de expresii: aeroport, controlul pașapoartelor și drumul spre oraș, metrou, autobuz și taxi, hoteluri și pensiuni, cumpărături, plată și restituirea taxelor, obiective turistice, fotografii și indicații de drum și probleme și urgențe.",
+        "coverAlt": "Coperta ghidului de studiu Hangyul „Korea Travel Korean” (한국 여행 한국어 150문장), Korean Real Life EP05, ediția în engleză",
+        "previews": {
+          "chapter": "Pagină de exemplu din capitolul 1, Aeroport, controlul pașapoartelor și drumul spre oraș: fiecare propoziție are textul coreean, romanizarea, sensul în engleză, o notă de utilizare și o scurtă conversație",
+          "review": "Pagină de exemplu de la sfârșitul capitolului 1: ultimele două propoziții, urmate de o recapitulare a capitolului cu patru exerciții: „Ce înseamnă?”, „Cum se spune în coreeană?”, „Completează conversația” și „Ce ai spune?”"
+        },
+        "seoTitle": "Coreeană pentru călătorii: 150 de expresii — PDF gratuit | Hangyul",
+        "seoDescription": "Descarcă gratuit ghidul Hangyul pentru Korean Real Life EP05: 150 de expresii pentru prima călătorie în Coreea, cu romanizare, sensuri în engleză, conversații și recapitulări."
+      },
+      "krlEp06En": {
+        "title": "Coreeană lentă pentru somn: 150 de propoziții liniștite",
+        "description": "Relaxează-te cu 150 de propoziții coreene liniștite despre sfârșitul zilei, nopți ploioase, mâncare caldă, vorbe bune, weekenduri tihnite și urări de noapte bună. Fiecare propoziție are romanizare, un sens firesc în engleză, o notă de utilizare și o scurtă conversație.",
+        "topics": "Șase capitole a câte 25 de propoziții: sfârșitul zilei, ploaia, noaptea și anotimpurile, ceaiul, mâncarea caldă și micile bucurii, sentimente blânde și vorbe bune, un weekend tihnit și noapte bună și pe mâine.",
+        "coverAlt": "Coperta ghidului de studiu Hangyul „Slow Korean for Sleep” (잠들기 전 한국어 150문장), Korean Real Life EP06, ediția în engleză",
+        "previews": {
+          "chapter": "Pagină de exemplu din capitolul 1, Sfârșitul zilei: fiecare propoziție are textul coreean, romanizarea, sensul în engleză, o notă de utilizare și o scurtă conversație",
+          "review": "Pagină de exemplu de la sfârșitul capitolului 1: ultimele două propoziții, urmate de o recapitulare a capitolului cu patru exerciții: „Ce înseamnă?”, „Cum se spune în coreeană?”, „Completează conversația” și „Ce ai spune?”"
+        },
+        "seoTitle": "Coreeană lentă pentru somn: 150 de propoziții liniștite — PDF | Hangyul",
+        "seoDescription": "Descarcă gratuit ghidul Hangyul pentru Korean Real Life EP06: 150 de propoziții coreene liniștite, pentru somn, cu romanizare, sensuri în engleză, conversații și recapitulări."
+      },
+      "krlEp07En": {
+        "title": "Coreeana din K-drama romantice: 150 de replici de dragoste",
+        "description": "Urmărește o poveste de dragoste ca în K-drama în 150 de replici coreene, de la prima întâlnire și primii fiori până la declarații, întâlniri, certuri, despărțiri și împăcări. Fiecare replică are romanizare, un sens firesc în engleză, o notă de utilizare și o scurtă conversație.",
+        "topics": "Șase capitole a câte 25 de replici: prima întâlnire și primii fiori, flirt, mesaje și invitații în oraș, declarația și primele întâlniri, viața în cuplu, gelozie, certuri și neînțelegeri și despărțiri, dor și împăcare.",
+        "coverAlt": "Coperta ghidului de studiu Hangyul „K-Drama Love Lines” (K-드라마 로맨스 한국어 150문장), Korean Real Life EP07, ediția în engleză",
+        "previews": {
+          "chapter": "Pagină de exemplu din capitolul 1, Prima întâlnire și primii fiori: fiecare propoziție are textul coreean, romanizarea, sensul în engleză, o notă de utilizare și o scurtă conversație",
+          "review": "Pagină de exemplu de la sfârșitul capitolului 1: ultimele două propoziții, urmate de o recapitulare a capitolului cu patru exerciții: „Ce înseamnă?”, „Cum se spune în coreeană?”, „Completează conversația” și „Ce ai spune?”"
+        },
+        "seoTitle": "K-drama romantice în coreeană: 150 de replici de dragoste — PDF | Hangyul",
+        "seoDescription": "Descarcă gratuit ghidul Hangyul pentru Korean Real Life EP07: 150 de replici de dragoste din K-drama, cu romanizare, sensuri în engleză, conversații și recapitulări."
+      },
+      "krlEp08En": {
+        "title": "Vorbește ca un nativ: 150 de reacții coreene colocviale",
+        "description": "Sună mai natural cu 150 de reacții coreene colocviale pentru surpriză, entuziasm, enervare, tachinări, acord și refuz. Fiecare reacție are romanizare, un sens firesc în engleză, o notă de utilizare și o scurtă conversație.",
+        "topics": "Șase capitole a câte 25 de reacții: surpriză și neîncredere, entuziasm, laude și hype, enervare, oboseală și nemulțumiri, argou despre mâncare, ieșiri și weekend, tachinări și glume între prieteni și acord, refuz și încheierea discuției pe un ton relaxat.",
+        "coverAlt": "Coperta ghidului de studiu Hangyul „Sound Like a Native” (원어민 리액션 한국어 150문장), Korean Real Life EP08, ediția în engleză",
+        "previews": {
+          "chapter": "Pagină de exemplu din capitolul 1, Surpriză și neîncredere: fiecare propoziție are textul coreean, romanizarea, sensul în engleză, o notă de utilizare și o scurtă conversație",
+          "review": "Pagină de exemplu de la sfârșitul capitolului 1: ultimele două propoziții, urmate de o recapitulare a capitolului cu patru exerciții: „Ce înseamnă?”, „Cum se spune în coreeană?”, „Completează conversația” și „Ce ai spune?”"
+        },
+        "seoTitle": "Vorbește ca un nativ: 150 de reacții coreene — PDF gratuit | Hangyul",
+        "seoDescription": "Descarcă gratuit ghidul Hangyul pentru Korean Real Life EP08: 150 de reacții colocviale ca ale nativilor, cu romanizare, sensuri în engleză, conversații și recapitulări."
+      },
+      "krlEp09En": {
+        "title": "30 de structuri de propoziție coreene de care ai nevoie zilnic",
+        "description": "Învață 30 de structuri de propoziție coreene de zi cu zi prin 150 de propoziții-exemplu: dorință, capacitate, obligație, planuri, legarea ideilor și experiență. Fiecare propoziție are romanizare, un sens firesc în engleză, o notă de utilizare și o scurtă conversație.",
+        "topics": "Șase capitole a câte 25 de propoziții: dorințe și preferințe, capacitate și permisiune, obligație și sfaturi, planuri și presupuneri, legarea ideilor și experiență și stare.",
+        "coverAlt": "Coperta ghidului de studiu Hangyul „30 Korean Sentence Patterns” (한국어 문형 30 예문 150), Korean Real Life EP09, ediția în engleză",
+        "previews": {
+          "chapter": "Pagină de exemplu din capitolul 1, Dorințe și preferințe: fiecare propoziție are textul coreean, romanizarea, sensul în engleză, o notă de utilizare și o scurtă conversație",
+          "review": "Pagină de exemplu de la sfârșitul capitolului 1: ultimele două propoziții, urmate de o recapitulare a capitolului cu patru exerciții: „Ce înseamnă?”, „Cum se spune în coreeană?”, „Completează conversația” și „Ce ai spune?”"
+        },
+        "seoTitle": "30 de structuri de propoziție coreene de zi cu zi — PDF gratuit | Hangyul",
+        "seoDescription": "Descarcă gratuit ghidul Hangyul pentru Korean Real Life EP09: 30 de structuri coreene în 150 de exemple, cu romanizare, sensuri în engleză, conversații și recapitulări."
+      },
+      "krlEp10En": {
+        "title": "La restaurant în Coreea: 150 de expresii coreene",
+        "description": "Comandă cu încredere folosind 150 de expresii coreene pentru restaurante, cafenele, plată, mâncare la pachet, livrări, magazine de cartier și street food. Fiecare expresie are romanizare, un sens firesc în engleză, o notă de utilizare și o scurtă conversație.",
+        "topics": "Șase capitole a câte 25 de expresii: sosirea, mesele și așteptarea, comandarea mâncării, în timpul mesei, cafenele și deserturi, plata, împărțirea notei și mâncarea la pachet și livrări, magazine de cartier și street food.",
+        "coverAlt": "Coperta ghidului de studiu Hangyul „Eating Out in Korea” (한국 식당 한국어 150문장), Korean Real Life EP10, ediția în engleză",
+        "previews": {
+          "chapter": "Pagină de exemplu din capitolul 1, Sosirea, mesele și așteptarea: fiecare propoziție are textul coreean, romanizarea, sensul în engleză, o notă de utilizare și o scurtă conversație",
+          "review": "Pagină de exemplu de la sfârșitul capitolului 1: ultimele două propoziții, urmate de prima jumătate a recapitulării capitolului: „Ce înseamnă?” și „Cum se spune în coreeană?”"
+        },
+        "seoTitle": "La restaurant în Coreea: 150 de expresii coreene — PDF gratuit | Hangyul",
+        "seoDescription": "Descarcă gratuit ghidul Hangyul pentru Korean Real Life EP10: 150 de expresii coreene pentru restaurant, cu romanizare, sensuri în engleză, conversații și recapitulări."
       }
     },
     "index": {

@@ -271,6 +271,30 @@
             "body": "Varje enhet avslutas med en repetition i fem delar och en självkontroll. Kolla svaren i facit och följ sedan repetitionsplanen för dag 1, 3, 7, 14 och 30."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Gratis studieguide",
+        "title": "150 koreanska meningar för verkliga situationer",
+        "statItems": "{count, plural, one {mening för verkliga situationer} other {meningar för verkliga situationer}}",
+        "closingTitle": "Ha alla 150 meningarna alltid med dig",
+        "closingBody": "Ladda ner guiden gratis och repetera koreanska för verkliga situationer när du vill.",
+        "features": {
+          "sentences": {
+            "title": "150 meningar i 6 temakapitel"
+          },
+          "conversation": {
+            "title": "En riktig dialog till varje mening",
+            "body": "Varje mening har en kort, naturlig dialog och sitt sammanhang, så att du ser när och hur koreaner faktiskt säger den."
+          },
+          "romanization": {
+            "title": "Betydelse + romanisering + användningstips",
+            "body": "Följ koreanskan med romanisering, en naturlig engelsk betydelse och ett kort tips som förklarar nyanser, artighetsnivå och användning."
+          },
+          "review": {
+            "title": "Kapitelrepetitioner + snabbrepetition",
+            "body": "Testa dig själv efter varje kapitel, kolla facit och bocka av alla 150 meningar i checklistan för snabbrepetition längst bak."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "Koreanska ord för TOPIK nivå 6: Avancerad – Gratis PDF | Hangyul",
         "seoDescription": "Gratis studieguide från Hangyul: 450 avancerade TOPIK-ord i 18 enheter med egna exempelmeningar, romanisering, repetitioner, repetitionsplan och frekvenslista."
+      },
+      "krlEp01En": {
+        "title": "150 koreanska repliker du hör i varje K-drama",
+        "description": "Lär dig 150 repliker du hör i varje K-drama, från snabba reaktioner som 헐 och 대박 till kärleksförklaringar, gräl och avsked. Varje replik har romanisering, en naturlig engelsk betydelse, ett användningstips och en kort dialog.",
+        "youtubeCta": "Se EP.01 på YouTube",
+        "topics": "Sex kapitel med 25 repliker vardera: vardagsreaktioner, scener från familjen och hemmet, romantik, gräl och ursäkter, scener från kontoret och skolan samt tröst, stöd och avsked.",
+        "coverAlt": "Omslaget till Hangyuls studieguide ”150 K-Drama Korean Lines” (K-드라마 한국어 150문장), Korean Real Life EP01, engelsk utgåva",
+        "previews": {
+          "chapter": "Exempelsida från kapitel 1, Reaktioner du hör i varje avsnitt: varje mening visas med koreanska, romanisering, den engelska betydelsen, ett användningstips och en kort dialog",
+          "review": "Exempelsida från slutet av kapitel 1: de två sista meningarna, följda av en kapitelrepetition med fyra övningar: vad betyder det, hur säger man det på koreanska, fyll i dialogen och vad skulle du säga"
+        },
+        "seoTitle": "150 koreanska K-dramarepliker – Gratis PDF | Hangyul",
+        "seoDescription": "Hangyuls kostnadsfria studieguide till Korean Real Life EP01: 150 koreanska repliker du hör i varje K-drama – med romanisering, engelsk betydelse, dialoger och repetition."
+      },
+      "krlEp02En": {
+        "title": "Min dag på koreanska: 150 meningar om vardagsrutiner",
+        "description": "Berätta om hela din dag på koreanska med 150 meningar om vardagsrutiner, från att vakna och pendla till jobb, lunch, ärenden och läggdags. Varje mening har romanisering, en naturlig engelsk betydelse, ett användningstips och en kort dialog.",
+        "topics": "Sex kapitel med 25 meningar vardera: vakna och göra sig i ordning, pendlingen, jobbet eller skolan, lunch, kaffe och pauser, ärenden, träning och vänner efter jobbet samt kvällen hemma.",
+        "coverAlt": "Omslaget till Hangyuls studieguide ”My Day in Korean” (나의 하루 한국어 150문장), Korean Real Life EP02, engelsk utgåva",
+        "previews": {
+          "chapter": "Exempelsida från kapitel 1, Vakna och göra sig i ordning: varje mening visas med koreanska, romanisering, den engelska betydelsen, ett användningstips och en kort dialog",
+          "review": "Exempelsida från slutet av kapitel 1: de två sista meningarna, följda av en kapitelrepetition med fyra övningar: vad betyder det, hur säger man det på koreanska, fyll i dialogen och vad skulle du säga"
+        },
+        "seoTitle": "Min dag på koreanska: 150 meningar – Gratis PDF | Hangyul",
+        "seoDescription": "Hangyuls kostnadsfria studieguide till Korean Real Life EP02: 150 koreanska meningar om vardagsrutiner – med romanisering, engelsk betydelse, dialoger och repetition."
+      },
+      "krlEp03En": {
+        "title": "Koreanska för K-popfans: 150 fraser varje fan bör kunna",
+        "description": "Lär dig 150 koreanska fraser som varje K-popfan bör kunna, från vad idoler säger till sina fans till hejarop, konserter, fansignings och att besöka Korea. Varje fras har romanisering, en naturlig engelsk betydelse, ett användningstips och en kort dialog.",
+        "topics": "Sex kapitel med 25 fraser vardera: vad idoler säger till sina fans, hejarop och komplimanger, konserter och biljetter, fansignings och fanbrev, fansnack med vänner samt att besöka Korea som fan.",
+        "coverAlt": "Omslaget till Hangyuls studieguide ”K-Pop Fan Korean” (K-팝 팬 한국어 150문장), Korean Real Life EP03, engelsk utgåva",
+        "previews": {
+          "chapter": "Exempelsida från kapitel 1, Vad idoler säger till sina fans: varje mening visas med koreanska, romanisering, den engelska betydelsen, ett användningstips och en kort dialog",
+          "review": "Exempelsida från slutet av kapitel 1: de två sista meningarna, följda av en kapitelrepetition med fyra övningar: vad betyder det, hur säger man det på koreanska, fyll i dialogen och vad skulle du säga"
+        },
+        "seoTitle": "Koreanska för K-popfans: 150 fraser – Gratis PDF | Hangyul",
+        "seoDescription": "Hangyuls kostnadsfria studieguide till Korean Real Life EP03: 150 koreanska fraser som varje K-popfan bör kunna – med romanisering, engelsk betydelse, dialoger och repetition."
+      },
+      "krlEp04En": {
+        "title": "150 koreanska fraser som koreaner säger varje dag",
+        "description": "Lär dig 150 korta fraser som koreaner säger varenda dag: snabba svar, frågor, önskemål, åsikter, planer och småprat. Varje fras har romanisering, en naturlig engelsk betydelse, ett användningstips och en kort dialog.",
+        "topics": "Sex kapitel med 25 fraser vardera: korta svar och utfyllnadsord, att fråga och stämma av, önskemål, tjänster och erbjudanden, åsikter och artiga invändningar, planer och avtalade tider samt småprat om väder, helger, hälsa och mat.",
+        "coverAlt": "Omslaget till Hangyuls studieguide ”Everyday Korean Phrases” (매일 쓰는 한국어 150문장), Korean Real Life EP04, engelsk utgåva",
+        "previews": {
+          "chapter": "Exempelsida från kapitel 1, Korta svar och utfyllnadsord: varje mening visas med koreanska, romanisering, den engelska betydelsen, ett användningstips och en kort dialog",
+          "review": "Exempelsida från slutet av kapitel 1: de två sista meningarna, följda av en kapitelrepetition med fyra övningar: vad betyder det, hur säger man det på koreanska, fyll i dialogen och vad skulle du säga"
+        },
+        "seoTitle": "150 koreanska fraser för varje dag – Gratis PDF | Hangyul",
+        "seoDescription": "Hangyuls kostnadsfria studieguide till Korean Real Life EP04: 150 koreanska fraser som koreaner säger varje dag – med romanisering, engelsk betydelse, dialoger och repetition."
+      },
+      "krlEp05En": {
+        "title": "Koreanska för resan till Korea: 150 fraser för din första resa",
+        "description": "Förbered dig för din första resa till Korea med 150 resefraser för flygplatsen, transporter, hotell, shopping, sightseeing och nödsituationer. Varje fras har romanisering, en naturlig engelsk betydelse, ett användningstips och en kort dialog.",
+        "topics": "Sex kapitel med 25 fraser vardera: flygplatsen, passkontrollen och vägen in till stan, tunnelbana, buss och taxi, hotell och gästhus, shopping, betalning och momsåterbäring, sightseeing, foton och vägbeskrivningar samt problem och nödsituationer.",
+        "coverAlt": "Omslaget till Hangyuls studieguide ”Korea Travel Korean” (한국 여행 한국어 150문장), Korean Real Life EP05, engelsk utgåva",
+        "previews": {
+          "chapter": "Exempelsida från kapitel 1, Flygplatsen, passkontrollen och vägen in till stan: varje mening visas med koreanska, romanisering, den engelska betydelsen, ett användningstips och en kort dialog",
+          "review": "Exempelsida från slutet av kapitel 1: de två sista meningarna, följda av en kapitelrepetition med fyra övningar: vad betyder det, hur säger man det på koreanska, fyll i dialogen och vad skulle du säga"
+        },
+        "seoTitle": "Koreanska för resan till Korea: 150 fraser – Gratis PDF | Hangyul",
+        "seoDescription": "Hangyuls kostnadsfria studieguide till Korean Real Life EP05: 150 koreanska resefraser för din första resa till Korea – med romanisering, engelsk betydelse, dialoger och repetition."
+      },
+      "krlEp06En": {
+        "title": "Långsam koreanska att somna till: 150 lugna meningar",
+        "description": "Varva ner med 150 lugna koreanska meningar om att avsluta dagen, regniga nätter, varm mat, vänliga ord, lugna helger och att säga god natt. Varje mening har romanisering, en naturlig engelsk betydelse, ett användningstips och en kort dialog.",
+        "topics": "Sex kapitel med 25 meningar vardera: att avsluta dagen, regn, natten och årstiderna, te, varm mat och små glädjeämnen, milda känslor och vänliga ord, en lugn helg samt god natt och vi ses i morgon.",
+        "coverAlt": "Omslaget till Hangyuls studieguide ”Slow Korean for Sleep” (잠들기 전 한국어 150문장), Korean Real Life EP06, engelsk utgåva",
+        "previews": {
+          "chapter": "Exempelsida från kapitel 1, Att avsluta dagen: varje mening visas med koreanska, romanisering, den engelska betydelsen, ett användningstips och en kort dialog",
+          "review": "Exempelsida från slutet av kapitel 1: de två sista meningarna, följda av en kapitelrepetition med fyra övningar: vad betyder det, hur säger man det på koreanska, fyll i dialogen och vad skulle du säga"
+        },
+        "seoTitle": "Långsam koreanska att somna till: 150 meningar – Gratis PDF | Hangyul",
+        "seoDescription": "Hangyuls kostnadsfria studieguide till Korean Real Life EP06: 150 lugna, långsamma koreanska meningar inför läggdags – med romanisering, engelsk betydelse, dialoger och repetition."
+      },
+      "krlEp07En": {
+        "title": "K-dramaromantik på koreanska: 150 kärleksrepliker",
+        "description": "Följ en kärlekshistoria i K-dramastil genom 150 koreanska repliker, från första mötet och en spirande förälskelse till kärleksförklaringar, dejter, gräl, uppbrott och att hitta tillbaka till varandra. Varje replik har romanisering, en naturlig engelsk betydelse, ett användningstips och en kort dialog.",
+        "topics": "Sex kapitel med 25 repliker vardera: första mötet och en spirande förälskelse, flirt, sms och att bjuda ut någon, kärleksförklaring och första dejterna, att vara ett par, svartsjuka, gräl och missförstånd samt uppbrott, saknad och att bli tillsammans igen.",
+        "coverAlt": "Omslaget till Hangyuls studieguide ”K-Drama Love Lines” (K-드라마 로맨스 한국어 150문장), Korean Real Life EP07, engelsk utgåva",
+        "previews": {
+          "chapter": "Exempelsida från kapitel 1, Första mötet och en spirande förälskelse: varje mening visas med koreanska, romanisering, den engelska betydelsen, ett användningstips och en kort dialog",
+          "review": "Exempelsida från slutet av kapitel 1: de två sista meningarna, följda av en kapitelrepetition med fyra övningar: vad betyder det, hur säger man det på koreanska, fyll i dialogen och vad skulle du säga"
+        },
+        "seoTitle": "K-dramaromantik: 150 koreanska kärleksrepliker – Gratis PDF | Hangyul",
+        "seoDescription": "Hangyuls kostnadsfria studieguide till Korean Real Life EP07: 150 koreanska kärleksrepliker från romantiska K-draman – med romanisering, engelsk betydelse, dialoger och repetition."
+      },
+      "krlEp08En": {
+        "title": "Låt som en infödd: 150 vardagliga koreanska reaktioner",
+        "description": "Låt mer naturlig med 150 vardagliga koreanska reaktioner för förvåning, entusiasm, irritation, retsamhet, att hålla med och att säga nej. Varje reaktion har romanisering, en naturlig engelsk betydelse, ett användningstips och en kort dialog.",
+        "topics": "Sex kapitel med 25 reaktioner vardera: förvåning och misstro, entusiasm, beröm och hajp, irritation, trötthet och klagomål, slang om mat, utgång och helger, retsamt och vänskapligt gnabb samt att hålla med, tacka nej och runda av på ett avslappnat sätt.",
+        "coverAlt": "Omslaget till Hangyuls studieguide ”Sound Like a Native” (원어민 리액션 한국어 150문장), Korean Real Life EP08, engelsk utgåva",
+        "previews": {
+          "chapter": "Exempelsida från kapitel 1, Förvåning och misstro: varje mening visas med koreanska, romanisering, den engelska betydelsen, ett användningstips och en kort dialog",
+          "review": "Exempelsida från slutet av kapitel 1: de två sista meningarna, följda av en kapitelrepetition med fyra övningar: vad betyder det, hur säger man det på koreanska, fyll i dialogen och vad skulle du säga"
+        },
+        "seoTitle": "150 vardagliga koreanska reaktioner – Gratis PDF | Hangyul",
+        "seoDescription": "Hangyuls kostnadsfria studieguide till Korean Real Life EP08: 150 vardagliga koreanska reaktioner som låter som en infödd – med romanisering, engelsk betydelse, dialoger och repetition."
+      },
+      "krlEp09En": {
+        "title": "30 koreanska meningsmönster du behöver varje dag",
+        "description": "Lär dig 30 vardagliga koreanska meningsmönster genom 150 exempelmeningar: att vilja, kunna, behöva, planera, binda ihop tankar och berätta om erfarenheter. Varje mening har romanisering, en naturlig engelsk betydelse, ett användningstips och en kort dialog.",
+        "topics": "Sex kapitel med 25 meningar vardera: att vilja och tycka om, förmåga och tillåtelse, måsten och råd, planer och gissningar, att binda ihop tankar samt erfarenhet och tillstånd.",
+        "coverAlt": "Omslaget till Hangyuls studieguide ”30 Korean Sentence Patterns” (한국어 문형 30 예문 150), Korean Real Life EP09, engelsk utgåva",
+        "previews": {
+          "chapter": "Exempelsida från kapitel 1, Att vilja och tycka om: varje mening visas med koreanska, romanisering, den engelska betydelsen, ett användningstips och en kort dialog",
+          "review": "Exempelsida från slutet av kapitel 1: de två sista meningarna, följda av en kapitelrepetition med fyra övningar: vad betyder det, hur säger man det på koreanska, fyll i dialogen och vad skulle du säga"
+        },
+        "seoTitle": "30 koreanska meningsmönster för varje dag – Gratis PDF | Hangyul",
+        "seoDescription": "Hangyuls kostnadsfria studieguide till Korean Real Life EP09: 30 vardagliga koreanska meningsmönster i 150 exempelmeningar – med romanisering, engelsk betydelse, dialoger och repetition."
+      },
+      "krlEp10En": {
+        "title": "Äta ute i Korea: 150 koreanska fraser",
+        "description": "Beställ med självförtroende med hjälp av 150 koreanska fraser för restauranger, kaféer, betalning, takeaway, hemleverans, närbutiker och gatumat. Varje fras har romanisering, en naturlig engelsk betydelse, ett användningstips och en kort dialog.",
+        "topics": "Sex kapitel med 25 fraser vardera: att komma fram, bord och väntan, att beställa mat, under måltiden, kaféer och desserter, betalning, att dela notan och takeaway samt hemleverans, närbutiker och gatumat.",
+        "coverAlt": "Omslaget till Hangyuls studieguide ”Eating Out in Korea” (한국 식당 한국어 150문장), Korean Real Life EP10, engelsk utgåva",
+        "previews": {
+          "chapter": "Exempelsida från kapitel 1, Att komma fram, bord och väntan: varje mening visas med koreanska, romanisering, den engelska betydelsen, ett användningstips och en kort dialog",
+          "review": "Exempelsida från slutet av kapitel 1: de två sista meningarna, följda av första halvan av kapitelrepetitionen: vad betyder det och hur säger man det på koreanska"
+        },
+        "seoTitle": "Äta ute i Korea: 150 koreanska fraser – Gratis PDF | Hangyul",
+        "seoDescription": "Hangyuls kostnadsfria studieguide till Korean Real Life EP10: 150 koreanska fraser för att äta ute i Korea – med romanisering, engelsk betydelse, dialoger och repetition."
       }
     },
     "index": {

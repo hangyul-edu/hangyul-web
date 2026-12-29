@@ -271,6 +271,30 @@
             "body": "Every unit ends with a five-part review and a self-check. Check your answers in the answer key, then follow the Day 1, 3, 7, 14 and 30 review planner."
           }
         }
+      },
+      "realLifeSentences": {
+        "eyebrow": "Free Study Guide",
+        "title": "150 Real-Life Korean Sentences",
+        "statItems": "{count, plural, one {real-life sentence} other {real-life sentences}}",
+        "closingTitle": "Keep all 150 sentences with you",
+        "closingBody": "Download the guide free and review real-life Korean whenever you want.",
+        "features": {
+          "sentences": {
+            "title": "150 sentences in 6 topic chapters"
+          },
+          "conversation": {
+            "title": "A real conversation for every sentence",
+            "body": "Each sentence comes with a short, natural conversation and its setting, so you can see when and how Koreans actually say it."
+          },
+          "romanization": {
+            "title": "Meaning + romanization + usage notes",
+            "body": "Follow the Korean with romanization, a natural English meaning, and a short note that explains nuance, politeness and usage."
+          },
+          "review": {
+            "title": "Chapter reviews + quick review",
+            "body": "Test yourself after every chapter, check the answer key, and tick off all 150 sentences in the quick-review checklist at the back."
+          }
+        }
       }
     },
     "resources": {
@@ -419,6 +443,127 @@
         },
         "seoTitle": "TOPIK Korean Words Level 6: Advanced – Free PDF | Hangyul",
         "seoDescription": "Free Hangyul study guide with 450 advanced TOPIK words in 18 units: original example sentences, romanization, unit reviews, a spaced review planner and a frequency checklist."
+      },
+      "krlEp01En": {
+        "title": "150 Korean Lines You Hear in Every K-Drama",
+        "description": "Learn 150 lines you hear in every K-drama, from quick reactions like 헐 and 대박 to confessions, arguments and farewells. Each line has romanization, a natural English meaning, a usage note and a short conversation.",
+        "youtubeCta": "Watch EP.01 on YouTube",
+        "topics": "Six chapters of 25 lines each: everyday reactions, family and home scenes, romance, arguments and apologies, office and school scenes, and comfort, support and farewells.",
+        "coverAlt": "Cover of the Hangyul study guide “150 K-Drama Korean Lines” (K-드라마 한국어 150문장), Korean Real Life EP01, English edition",
+        "previews": {
+          "chapter": "Sample page from Chapter 1, Reactions You Hear in Every Episode: each sentence shows Korean, romanization, the English meaning, a usage note and a short conversation",
+          "review": "Sample page from the end of Chapter 1: the last two sentences, followed by a chapter review with four exercises: what does it mean, how do you say it in Korean, complete the conversation, and what would you say"
+        },
+        "seoTitle": "150 K-Drama Korean Lines – Free Study Guide PDF | Hangyul",
+        "seoDescription": "Download Hangyul’s free Korean Real Life EP01 study guide: 150 Korean lines you hear in every K-drama, with romanization, English meanings, conversations and reviews."
+      },
+      "krlEp02En": {
+        "title": "My Day in Korean: 150 Daily Routine Sentences",
+        "description": "Talk about your whole day in Korean with 150 daily routine sentences, from waking up and commuting to work, lunch, errands and bedtime. Each sentence has romanization, a natural English meaning, a usage note and a short conversation.",
+        "topics": "Six chapters of 25 sentences each: waking up and getting ready, the commute, work or school, lunch, coffee and breaks, after-work errands, exercise and friends, and the evening at home.",
+        "coverAlt": "Cover of the Hangyul study guide “My Day in Korean” (나의 하루 한국어 150문장), Korean Real Life EP02, English edition",
+        "previews": {
+          "chapter": "Sample page from Chapter 1, Waking Up and Getting Ready: each sentence shows Korean, romanization, the English meaning, a usage note and a short conversation",
+          "review": "Sample page from the end of Chapter 1: the last two sentences, followed by a chapter review with four exercises: what does it mean, how do you say it in Korean, complete the conversation, and what would you say"
+        },
+        "seoTitle": "My Day in Korean: 150 Daily Routine Sentences – Free PDF | Hangyul",
+        "seoDescription": "Download Hangyul’s free Korean Real Life EP02 study guide: 150 daily routine sentences in Korean, with romanization, English meanings, conversations and reviews."
+      },
+      "krlEp03En": {
+        "title": "K-Pop Fan Korean: 150 Phrases Every Fan Should Know",
+        "description": "Learn 150 Korean phrases every K-pop fan should know, from what idols say to fans to cheering, concerts, fan signs and visiting Korea. Each phrase has romanization, a natural English meaning, a usage note and a short conversation.",
+        "topics": "Six chapters of 25 phrases each: what idols say to fans, cheering and compliments, concerts and tickets, fan signs and letters, fan talk with friends, and visiting Korea as a fan.",
+        "coverAlt": "Cover of the Hangyul study guide “K-Pop Fan Korean” (K-팝 팬 한국어 150문장), Korean Real Life EP03, English edition",
+        "previews": {
+          "chapter": "Sample page from Chapter 1, What Idols Say to Fans: each sentence shows Korean, romanization, the English meaning, a usage note and a short conversation",
+          "review": "Sample page from the end of Chapter 1: the last two sentences, followed by a chapter review with four exercises: what does it mean, how do you say it in Korean, complete the conversation, and what would you say"
+        },
+        "seoTitle": "K-Pop Fan Korean: 150 Phrases Every Fan Should Know – Free PDF | Hangyul",
+        "seoDescription": "Download Hangyul’s free Korean Real Life EP03 study guide: 150 Korean phrases every K-pop fan should know, with romanization, English meanings, conversations and reviews."
+      },
+      "krlEp04En": {
+        "title": "150 Korean Phrases Koreans Say Every Single Day",
+        "description": "Learn 150 short phrases Koreans say every single day: quick answers, questions, requests, opinions, plans and small talk. Each phrase has romanization, a natural English meaning, a usage note and a short conversation.",
+        "topics": "Six chapters of 25 phrases each: short answers and fillers, asking and checking, requests, favors and offers, opinions and polite disagreement, plans and appointments, and small talk about weather, weekends, health and food.",
+        "coverAlt": "Cover of the Hangyul study guide “Everyday Korean Phrases” (매일 쓰는 한국어 150문장), Korean Real Life EP04, English edition",
+        "previews": {
+          "chapter": "Sample page from Chapter 1, Short Answers and Fillers: each sentence shows Korean, romanization, the English meaning, a usage note and a short conversation",
+          "review": "Sample page from the end of Chapter 1: the last two sentences, followed by a chapter review with four exercises: what does it mean, how do you say it in Korean, complete the conversation, and what would you say"
+        },
+        "seoTitle": "150 Korean Phrases Koreans Say Every Day – Free Study Guide PDF | Hangyul",
+        "seoDescription": "Download Hangyul’s free Korean Real Life EP04 study guide: 150 Korean phrases Koreans say every single day, with romanization, English meanings, conversations and reviews."
+      },
+      "krlEp05En": {
+        "title": "Korea Travel Korean: 150 Phrases for Your First Trip",
+        "description": "Get ready for your first trip to Korea with 150 travel phrases for the airport, transport, hotels, shopping, sightseeing and emergencies. Each phrase has romanization, a natural English meaning, a usage note and a short conversation.",
+        "topics": "Six chapters of 25 phrases each: airport, immigration and getting into the city, subway, bus and taxi, hotels and guesthouses, shopping, paying and tax refunds, sightseeing, photos and directions, and problems and emergencies.",
+        "coverAlt": "Cover of the Hangyul study guide “Korea Travel Korean” (한국 여행 한국어 150문장), Korean Real Life EP05, English edition",
+        "previews": {
+          "chapter": "Sample page from Chapter 1, Airport, Immigration and Getting into the City: each sentence shows Korean, romanization, the English meaning, a usage note and a short conversation",
+          "review": "Sample page from the end of Chapter 1: the last two sentences, followed by a chapter review with four exercises: what does it mean, how do you say it in Korean, complete the conversation, and what would you say"
+        },
+        "seoTitle": "Korea Travel Korean: 150 Phrases for Your First Trip – Free PDF | Hangyul",
+        "seoDescription": "Download Hangyul’s free Korean Real Life EP05 study guide: 150 Korean travel phrases for your first trip to Korea, with romanization, English meanings, conversations and reviews."
+      },
+      "krlEp06En": {
+        "title": "Slow Korean for Sleep: 150 Calm Sentences",
+        "description": "Wind down with 150 calm Korean sentences about ending the day, rainy nights, warm food, kind words, slow weekends and saying good night. Each sentence has romanization, a natural English meaning, a usage note and a short conversation.",
+        "topics": "Six chapters of 25 sentences each: ending the day, rain, night and the seasons, tea, warm food and small comforts, gentle feelings and kind words, a slow weekend, and good night and see you tomorrow.",
+        "coverAlt": "Cover of the Hangyul study guide “Slow Korean for Sleep” (잠들기 전 한국어 150문장), Korean Real Life EP06, English edition",
+        "previews": {
+          "chapter": "Sample page from Chapter 1, Ending the Day: each sentence shows Korean, romanization, the English meaning, a usage note and a short conversation",
+          "review": "Sample page from the end of Chapter 1: the last two sentences, followed by a chapter review with four exercises: what does it mean, how do you say it in Korean, complete the conversation, and what would you say"
+        },
+        "seoTitle": "Slow Korean for Sleep: 150 Calm Sentences – Free Study Guide PDF | Hangyul",
+        "seoDescription": "Download Hangyul’s free Korean Real Life EP06 study guide: 150 calm, slow Korean sentences for bedtime listening, with romanization, English meanings, conversations and reviews."
+      },
+      "krlEp07En": {
+        "title": "K-Drama Romance Korean: 150 Love Lines",
+        "description": "Follow a K-drama love story in 150 Korean lines, from the first meeting and a growing crush to confessions, dating, fights, breakups and getting back together. Each line has romanization, a natural English meaning, a usage note and a short conversation.",
+        "topics": "Six chapters of 25 lines each: first meeting and a growing crush, flirting, texting and asking someone out, confession and first dates, being a couple, jealousy, fights and misunderstandings, and breakups, missing someone and getting back together.",
+        "coverAlt": "Cover of the Hangyul study guide “K-Drama Love Lines” (K-드라마 로맨스 한국어 150문장), Korean Real Life EP07, English edition",
+        "previews": {
+          "chapter": "Sample page from Chapter 1, First Meeting and a Growing Crush: each sentence shows Korean, romanization, the English meaning, a usage note and a short conversation",
+          "review": "Sample page from the end of Chapter 1: the last two sentences, followed by a chapter review with four exercises: what does it mean, how do you say it in Korean, complete the conversation, and what would you say"
+        },
+        "seoTitle": "K-Drama Romance Korean: 150 Love Lines – Free Study Guide PDF | Hangyul",
+        "seoDescription": "Download Hangyul’s free Korean Real Life EP07 study guide: 150 Korean love lines from K-drama romance, with romanization, English meanings, conversations and reviews."
+      },
+      "krlEp08En": {
+        "title": "Sound Like a Native: 150 Casual Korean Reactions",
+        "description": "Sound more natural with 150 casual Korean reactions for surprise, excitement, annoyance, teasing, agreeing and saying no. Each reaction has romanization, a natural English meaning, a usage note and a short conversation.",
+        "topics": "Six chapters of 25 reactions each: surprise and disbelief, excitement, praise and hype, annoyance, tiredness and complaints, food, going out and weekend slang, teasing and friendly banter, and casual agreeing, refusing and wrapping up.",
+        "coverAlt": "Cover of the Hangyul study guide “Sound Like a Native” (원어민 리액션 한국어 150문장), Korean Real Life EP08, English edition",
+        "previews": {
+          "chapter": "Sample page from Chapter 1, Surprise and Disbelief: each sentence shows Korean, romanization, the English meaning, a usage note and a short conversation",
+          "review": "Sample page from the end of Chapter 1: the last two sentences, followed by a chapter review with four exercises: what does it mean, how do you say it in Korean, complete the conversation, and what would you say"
+        },
+        "seoTitle": "Sound Like a Native: 150 Casual Korean Reactions – Free PDF | Hangyul",
+        "seoDescription": "Download Hangyul’s free Korean Real Life EP08 study guide: 150 casual Korean reactions that make you sound like a native, with romanization, English meanings, conversations and reviews."
+      },
+      "krlEp09En": {
+        "title": "30 Korean Sentence Patterns You Need Every Day",
+        "description": "Learn 30 everyday Korean sentence patterns through 150 example sentences: wanting, ability, obligation, plans, connecting ideas and experience. Each sentence has romanization, a natural English meaning, a usage note and a short conversation.",
+        "topics": "Six chapters of 25 sentences each: wanting and liking, ability and permission, obligation and advice, plans and guesses, connecting ideas, and experience and state.",
+        "coverAlt": "Cover of the Hangyul study guide “30 Korean Sentence Patterns” (한국어 문형 30 예문 150), Korean Real Life EP09, English edition",
+        "previews": {
+          "chapter": "Sample page from Chapter 1, Wanting and Liking: each sentence shows Korean, romanization, the English meaning, a usage note and a short conversation",
+          "review": "Sample page from the end of Chapter 1: the last two sentences, followed by a chapter review with four exercises: what does it mean, how do you say it in Korean, complete the conversation, and what would you say"
+        },
+        "seoTitle": "30 Korean Sentence Patterns You Need Every Day – Free PDF | Hangyul",
+        "seoDescription": "Download Hangyul’s free Korean Real Life EP09 study guide: 30 everyday Korean sentence patterns in 150 example sentences, with romanization, English meanings, conversations and reviews."
+      },
+      "krlEp10En": {
+        "title": "Eating Out in Korea: 150 Korean Phrases",
+        "description": "Order with confidence using 150 Korean phrases for restaurants, cafes, paying, takeout, delivery, convenience stores and street food. Each phrase has romanization, a natural English meaning, a usage note and a short conversation.",
+        "topics": "Six chapters of 25 phrases each: arriving, tables and waiting, ordering food, during the meal, cafes and desserts, paying, splitting the bill and takeout, and delivery, convenience stores and street food.",
+        "coverAlt": "Cover of the Hangyul study guide “Eating Out in Korea” (한국 식당 한국어 150문장), Korean Real Life EP10, English edition",
+        "previews": {
+          "chapter": "Sample page from Chapter 1, Arriving, Tables and Waiting: each sentence shows Korean, romanization, the English meaning, a usage note and a short conversation",
+          "review": "Sample page from the end of Chapter 1: the last two sentences, followed by the first half of the chapter review: what does it mean, and how do you say it in Korean"
+        },
+        "seoTitle": "Eating Out in Korea: 150 Korean Phrases – Free Study Guide PDF | Hangyul",
+        "seoDescription": "Download Hangyul’s free Korean Real Life EP10 study guide: 150 Korean phrases for eating out in Korea, with romanization, English meanings, conversations and reviews."
       }
     },
     "index": {

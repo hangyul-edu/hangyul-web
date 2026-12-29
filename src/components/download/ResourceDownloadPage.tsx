@@ -211,7 +211,7 @@ export default async function ResourceDownloadPage({
           <div className={styles.info}>
             <p className={styles.eyebrow}>{tFormat("eyebrow")}</p>
             <h1 id="resource-title" className={styles.title}>
-              {tFormat("title")}
+              {current.title}
               {subtitle && (
                 <span className={styles.titleSub} data-testid="resource-subtitle">
                   {/* 붙여 읽을 때 제목과 부제가 이어지지 않도록 공백을 둡니다. */}{" "}
