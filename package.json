@@ -15,8 +15,8 @@
   },
   "dependencies": {
     "framer-motion": "^12.35.2",
-    "next": "16.1.1",
-    "next-intl": "^4.8.3",
+    "next": "16.5.3",
+    "next-intl": "^4.17.5",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },
@@ -27,7 +27,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.1.1",
+    "eslint-config-next": "16.5.3",
     "typescript": "^5"
   },
   "packageManager": "pnpm@10.17.0+sha512.fce8a3dd29a4ed2ec566fb53efbb04d8c44a0f05bc6f24a73046910fb9c3ce7afa35a0980500668fa3573345bd644644fa98338fa168235c80f4aa17aa17fbef"

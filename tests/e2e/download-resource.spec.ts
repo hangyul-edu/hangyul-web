@@ -1762,7 +1762,10 @@ for (const guide of NEW_GUIDES) {
       );
       const body = await response.body();
       const source = fs.readFileSync(sourcePdf);
-      expect(Number(response.headers()["content-length"])).toBe(source.byteLength);
+      // `next start`(16.5+)는 정적 응답을 chunked로 보내 길이 헤더가 없고, 운영(Vercel CDN)은 항상 붙입니다.
+      // 헤더가 있으면 정확해야 하며, 본문은 아래에서 바이트 단위로 비교합니다.
+      const contentLength = response.headers()["content-length"];
+      if (contentLength !== undefined) expect(Number(contentLength)).toBe(source.byteLength);
       expect(body.equals(source)).toBe(true);
       expect(body.subarray(0, 5).toString()).toBe("%PDF-");
 
