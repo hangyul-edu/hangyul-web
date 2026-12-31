@@ -484,8 +484,10 @@ export const DOWNLOAD_RESOURCE_FAMILIES = [
     formatMessagesKey: "realLifeSentences",
     series: "Korean Real Life",
     episode: "EP02",
-    // 아직 연결된 영상이 없습니다. 영상이 공개되면 available + url로 바꿉니다.
-    youtube: { status: "comingSoon" },
+    youtube: {
+      status: "available",
+      url: "https://www.youtube.com/watch?v=1Nm_dy5Tx9Y",
+    },
     // 001–150, 6개 챕터 × 25문장 (PDF 목차 기준)
     itemCount: 150,
     chapterCount: 6,

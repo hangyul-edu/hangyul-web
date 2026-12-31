@@ -1362,11 +1362,15 @@ const TOPIK_GUIDES = TOPIK_LEVELS.map(({ level, levelName, words, units, pages }
 
 /*
  * Korean Real Life EP01–EP10 — 영어판. 에피소드마다 제목이 달라 판 문구의 title을 H1로 씁니다.
- * 영상은 EP01만 연결되어 있고, EP02–EP10은 "곧 공개" 안내 모달을 엽니다.
+ * 영상은 EP01·EP02가 연결되어 있고, EP03–EP10은 "곧 공개" 안내 모달을 엽니다.
  * 문장·챕터·페이지 수는 실제 PDF(목차·물리 페이지 수)에서 확인한 값입니다.
  */
 const KRL_EP01_YOUTUBE_URL = "https://www.youtube.com/watch?v=cv1wShgSd7Q";
-const KRL_YOUTUBE_URLS: Record<string, string> = { "01": KRL_EP01_YOUTUBE_URL };
+const KRL_EP02_YOUTUBE_URL = "https://www.youtube.com/watch?v=1Nm_dy5Tx9Y";
+const KRL_YOUTUBE_URLS: Record<string, string> = {
+  "01": KRL_EP01_YOUTUBE_URL,
+  "02": KRL_EP02_YOUTUBE_URL,
+};
 const KRL_EPISODES = [
   { ep: "01", page: "150-k-drama-korean-lines-ep01", title: "150 Korean Lines You Hear in Every K-Drama", pages: 52, seoTitle: "150 K-Drama Korean Lines – Free Study Guide PDF | Hangyul" },
   { ep: "02", page: "my-day-in-korean-150-daily-routine-sentences-ep02", title: "My Day in Korean: 150 Daily Routine Sentences", pages: 51, seoTitle: "My Day in Korean: 150 Daily Routine Sentences – Free PDF | Hangyul" },
@@ -1608,7 +1612,7 @@ for (const guide of NEW_GUIDES) {
         await expect(youtube).not.toHaveAttribute("aria-haspopup", /.*/);
         await expect(youtube).not.toHaveAttribute("data-youtube-status", /.*/);
         // 다른 자료의 영상이 아닙니다.
-        const others = [YOUTUBE_URL, EP02_YOUTUBE_URL, WORDS_YOUTUBE_URL, EP03_YOUTUBE_URL, WORDS_1000_YOUTUBE_URL, TOPIK_L01_YOUTUBE_URL, TOPIK_L02_YOUTUBE_URL, TOPIK_L03_YOUTUBE_URL, TOPIK_L04_YOUTUBE_URL, TOPIK_L05_YOUTUBE_URL, TOPIK_L06_YOUTUBE_URL, KRL_EP01_YOUTUBE_URL];
+        const others = [YOUTUBE_URL, EP02_YOUTUBE_URL, WORDS_YOUTUBE_URL, EP03_YOUTUBE_URL, WORDS_1000_YOUTUBE_URL, TOPIK_L01_YOUTUBE_URL, TOPIK_L02_YOUTUBE_URL, TOPIK_L03_YOUTUBE_URL, TOPIK_L04_YOUTUBE_URL, TOPIK_L05_YOUTUBE_URL, TOPIK_L06_YOUTUBE_URL, KRL_EP01_YOUTUBE_URL, KRL_EP02_YOUTUBE_URL];
         for (const other of others.filter((u) => u !== youtubeUrl)) {
           await expect(youtube).not.toHaveAttribute("href", other);
         }
